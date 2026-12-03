@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – 3 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-03">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Donderdag 3 december 2026 · Editie 114</div>
+  <div class="verssig">Bijgewerkt: 03-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Naftali Bennett heeft zijn steun aan een minderheidsregering met de Joint List uitgesloten, waardoor Gadi Eisenkot vlak voor het einde van zijn mandaat op zondag met weinig opties zit. Na de aanvallen op kerken kondigden veiligheidsdiensten een harde aanpak van kolonistengeweld aan, met ontmanteling van buitenposten. In de Golf viel een Houthi-raket op Riyadh en liepen meerdere tankers bij Hormuz op mijnen. Nvidia wil zijn Israëlische personeel verdubbelen en Israël testte voor het eerst de Arrow 4.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Bennett verrast Eisenkot: geen minderheidsregering met steun van de Joint List</h3><p>B’Yachad-leider Naftali Bennett kondigde woensdag aan dat hij geen minderheidsregering steunt die op de Arabische Joint List leunt. Ook de dienstplichtcompromissen die nodig lijken voor een akkoord met de ultraorthodoxe UTJ wijst hij af, terwijl Eisenkots mandaat zondag afloopt. Bennett benadrukt dat Arabische burgers geen vijanden zijn, maar dat hij bepaalde Joint List-leden niet wil laten meebepalen over de toekomst van het land. Yashar zegt dat al zijn 21 Knessetleden elke regering-Eisenkot steunen; Netanyahu vernieuwde ondertussen zijn aanbod voor een eenheidsregering, wat Eisenkot als onoprecht afdoet.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-916900">Jerusalem Post</a></div></article>
+<article><h3>Katz: Eisenkot-blok wil minderheidsregering om Iran-aanval te dwarsbomen; VS ziet geen reden voor militair optreden</h3><p>Volgens de kop van de Jerusalem Post beschuldigt minister van Defensie Katz het Eisenkot-blok ervan een minderheidsregering te zoeken om een gezamenlijke Amerikaans-Israëlische aanval op Iran te dwarsbomen. Tegelijk zegt de Amerikaanse minister Rubio dat president Trump door de economische druk geen noodzaak voor militair optreden tegen Iran ziet. Dat past bij eerdere berichten dat Washington een Israëlische aanval vóór de regeringswissel afraadt.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/defense-news/article-916862">Jerusalem Post</a> · <a href="https://www.jpost.com/middle-east/iran-news/article-916873">Jerusalem Post (Rubio)</a></div></article>
+<article><h3>Knesset kiest nieuwe staatscontroleur; Karhi vestigt filibusterrecord</h3><p>De Knesset koos oud-rechter Yosef Elron tot staatscontroleur, waarmee een post na vijf maanden weer is ingevuld. Communicatieminister Shlomo Karhi brak het Knessetrecord voor de langste toespraak met een filibuster van twaalf uur. Verder nam de Knesset in eerste instantie wetsvoorstellen aan die eerdere wetgeving ter verzwakking van de procureur-generaal en ter politisering van de rechterlijke benoemingen willen terugdraaien.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/knesset-elects-ex-judge-elron-as-state-comptroller-filling-post-after-5-months/">Times of Israel</a> · <a href="https://www.timesofisrael.com/communications-minister-breaks-knesset-speech-record-with-12-hour-filibuster/">Times of Israel (filibuster)</a> · <a href="https://www.timesofisrael.com/knesset-advances-bills-repealing-legislation-weakening-ag-politicizing-judicial-selection/">Times of Israel (wetten)</a></div></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Harde aanpak kolonistengeweld: tot acht buitenposten ontmanteld, kritiek uit Vaticaan en Joodse organisaties</h3><p>Na de aanvallen op christelijke gebouwen voerden politie, Shin Bet en leger operatie “Milestone” uit tegen wilde buitenposten in de Shiloh-vallei; volgens de laatste kop van Times of Israel zijn er acht ontmanteld, kolonistenactivisten (Honenu) spreken van vijf en 13 arrestaties. Het leger zegt dat de actie al weken gepland was. Stafchef Zamir waarschuwde dat de geweldsgolf “kenmerken van het wegvallen van staatsgezag” krijgt; in 2026 werden tot nu toe zo’n 1.200 aanvallen geregistreerd, het hoogste aantal in minstens vijf jaar. Paus Leo noemde de aanvallen “racistisch”, AIPAC en de Orthodox Union spraken zeldzame veroordelingen uit en de regering trekt een miljoen sjekel uit voor herstel van de kerk in Taybeh.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/in-crackdown-on-settler-violence-forces-raid-6-west-bank-outposts-arrest-13/">Times of Israel</a> · <a href="https://www.timesofisrael.com/pope-leo-decries-racist-church-attacks-urges-religious-freedom-for-palestinians/">Times of Israel (paus)</a> · <a href="https://www.timesofisrael.com/aipac-orthodox-union-issue-rare-condemnations-of-settler-violence-after-churches-attacked/">Times of Israel (AIPAC/OU)</a></div></article>
+<article><h3>Houthi-raket: scherven raken kantoortoren in Riyadh, vier gewonden</h3><p>Een onderschepte raket van de Jemenitische Houthi’s zorgde donderdagnacht voor scherven die een kantoortoren in de Saoedische hoofdstad troffen. Vier mensen raakten licht tot matig gewond: twee Saoedi’s en twee Egyptenaren. De Saoedische burgerbescherming spreekt van escalerende gevechten tussen het koninkrijk en de door Iran gesteunde groep.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/liveblog_entry/four-hurt-by-shrapnel-from-intercepted-houthi-missile-that-hit-riyadh-office-tower/">Times of Israel</a></div></article>
+<article><h3>Straat van Hormuz: tankers lopen op zeemijnen, schip zinkt in Iraanse haven</h3><p>De Iraanse Revolutionaire Garde meldt dat dinsdag vijf tankers op zeemijnen liepen; de Iraanse marine zegt dat een tanker woensdag vuur vatte nadat hij een verboden zone binnenvoer met uitgeschakelde transponders. Maritieme veiligheidsdiensten rapporteren incidenten in de regio vaak als aanvallen met onbekende projectielen en noemen doorgaans minder gevallen. Los daarvan zonk bij de Iraanse haven Anzali een vrachtschip met Russisch graan, waarbij 15 bemanningsleden vermist raakten. Iran houdt de zeestraat afgesloten en eist opheffing van de Amerikaanse blokkade.</p><div class="bron">Bron: <a href="https://www.jpost.com/middle-east/iran-news/article-916815">Jerusalem Post (Reuters)</a></div></article>
+<article><h3>Israël test Arrow 4 voor het eerst; miljardeninvestering in spionagesatellieten</h3><p>Het ministerie van Defensie en IAI maakten bekend dat een eerste vliegtest van de Arrow 4 “met groot succes” is verlopen. De nieuwe anti-ballistische raket moet op termijn de Arrow 2 uit 1998 vervangen; het ministerie werkt aan versnelling van de serieproductie. Daarnaast wil Israël het komende decennium “tientallen miljarden sjekel” uitgeven aan spionagesatellieten.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/in-major-technological-leap-israel-conducts-flight-test-for-arrow-4-system/">Times of Israel</a> · <a href="https://www.timesofisrael.com/israel-plans-to-spend-tens-of-billions-of-shekels-for-spy-satellites-over-next-decade/">Times of Israel (satellieten)</a></div></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Nvidia wil personeel in Israël verdubbelen</h3><p>Nvidia-topman Paolo Guglielmini zegt in een interview met Calcalist dat het bedrijf zijn Israëlische personeelsbestand op de lange termijn wil verdubbelen. Dat volgt op het plan voor “AI-fabrieken”: datacenters met samen meer dan 200.000 GPU’s tegen 2030, een investering van naar schatting 20 miljard dollar. Volgens hem hoeven Israëlische startups door tekorten aan rekenkracht niet langer naar het buitenland uit te wijken.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/rjzztuayxx">CTech</a></div></article>
+<article><h3>Investeringen en deals: Eon, Biolojic en Playtika</h3><p>De Israëlische AI-infrastructuurfirma Eon haalde 250 miljoen dollar op tegen een waardering van 7 miljard dollar. Biotechbedrijf Biolojic Design sloot een deal met Eli Lilly die volgens Calcalist meer dan een miljard dollar waard kan worden. Gamebedrijf Playtika schrapt nog eens 15 procent van zijn personeel, omdat AI de werkprocessen verandert.</p><div class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/rygrlr2jql">CTech (Eon)</a> · <a href="https://www.calcalistech.com/ctechnews/article/1reagk8lf">CTech (Biolojic)</a> · <a href="https://www.calcalistech.com/ctechnews/article/jvh0ft127">CTech (Playtika)</a></div></article>
+<article><h3>Vliegverkeer: flydubai en Air Canada keren terug naar Israël</h3><p>Flydubai heeft groen licht en hervat de route naar Tel Aviv na een terreurschrik; of Israëlische maatschappijen ook weer op Dubai mogen vliegen is nog onzeker. Air Canada hervat na acht maanden zijn vluchten naar Israël.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/flydubai-resumes-tlv-route-after-terror-scare-but-return-of-israeli-carriers-still-up-in-air/">Times of Israel</a> · <a href="https://www.calcalistech.com/ctechnews/article/7avv0zry4">CTech (Air Canada)</a></div></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Israël waarschuwt: Chanoeka-evenementen in het buitenland kunnen doelwit zijn</h3><p>Een jaar na de aanslag in Bondi waarschuwt Israël dat Chanoeka-evenementen wereldwijd terreurdoelwitten kunnen zijn, mede door de spanning met Iran. Het feest begint vrijdagavond. Ook meldt de Britse politie dat een zesde man is aangeklaagd voor de brandstichting bij Hatzola-ambulances.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/israel-warns-hanukkah-events-abroad-may-be-terror-targets-1-year-after-bondi-massacre/">Times of Israel</a> · <a href="https://www.jpost.com/diaspora/article-916821">Jerusalem Post</a></div></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Israëlische sterrenkundigen helpen 23 verborgen zwarte gaten ontdekken</h3><p>Onderzoekers van de Universiteit van Tel Aviv leverden een bijdrage aan de ontdekking van 23 verborgen zwarte gaten en duizenden mogelijke planeten, op basis van gegevens van de Europese Gaia-ruimtetelescoop. Het onderzoek suggereert dat een op de miljoen sterren een zwart gat als metgezel heeft.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israeli-astronomers-help-uncover-23-hidden-black-holes-and-thousands-of-potential-planets/">Times of Israel</a></div></article>
+</section>
+<footer>Samengesteld uit openbare bronnen. Bij tegenstrijdige berichtgeving staan beide lezingen vermeld.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
