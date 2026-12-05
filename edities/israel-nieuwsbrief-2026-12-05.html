@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – Zaterdag 5 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-05">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Zaterdag 5 december 2026 · Editie 116</div>
+  <div class="verssig">Bijgewerkt: 05-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Gadi Eisenkot staat op het punt te verklaren dat hij een regering kan vormen, ook als de ultraorthodoxe partijen niet tekenen; Bennetts B’Yachad is intussen uiteengevallen en Netanyahu wil onder voorwaarden een Oktober 7-onderzoek toestaan. Een Amerikaanse F-16 stortte neer bij de Straat van Hormuz, waarbij het Pentagon Iraans raketvuur vermoedt, en in Zuid-Syrië doodde het leger zes gewapende mannen die mogelijk door Iran waren gestuurd. In Sydney lichtten duizenden lampjes de plek van de Bondi-aanslag op bij het begin van Chanoeka, en een Israëlische bloedtest zonder koeling geeft hoop in de strijd tegen reumatische hartziekte.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Eisenkot wil verklaren dat hij een regering kan vormen, ook zonder akkoord met de Haredim</h3><p>Volgens Kanaal 12 gaat Yashar-leider Gadi Eisenkot zaterdagavond of zondag, vóór het verstrijken van zijn mandaat, formeel verklaren dat hij een regering kan vormen. Tegelijk werkt hij aan een coalitieakkoord met B’Yachad. Hij zou erop rekenen dat de ultraorthodoxe partijen ook zonder akkoord over de dienstplichtwet alsnog meedoen aan de beëdiging; naaste medewerkers van Eisenkot en Liberman zeggen volgens Kanaal 13 juist dat ze ook zonder de Haredim een regering zullen beëdigen. Caretaker-premier Netanyahu probeert dit volgens Kanaal 12 te dwarsbomen, onder meer door familieleden van Yashar-Knessetleden te bellen; Yashar beschuldigt hem van intimidatie.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog_entry/eisenkot-said-planning-to-declare-he-can-form-govt-even-if-no-haredi-draft-deal-reached/">Times of Israel liveblog</a> · <a href="https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/">Times of Israel</a></div></article>
+<article><h3>Netanyahu stemt in met Oktober 7-onderzoek door “overeengekomen rechter” in eenheidsregering</h3><p>In een draai ten opzichte van eerder beleid zegt Netanyahu bereid te zijn tot een onderzoek naar 7 oktober onder leiding van een rechter waar beide partijen mee instemmen, plus een bevriezing van de rechterlijke hervorming, als er een eenheidsregering komt. Zijn vorige coalitie blokkeerde een staatscommissie van onderzoek juist en wilde geen rechterlijke controle. Eisenkot zegt een brede coalitie na te streven en een noodregering te vormen als dat niet lukt.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917119">Jerusalem Post</a> · <a href="https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/">Times of Israel</a></div></article>
+<article><h3>B’Yachad valt uiteen: vijf Knessetleden kiezen Ginzburg als fractievoorzitter, Bennett schakelt volgens bronnen advocaten in</h3><p>De afgescheiden B’Yachad-Knessetleden Keren Terner, Liran Avisar Ben-Horin, Michal Negri, Yonatan Shalev en Bruria Naim Arman benoemden vrijdag Eitan Ginzburg tot fractiehoofd om de gesprekken met Yashar voort te zetten. Bennett zou advocaten hebben ingeschakeld om te voorkomen dat de fractie functioneert. Volgens Kanaal 12 wisten Lapid en Eisenkot al dagen dat Bennett hun regeringsvorming probeerde te dwarsbomen, mede na een ontmoeting met Smotrich waarover hij volgens hen loog. Een Times of Israel-analyse stelt dat Bennett de minderheidsregering die hij wilde blokkeren juist heeft versneld.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917125">Jerusalem Post</a> · <a href="https://www.timesofisrael.com/bennett-said-to-call-in-lawyers-to-try-to-prevent-byachad-functioning-after-his-mks-dumped-him/">Times of Israel</a> · <a href="https://www.timesofisrael.com/lapid-eisenkot-said-to-have-known-for-days-bennett-was-seeking-to-thwart-coalition-bid/">Times of Israel (Lapid/Eisenkot)</a> · <a href="https://www.israelnieuws.nl/post/n12news-de-achter-de-schermen-manoeuvres-die-leidden-tot-de-opstand-van-de-partijleden-van-bennett">Israelnieuws</a></div></article>
+<article><h3>Unrust binnen Yashar over dienstplichtakkoord en steun van Arabische partijen</h3><p>Volgens de Jerusalem Post en de Times of Israel noemen sommige Yashar-Knessetleden het afgesproken Haredische dienstplichtkader een “capitulatie” en zou een deel van de fractie in opstand kunnen komen tegen zowel dat akkoord als een minderheidsregering met Arabische steun. Eisenkot zou daarnaast leidinggevenden van het defensieapparaat hebben gesproken over Iran.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917144">Jerusalem Post</a> · <a href="https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/">Times of Israel</a></div></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>VS-gevechtsvliegtuig F-16 stort neer bij Straat van Hormuz; Pentagon vermoedt Iraans raketvuur</h3><p>Een Amerikaanse F-16 is vrijdag neergestort nabij de Straat van Hormuz. De piloot is na een noodsprong bij de kust van Oman gered en verkeert volgens Centcom en president Trump in goede conditie. Volgens de Washington Post denkt het Pentagon dat het toestel door een Iraanse grond-luchtraket is geraakt; Trump zei dat niemand precies weet wat er gebeurde: “misschien is het geraakt, misschien was het een probleem met het toestel.” Centcom onderzoekt de oorzaak. Het incident valt in een periode waarin het vuurcontact rond Hormuz volgens eerdere berichten het hevigst is sinds de zomer.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/us-f-16-crashes-near-strait-of-hormuz-pentagon-said-to-suspect-iran-downed-it-with-missile/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog_entry/us-central-command-confirms-investigation-into-cause-of-f-16-crash/">Times of Israel liveblog</a></div></article>
+<article><h3>Zes gewapende mannen gedood in Israëlische veiligheidszone in Zuid-Syrië</h3><p>Zes zwaarbewapende mannen die vrijdagmiddag de door Israël gecontroleerde bufferzone in Zuid-Syrië binnenkwamen, zijn door het leger gedood. Ze hadden aanvalsgeweren, mitrailleurs en RPG’s en schoten een Israëlische explosievendrone neer; een Apache-helikopter liep lichte schade op, er vielen geen Israëlische gewonden. Een hoge officier acht het mogelijk dat Iran hen stuurde om een grote aanval op de Golan voor te bereiden; het leger onderzoekt ook een link met jihadistische groepen zoals IS. Minister Katz zegt dat Israël de veiligheidszones niet zal verlaten. De Syrische autoriteiten doen eigen onderzoek.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/idf-says-6-gunmen-entered-south-syria-buffer-zone-at-least-4-killed/">Times of Israel</a></div></article>
+<article><h3>Israël en Iran: Eisenkot en Katz krijgen briefings over escalatierisico</h3><p>Volgens de Jerusalem Post zal de militaire inlichtingendienst minister Katz informeren over de economische crisis in Iran en het risico op militaire escalatie. Een defensiefunctionaris zegt dat zowel het regime als de bevolking zich aanpassen aan steeds moeilijkere omstandigheden. Eisenkot zou eerder al topfunctionarissen van de veiligheidsdiensten hebben ontmoet voor een briefing over dezelfde kwestie.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/article-917132">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/article-917140">Jerusalem Post (Eisenkot)</a> · <a href="https://www.timesofisrael.com/report-eisenkot-met-top-security-chiefs-for-briefing-apparently-focused-on-iran/">Times of Israel</a></div></article>
+<article><h3>Westelijke Jordaanoever: aanhoudingen na brandstichting in Huwara en rellen rond ontruimingen</h3><p>Drie kolonisten zijn aangehouden na een nachtelijke brandstichting en graffitiaanval in Huwara. Bij rellen rond het handhaven tegen illegale buitenposten raakten volgens het leger drie grenspolitiemensen gewond; het veiligheidsapparaat arresteerde de afgelopen week bovendien meer dan 70 gezochte personen en nam wapens en ruim 500.000 shekel in beslag bij anti-terreuroperaties. Eerder deze week werden al meerdere buitenposten ontmanteld en kregen verdachten contactverboden.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/3-settlers-detained-hours-after-overnight-arson-and-graffiti-attack-in-west-banks-huwara/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/defense-news/article-917128">Jerusalem Post</a></div></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Wapenbedrijf Covenant haalt 500 miljoen dollar op tegen waardering van 4 miljard</h3><p>Covenant ontwikkelt goedkope kruisraketten en mikt op een productiecapaciteit van 10.000 stuks per jaar voor het Amerikaanse leger en de NAVO, meldt CTech. De financiering past in de brede opmars van defensietechnologie in de startupwereld.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/bjkpyvgemg">CTech</a></div></article>
+<article><h3>Nvidia-topman prijst Israëlisch ontwikkelcentrum tijdens Senaatshoorzitting</h3><p>Jensen Huang, topman van Nvidia, sprak tijdens een hoorzitting in de Amerikaanse Senaat waardering uit voor het Israëlische ontwikkelcentrum van het bedrijf, meldt CTech. Op dezelfde hoorzitting gaf hij volgens de Times of Israel toe dat Nvidia-chips naar China zijn gesmokkeld.</p><div class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/b5qg1al4p">CTech</a> · <a href="https://www.timesofisrael.com/nvidia-ceo-admits-firms-ai-chips-smuggled-to-china-in-bruising-us-senate-hearing/">Times of Israel</a></div></article>
+<article><h3>Assaf Rapaport tekent overname McDonald’s Israël; Tnuva zoekt investeerder vóór beursgang</h3><p>Een groep investeerders onder leiding van zakenman Assaf Rapaport tekende donderdag een deal voor McDonald’s Israël. De waarde is niet bekendgemaakt, maar wordt op ongeveer een half miljard shekel geschat; de groep exploiteert de 238 vestigingen (circa 5.000 medewerkers) de komende 20 jaar. Daarnaast zoekt zuivelreus Tnuva volgens CTech een investeerder vóór de beursgang tegen een waardering van 13 miljard shekel.</p><div class="bron">Bronnen: <a href="https://www.israelnieuws.nl/post/kan-news-assaf-rapaport-tekent-overeenkomst-voor-overname-van-mcdonald-s-isra%C3%ABl">Israelnieuws (KAN)</a> · <a href="https://www.calcalistech.com/ctechnews/article/931hjffx3">CTech (Tnuva)</a></div></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Bondi Beach: duizenden lichtjes een jaar na de aanslag op de Chanoeka-viering</h3><p>Op de eerste dag van Chanoeka werd op Archer Park bij Bondi Beach, de plek van de aanslag van 14 december 2025 waarbij 15 mensen omkwamen, de installatie “Sharing Light” onthuld: meer dan 6.000 kleipotten met zonnekaarsjes, gemaakt door overlevenden, hulpverleners en scholen. De lichten branden elf dagen. De Australische veiligheidsdienst ASIO waarschuwde Joodse organisaties voor een verhoogd aanslagrisico rond de verjaardag; een koninklijke commissie over antisemitisme brengt op 18 december verslag uit. JTA vertelt hoe Hanna Abesidon, die haar vader zag omkomen, ondanks alles trouw blijft aan het Joodse leven in Australië.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/thousands-of-lights-illuminate-bondi-beach-on-1st-anniversary-of-hanukkah-terror-attack/">Times of Israel</a> · <a href="https://www.jta.org/2026/12/04/global/hanukkah-brings-light-after-a-year-of-darkness-for-bondi-beach-victim">JTA</a></div></article>
+<article><h3>Pew: 94 procent van de Amerikaanse Joden viert Chanoeka, een derde ook Kerst</h3><p>Uit een nieuw onderzoek van Pew blijkt dat bijna alle Amerikaanse Joden Chanoeka vieren en dat ongeveer een derde ook Kerst viert. Op Rutgers University kwamen intussen honderden studenten bijeen om de aanval op een Joodse student te veroordelen.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/poll-94-of-us-jews-will-celebrate-hanukkah-a-third-will-mark-christmas/">Times of Israel (Pew)</a> · <a href="https://www.jta.org/2026/12/03/united-states/rutgers-jewish-student-attack-condemned">JTA (Rutgers)</a></div></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Israëlisch-Amerikaanse bloedtest voor reumatische hartziekte zonder koeling</h3><p>Onderzoekers van de Ben-Goerion-universiteit hebben met Harvard Medical School het prototype van een goedkope bloedtest voor reumatische hartziekte ontwikkeld, die geen koelketen nodig heeft. De ziekte treft naar schatting 55 miljoen mensen. De test is nog alleen in laboratoriumserum beproefd; volgende stap zijn bloedmonsters van kinderen in onder meer Brazilië en Oeganda.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israeli-research-could-bring-affordable-rheumatic-heart-disease-test-to-developing-countries/">Times of Israel</a></div></article>
+<article><h3>Ex-gijzelaar Sagui Dekel-Chen brengt zijn gevangenschapsliederen naar Tel Aviv</h3><p>Sagui Dekel-Chen, die tijdens zijn gevangenschap in Gaza liederen in zijn hoofd componeerde, treedt op 21 februari op in het Bronfman-auditorium in Tel Aviv, twee jaar na zijn vrijlating. Eerder speelde hij voor 3.000 mensen op het gazon van kibboets Nir Oz. Zangeres Yehudit Ravitz verkocht bovendien twee reeksen solovoorstellingen binnen een uur uit.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/ex-hostage-sagui-dekel-chen-bringing-his-songs-of-captivity-to-tel-aviv/">Times of Israel</a></div></article>
+<article><h3>Fototentoonstelling “Local Testimony 2026” brengt een jaar nieuws in beeld</h3><p>Uit meer dan 6.000 inzendingen koos de tentoonstelling 151 foto’s en vier video’s die oorlog, rouw, politiek en het dagelijks leven vastleggen. Te zien in het Eretz Israel Museum (MUZA) in Tel Aviv.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/culture/article-917137">Jerusalem Post</a></div></article>
+</section>
+<footer>Samengesteld uit openbare bronnen. Bij tegenstrijdige berichtgeving staan beide lezingen vermeld.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
