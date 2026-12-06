@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – zondag 6 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-06">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Zondag 6 december 2026 · Editie 117</div>
+  <div class="verssig">Bijgewerkt: 06-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Eisenkots Yashar groeit naar 27 zetels nu alle zes B’Yachad-Knessetleden overlopen; hij verwacht zondag aan te kondigen dat hij een regering heeft gevormd, ook zonder de ultraorthodoxe UTJ. Het leger richtte zich in de nacht op Hamas-legerleider Nafez Sabih in Gaza-Stad; of hij het overleefde is onduidelijk. Iran meldt dat vijf olietankers bij Hormuz ontploften, terwijl Saoedi-Arabië een “beslissende reactie” op de Houthi’s aankondigt. In Sydney wordt de aanslag op Bondi Beach een jaar na dato herdacht.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Alle zes B’Yachad-Knessetleden sluiten zich aan bij Eisenkots Yashar, dat daarmee gelijk komt met Likud</h3><p>De zes afgescheiden Knessetleden van Naftali Bennetts B’Yachad gaan op in Gadi Eisenkots Yashar, dat daardoor 27 zetels telt: evenveel als Netanyahu’s Likud. Liran Avisar Ben Horin wordt volgens Hebreeuwse media minister van Financiën in een door Eisenkot geleide regering en zou daarmee de eerste vrouwelijke minister van Financiën van Israël worden. Eisenkot prees hun “moed en toewijding”.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917213">Jerusalem Post</a></div></article>
+<article><h3>Eisenkot meldt zich naar verwachting zondag bij Herzog; rabbijnen van UTJ beraden zich over dienstplichtwet</h3><p>Volgens de Jerusalem Post en Hebreeuwse media gaat Eisenkot president Herzog zondag laten weten dat hij een regering heeft gevormd, met of zonder United Torah Judaism (UTJ). Nieuw sinds gisteren: de rabbijnse leiding van UTJ kwam in Bnei Brak bijeen over zijn dienstplichtwetsvoorstel zonder dat er direct een besluit bekend werd, en de leider van de Joint List bevestigde dat zijn hele partij de poging steunt om Netanyahu te vervangen. Zonder UTJ zou Eisenkot volgens Hebreeuwse media uitgaan van 47 zetels en later onderhandelen.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198">Jerusalem Post</a> · <a href="https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog-december-06-2026/">Times of Israel liveblog</a></div></article>
+<article><h3>Bennett: “serieuze tactische fout”, maar een minderheidsregering “brengt Israël in gevaar”</h3><p>In zijn eerste reactie nadat zijn hele fractie hem verliet, zegt Bennett dat hij Netanyahu weg wil hebben maar zich verzet tegen een coalitie die afhankelijk is van de Joint List en de Haredische partijen. Volgens de Jerusalem Post erkent hij een “serieuze tactische fout” in de gesprekken met Netanyahu en pleit hij opnieuw voor een eenheidsregering; hij verwijt Eisenkot dat die een minderheidsregering verkiest.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/bennett-says-he-wants-netanyahu-out-as-pm-but-minority-government-endangers-israel/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917205">Jerusalem Post</a></div></article>
+<article><h3>Rechtse demonstranten botsen met Haredische jongeren bij huis van UTJ-rabbijn</h3><p>Bij het huis van rabbijn Moshe Hillel Hirsch in Bnei Brak, waar Knessetleden over het dienstplichtkader overlegden, kwam het tot botsingen tussen rechtse demonstranten en ultraorthodoxe jongeren. Likud zegt dat Netanyahu wil dat demonstranten rabbijnenwoningen mijden, om UTJ niet verder te ergeren. Elders stak een groep demonstranten een Chanoeka-kaars aan bij het huis van Yashar-Knessetlid Elisaf Peretz, met een oproep tot een eenheidsregering.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/right-wing-protesters-clash-with-ultra-orthodox-youth-outside-home-of-top-utj-rabbi/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917214">Jerusalem Post</a></div></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Israël richt zich op Hamas-legerleider Nafez Sabih in Gaza-Stad</h3><p>Het leger en de Shin Bet hebben in een nachtelijke aanval de commandant van Hamas’ militaire tak, Nafez Sabih, als doelwit genomen, melden Netanyahu en minister Katz. Het is onduidelijk of hij het overleefde. Sabih is volgens de verklaring de vijfde die die functie bekleedt sinds het begin van de oorlog. Zaterdag meldde het leger al dat twee Hamas-activisten waren gedood, onder wie een plaatsvervangend commandant van een Nukhba-cel.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-december-06-2026/">Times of Israel liveblog</a> · <a href="https://www.jpost.com/israel-news/defense-news/article-917222">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/defense-news/article-917195">Jerusalem Post (zaterdag)</a></div></article>
+<article><h3>Iran beweert dat vijf olietankers explodeerden bij Hormuz; Araghchi: klaar voor diplomatie én nieuwe oorlog</h3><p>De Iraanse Revolutionaire Garde zegt dat vijf tankers explodeerden bij een poging de Straat van Hormuz over te steken en dat zij “illegaal” lading vervoerden; de oorzaak van de explosies is niet toegelicht. Iraans minister Araghchi erkende op het Doha Forum dat Amerikaanse sancties zwaar wegen, maar zei dat Teheran voorbereid is op zowel diplomatie als hernieuwde oorlog. CIA-chef Ratcliffe stelde dat Trump “strategisch geduld” betracht en dat Iran uiteindelijk “door zijn touw heen” raakt.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/">Times of Israel</a> · <a href="https://www.timesofisrael.com/irans-fm-acknowledges-costly-impact-of-us-sanctions-but-shows-no-sign-of-backing-down/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog-december-06-2026/">Times of Israel liveblog</a></div></article>
+<article><h3>Saoedi-Arabië kondigt “beslissende reactie” aan op Houthi-aanvallen; Houthi’s dreigen Riyadh</h3><p>De door Saoedi-Arabië geleide coalitie kondigt een “beslissende militaire reactie” aan op aanvallen van de door Iran gesteunde Houthi’s en riep op tot evacuatie van een brandstofdepot in Sanaa. De Houthi’s antwoordden met de oproep tot evacuatie van belangrijke locaties, waaronder torens, in Riyadh. Eerder deze week raakte een onderschepte Houthi-raket een kantoortoren in de Saoedische hoofdstad.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/houthis-threaten-to-hit-riyadh-towers-after-saudis-urge-evacuation-of-sanaa-fuel-depot/">Times of Israel</a></div></article>
+<article><h3>Danon vraagt VN-Veiligheidsraad Syrië-vergadering te vervroegen na poging tot aanslag</h3><p>Israëls VN-ambassadeur Danon vraagt de voorzitter van de Veiligheidsraad in een spoedbrief de Syrië-vergadering, nu gepland voor vrijdag 11 december, naar voren te halen. Aanleiding is de gedode gewapende groep in de door Israël gecontroleerde bufferzone in Zuid-Syrië, waarover we eerder berichtten. Ynet meldt dat het leger heeft onthuld hoe de troepen de gewapende cel stopten.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/defense-news/article-917208">Jerusalem Post</a> · <a href="https://www.ynetnews.com/article/rj4e4vfx7e">Ynet</a></div></article>
+<article><h3>Vredesraad: “enorme druk” op Israël uitgeoefend; regionale leiders vinden het te weinig, te laat</h3><p>Nickolay Mladenov, hoge vertegenwoordiger voor Gaza van Trumps Vredesraad, zegt dat het orgaan humanitaire maatregelen van Israël wist af te dwingen. Topfunctionarissen uit buurlanden vinden dat die eerder haalbaar waren geweest. Volgens een veiligheidsbron van Kan zal de internationale stabilisatiemacht naar verwachting in januari Gaza binnenkomen, maar blijft de vraag of Hamas kan worden ontwapend open: “de wapens van Hamas gaan nergens heen”.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/board-of-peace-says-it-exerted-massive-pressure-on-israel-but-regional-leaders-say-it-wasnt-enough/">Times of Israel</a> · <a href="https://www.israelnieuws.nl/post/kan-news-de-hele-wereld-is-op-weg-naar-gaza-maar-de-wapens-van-hamas-gaan-nergens-heen">Israelnieuws</a></div></article>
+<article><h3>Politie: Palestijnse man vermoedelijk vermoord in Westelijke Jordaanoever; vijf gewonden bij schietpartij bij Nazareth</h3><p>Israëlische en Palestijnse politie onderzoeken de vermoedelijke moord op een 35-jarige Palestijn in a-Sawahreh, oostelijk van Jeruzalem; drie Palestijnen uit Oost-Jeruzalem zijn aangehouden. Bij Nazareth raakten zaterdag vijf mensen gewond bij een criminele schietpartij, één ernstig; Route 60 werd afgesloten voor onderzoek.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog_entry/west-bank-man-apparently-murdered-three-east-jerusalem-palestinians-arrested-police/">Times of Israel liveblog</a> · <a href="https://www.jpost.com/israel-news/article-917201">Jerusalem Post</a></div></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Amerikaanse defensiegigant Anduril opent kantoor in Tel Aviv</h3><p>Anduril vestigt zich officieel in Israël, meldt CTech. Het bedrijf wil dichter bij de Israëlische defensietechnologie-startups en het kapitaal rond die sector zitten en ziet kansen om Israëlische producten in de VS en daarbuiten af te zetten. Anduril werkt al samen met Elbit en diende eerder voorstellen in bij het ministerie van Defensie voor drone-afweer.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/tzzlm6q6m">CTech</a></div></article>
+<article><h3>Adtech-bedrijf Teads schrapt 17 procent van de banen</h3><p>Teads snijdt volgens CTech in zijn personeelsbestand terwijl schulden en dalende omzet de crisis verdiepen. Het bericht past in een jaar met veel ontslagen in de Israëlische hightech.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/qjhufnzjx">CTech</a></div></article>
+<article><h3>Air Canada vliegt weer op Israël, tickets ongeveer 30 procent duurder</h3><p>Na acht maanden onderbreking hervat Air Canada de directe route Tel Aviv–Toronto met vier vluchten per week. Een retourticket economy kost in december gemiddeld 1.155 dollar, tegen 890 dollar een jaar eerder. Ryanair en easyJet vliegen nog niet op Israël.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/7avv0zry4">CTech</a></div></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Bondi Beach herdenkt aanslag van vorig jaar: zo’n 15.000 mensen verwacht onder zware beveiliging</h3><p>Bij de herdenking van de aanslag van 14 december 2025, waarbij 15 mensen omkwamen tijdens een Chanoeka-viering, worden zondag ongeveer 15.000 mensen verwacht, georganiseerd door Chabad Bondi. Premier Albanese noemt het weekend “zeer moeilijk” voor de Joodse gemeenschap en zegt dat er meer kan worden gedaan tegen antisemitisme. Organisatoren verwachten “een van de krachtigste avonden” die het land zag.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/australian-pm-says-more-can-be-done-on-antisemitism-ahead-of-bondi-attack-anniversary/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog-december-06-2026/">Times of Israel liveblog</a></div></article>
+<article><h3>Antisemitische graffiti in de Joodse wijk van Rome</h3><p>Op twee gebouwen in de historische Joodse wijk van Rome is “Nazi Israel” gespoten, in een gecoördineerde actie in de nacht. De Italiaanse antiterreurpolitie zoekt vier verdachten; de leuzen verwijzen naar recente brandstichtingen bij kerken op de Westelijke Jordaanoever.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/article-917193">Jerusalem Post</a></div></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Onderzoekstoren in Yatir-bos nuanceert gangbare ideeën over bomen en klimaat</h3><p>Israëlprijswinnaar Dan Yakir doet al ruim 25 jaar onderzoek in het Yatir-bos in de Negev en heeft het inzicht in de relatie tussen bomen en klimaat veranderd, schrijft de Times of Israel. De onderzoekstoren is gebouwd van oud scrapmetaal en stelt de vraag of bossen de aarde ook kunnen opwarmen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/can-planting-forests-warm-the-earth-israeli-scrap-metal-research-tower-uproots-assumptions/">Times of Israel</a></div></article>
+<article><h3>Jeruzalem Joods Filmfestival geopend met eerbetoon aan Volker Schlöndorff</h3><p>Het Chanoeka-festival opende met de film Visitation van de Oscarwinnende Duitse regisseur Volker Schlöndorff, die werd geëerd. Acteur Michael Rapaport is bij de slotavond aanwezig. Daarnaast wordt de bekroonde Gaza-documentaire “NAZA” vanaf 7 december gratis online gestreamd, ook in Israël.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/culture/article-917206">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/culture/article-917211">Jerusalem Post</a></div></article>
+<article><h3>Natste winterstart in 35 jaar in Israël</h3><p>Volgens Ynet kent Israël de natste start van de winter in 35 jaar, en de weersverwachting meldt nog meer regen.</p><div class="bron">Bron: <a href="https://www.ynetnews.com/environment/article/hyrucc11l7l">Ynet</a></div></article>
+</section>
+<footer>Samengesteld uit openbare bronnen. Bij tegenstrijdige berichtgeving staan beide lezingen vermeld.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
