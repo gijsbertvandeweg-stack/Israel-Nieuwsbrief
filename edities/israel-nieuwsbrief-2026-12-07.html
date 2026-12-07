@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – maandag 7 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-07">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Maandag 7 december 2026 · Editie 118</div>
+  <div class="verssig">Bijgewerkt: 07-12-2026 05:45 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Gadi Eisenkot heeft president Herzog laten weten dat hij een (minderheids)regering heeft gevormd, steunend op Arabische partijen; de Knesset moet binnen zeven dagen het vertrouwen uitspreken. Israël en Hamas bevestigen de dood van Hamas-legerleider Nafez Sabih. De Houthi’s troffen een toren in Riyad en Iraanse hackers bedreigden Eisenkots dochter. De OESO verhoogt de groeiprognose voor Israël naar 5,9%.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Eisenkot meldt president Herzog dat hij een regering heeft gevormd – minderheidskabinet zonder UTJ</h3><p>Gadi Eisenkot liet zondagavond, minder dan drie uur voor het verstrijken van zijn mandaat, weten dat hij een regering kan vormen. Het wordt een minderheidskabinet van Yashar en drie andere partijen (47 Knessetleden) met steun van buitenaf van de Arabisch-Israëlische partij Ra’am en, indien nodig, de Joint List, samen 19 zetels. Onderhandelingen met United Torah Judaism (UTJ) over een dienstplichtkader strandden. Eisenkot noemt het een “noodregering” die hij daarna wil verbreden, en houdt zijn uitnodiging aan Likud open; volgens Kan News beloofde hij nieuwe verkiezingen als uitbreiding snel mislukt. Binnen zeven dagen moet de Knesset met gewone meerderheid het vertrouwen uitspreken.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917326">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917323">Jerusalem Post (Kan News)</a></div></article>
+<article><h3>Hevige reacties: Likud waarschuwt voor “terreursteun”, Joodse organisaties verdeeld</h3><p>Likud verwijt Eisenkot een minderheidsregering te kiezen die wordt “gecontroleerd door terreursteunende partners” en zegt dat alleen eenheid het antwoord is. Eisenkot zelf stelt dat alle pogingen tot een “echte” eenheidsregering werden afgewezen. In de VS prijst de koepel Jewish Federations “Israëls levendige democratie”, noemt J Street het een “historische kans” en noemt ZOA het “beangstigend gevaarlijk” dat een regering op Arabische partijen leunt. Democratisch senaatsleider Chuck Schumer ziet een kans voor de VS om de relatie met Israël bij te stellen; hij zegt dat Netanyahu Israël “schade heeft toegebracht”.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/article-917327">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917344">Jerusalem Post (ZOA)</a> · <a href="https://www.timesofisrael.com/liveblog-december-7-2026/">Times of Israel liveblog</a></div></article>
+<article><h3>Vader van vermoorde gijzelaar begint hongerstaking voor huis van Eisenkot; haredi-protest bij UTJ-medewerker</h3><p>Volgens de Jerusalem Post kondigt de vader van een gedode gijzelaar een hongerstaking aan bij Eisenkots woning vanwege de voorgestelde regering. Ook meldt N12 dat ultraorthodoxe demonstranten protesteerden bij het huis van UTJ-functionaris David Shapira. De Shin Bet versterkt de beveiliging van Eisenkot.</p><div class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917333">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917339">Jerusalem Post (beveiliging)</a></div></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Leger bevestigt: Hamas-legerleider Nafez Sabih gedood bij luchtaanval op Gaza-Stad</h3><p>Nieuw sinds gisteren: Israël en Hamas bevestigen dat Nafez Sabih (52), de vijfde chef van de militaire tak sinds de oorlog, zondagochtend omkwam bij een aanval op een appartementencomplex in Gaza-Stad. Volgens Palestijnse media vielen er vier doden, onder wie een zesjarig kind. Leger en Shin Bet zeggen dat hij de ontwapening van Hamas en demilitarisering van Gaza dwarsboomde. Een Israëlische piloot beschrijft de operatie in regen en wind als “een beetje uitdagend”. Israelnieuws.nl schrijft zijn naam als Nafid Zibeh en citeert een analist die stelt dat het doden van leiders weinig verandert in Gaza. Daarnaast meldt de liveblog een aanval waarbij twee doden vielen; het doelwit was volgens berichten een Hamas-onderbevelhebber.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/defense-news/article-917337">Jerusalem Post</a> · <a href="https://www.israelnieuws.nl/post/isra%C3%ABl-blijft-hamas-leiders-doden-maar-er-verandert-weinig-in-gaza">Israelnieuws.nl</a> · <a href="https://www.timesofisrael.com/liveblog-december-7-2026/">Times of Israel liveblog</a></div></article>
+<article><h3>Houthi’s treffen wolkenkrabber in Riyad met drone</h3><p>Nieuw sinds de dreiging van gisteren: de Houthi’s troffen zondag met een drone de Al Faisaliah-toren in Riyad, zegt de Saoedische civiele defensie. Er was beperkte schade en er waren geen gewonden. De Houthi’s noemen het vergelding voor een Saoedische aanval op Sanaa. Een Saoedische gezant verweet Iran op het Doha Forum de Houthi’s te steunen; de Iraanse viceminister stelde dat zij “niemands marionet” zijn.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/">Times of Israel</a></div></article>
+<article><h3>Iraanse hackers bedreigen dochter van Eisenkot</h3><p>De Iran-gelinkte hackersgroep Handala publiceerde op Telegram foto’s en documenten over Eisenkots familie en sprak doodsbedreigingen uit aan het adres van zijn dochter. Volgens Haaretz lijkt veel materiaal openbaar beschikbaar; of er echt is ingebroken, is onduidelijk. De Nationale Cyberdienst wil niet ingaan op beweerde hacks van privé-apparaten. De VS beschouwt Handala als een operatie van de Iraanse inlichtingendienst.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/iran-linked-hackers-threaten-eisenkots-daughter-publish-personal-photos/">Times of Israel</a></div></article>
+<article><h3>Vijf Israëliërs aangeklaagd voor spionage voor Iran tegen cryptobetaling</h3><p>Vijf twintigers uit het centrum van het land, onder wie een IDF-soldaat, zijn aangeklaagd voor contact met een buitenlandse agent. Via Telegram kregen ze opdracht militaire bases en woningen van veiligheidsmensen te fotograferen; ook zou een opdracht zijn gegeven om chloor te plaatsen. Een zesde verdachte werd ook gearresteerd, maar het is onduidelijk of die wordt vervolgd.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/5-israelis-among-them-a-soldier-accused-of-spying-for-iran-in-exchange-for-crypto/">Times of Israel</a></div></article>
+<article><h3>Kroatië zet IRGC-kolonel uit vanwege complotten in Europa</h3><p>Volgens berichten stuurt Kroatië militair attaché Seyed Mahmoud Mohagheghpour weg, die verdacht wordt van het plannen van aanslagen en sabotage tegen Iraanse oppositieleden, Israël-gelieerde personen en Joodse locaties. Hij werd eerder al uit Berlijn gezet.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/croatia-said-to-expel-irgc-colonel-serving-as-military-attache-over-europe-plots/">Times of Israel</a></div></article>
+<article><h3>Libanon: pro-Hezbollah-onrust gaat door, president Aoun waarschuwt</h3><p>Na de inbeslagname van explosieven die aan Hezbollah worden gelinkt, blijven aanhangers protesteren; er werden handgranaten tegen veiligheidstroepen gebruikt. President Aoun zegt dat de protesten “alleen de vijanden van Libanon dienen”, de premier spreekt van “oorlogsvoering”. Hezbollah belooft de druk aan te houden.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/lebanons-aoun-warns-against-escalation-as-pro-hezbollah-unrest-continues/">Times of Israel</a></div></article>
+<article><h3>Hooggerechtshof eist uitleg van leger en politie over sloop van Palestijnse huizen door kolonisten</h3><p>Het Hooggerechtshof heeft een voorwaardelijk bevel uitgevaardigd tegen leger, politie en Defensie in een zaak over het dorp Ein al-Duyuk al-Tahta bij Jericho, waar in februari 13 huizen werden gesloopt. Ze moeten uitleggen waarom ze de sloop niet stopten en waarom er geen onderzoek of aanklachten volgden. Een advocaat van de bewoners spreekt van “systematisch geweld” met steun van leger en politie; de overheidsreactie volgt nog.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/high-court-issues-order-against-police-idf-over-settler-demolitions-of-palestinian-homes/">Times of Israel</a></div></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Israël dringt aan op sneller overstappen naar post-quantum-encryptie</h3><p>De Nationale Cyberdienst (INCD) roept organisaties op de overgang naar geavanceerde encryptie te versnellen, nadat Anthropic en OpenAI meldden dat AI-onderzoek kwetsbaarheden in cryptografie heeft ontdekt. De bedrijven zeggen dat er geen directe dreiging is. Experts stellen dat de meeste Israëlische organisaties nog niet zijn begonnen. De INCD publiceert de komende weken richtlijnen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israel-urges-faster-shift-to-advanced-encryption-after-ai-finds-weaknesses/">Times of Israel</a></div></article>
+<article><h3>OESO verhoogt groeiverwachting Israël naar 5,9%, maar waarschuwt voor afhankelijkheid van Nvidia</h3><p>De OESO verwacht voor 2026 en 2027 een groei van 5,9%, vooral door wereldwijde vraag naar AI. Productie in het buitenland op basis van Israëlische technologie levert bijna de helft van de verwachte groei. Zonder het effect van bedrijven als Nvidia zou de groei volgens de OESO 3,1% zijn. De organisatie dringt aan op infrastructuurinvesteringen en het afschaffen van inefficiënte belastingvoordelen.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/2x9kaa7h6">CTech/Calcalist</a></div></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Archeologische vondsten verlichten het Chanoeka-verhaal</h3><p>Rond Chanoeka zijn drie vondsten gepresenteerd: een Hasmonese munt uit de tijd van Alexander Jannaeus, gevonden door een tienervrijwilliger in de Jordaanvallei, met een ontwerp dat nog op de moderne twee-sjekelmunt staat; een kleizegel van de Griekse godin Tyche uit grond van de Tempelberg; en een munt van Antiochus IV met een oorlogsolifant uit Nes Ziona.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/trio-of-new-archaeological-finds-illuminates-hanukkahs-complex-history/">Times of Israel</a></div></article>
+<article><h3>Rabbijnen van UTJ beraden zich over aansluiting bij coalitie</h3><p>Volgens de liveblog van Times of Israel zou de UTJ-leider een invloedrijke rabbijn raadplegen over de vraag of de partij toetreedt. Eerder deze weekend botsten rechtse demonstranten met haredi-jongeren bij het huis van een UTJ-rabbijn.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/liveblog-december-7-2026/">Times of Israel liveblog</a></div></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Haifa viert samenleven: chanoekia, kerstboom en maanlantaarn naast elkaar</h3><p>Burgemeester Yona Yahav opende zondagavond het jaarlijkse festival “Feest der Feesten” met een lichtceremonie in de Duitse Kolonie waarbij een chanoekia, een kerstboom en een halve maan samen werden verlicht.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/culture/article-917336">Jerusalem Post</a></div></article>
+<article><h3>Toerismemaand trekt tienduizenden bezoekers</h3><p>Bijna 1.000 hotels, attracties en lokale aanbieders gaven in november korting van 25% of meer in een initiatief van het ministerie van Toerisme om binnenlands reizen te stimuleren; er waren onder meer rondleidingen van 18 sjekel.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/culture/article-917335">Jerusalem Post</a></div></article>
+</section>
+<footer>Samengesteld uit openbare bronnen. Bij tegenstrijdige berichtgeving staan beide lezingen vermeld.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
