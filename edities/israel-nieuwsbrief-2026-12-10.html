@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – donderdag 10 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-10">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Donderdag 10 december 2026 · Editie 120</div>
+  <div class="verssig">Bijgewerkt: 10-12-2026 05:44 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Eisenkot heeft met een akkoord met UTJ de weg vrijgemaakt voor de stemming over zijn regering vandaag om 14.00 uur; zonder de Joint List haalt hij volgens de Times of Israel 59 tegen 50 stemmen. In Libanon liepen pro-Hezbollah-protesten uit op botsingen met het leger, en Trump zinspeelt op een nieuwe aanval op Irans Pickaxe Mountain. Een Houthi-raket raakte de Kingdom Tower in Riyadh. Israël blijkt derde ter wereld in techsalarissen en hoort bij de gelukkigste landen volgens een studie.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Vertrouwensstemming over regering-Eisenkot vandaag; akkoord met UTJ levert 59 stemmen op</h3><p>Yashar van Gadi Eisenkot sloot woensdag een coalitieakkoord met United Torah Judaism (UTJ), waarmee de partij na jaren breekt met het blok van Netanyahu. UTJ krijgt volgens de Times of Israel zo’n 700 miljoen dollar aan toezeggingen, sleutelposities en vetorecht bij de dienstplantwijfels rond yeshivastudenten. Twee UTJ-Kamerleden, Stark en Porush, tekenden niet en Stark zou van zijn rabbijn te horen hebben gekregen tegen te stemmen; ook Yashar-Kamerlid Peretz zou tegenstemmen, terwijl collega Tropper zijn zetel opgaf. Toch komt Eisenkot volgens de krant op 59 stemmen tegen 50, dus zonder de Joint List. De stemming staat gepland voor donderdag 14.00 uur; Netanyahu noemt het de “grootste fraude uit de Israëlische geschiedenis” en honderden aanhangers protesteerden bij de Knesset.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog-december-10-2026/">Times of Israel (liveblog 10 dec)</a> · <a href="https://www.timesofisrael.com/liveblog-december-09-2026/">Times of Israel (liveblog 9 dec)</a></div></article>
+<article><h3>Dit staat er in het regeerakkoord: staatsonderzoek naar 7 oktober, aanpak van kolonistengeweld</h3><p>De richtlijnen van de beoogde regering beloven een staatscommissie over 7 oktober die ook het decennium daarvoor onderzoekt, een vijfjarenplan tegen misdaad in de Arabische samenleving en snel werk aan grondwettelijke hervorming. Op buitenlands gebied roepen ze niet op tot een regimewissel in Iran, maar wel tot het tegenhouden van een nucleair Iran, het ontmantelen van Hamas en het aanpakken van extremistische kolonisten. Het blok schrapte al een wet die benoemingen van rechters politiseerde. Tegenstanders in Likud en rond Netanyahu wijzen op omkeringen van eerder beleid; het leger zou de nieuwe minister van Defensie vragen Smotrichs functie bij Defensie op te heffen.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/full-text-the-basic-guidelines-of-the-38th-government/">Times of Israel (richtlijnen)</a> · <a href="https://www.timesofisrael.com/coalition-deal-indicates-eisenkot-will-act-to-rein-in-settler-violence-settlement-expansion/">Times of Israel (kolonisten)</a> · <a href="https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/">Times of Israel (ministers)</a> · <a href="https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/">Times of Israel (rechterlijke macht)</a></div></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Trump zinspeelt op aanval op Irans nucleaire “Pickaxe Mountain”</h3><p>Op het Hanukkafeest in het Witte Huis zei Trump dat de VS “misschien nog één” nucleaire locatie te doen hebben, de berg Pickaxe Mountain. Tegelijk meldt de New York Times dat de CENTCOM-chef, admiraal Cooper, op 15 februari waarschuwde dat er “geen plan” was om de beoogde uitkomst van de oorlog met Iran te bereiken. Ondertussen sluit Iran overheidskantoren en bedrijven om brandstof te besparen.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog_entry/days-before-war-with-iran-centcom-chief-warned-more-rigorous-planning-was-required-nyt/">Times of Israel (NYT-memo)</a> · <a href="https://www.timesofisrael.com/liveblog_entry/iran-shuts-government-offices-businesses-to-conserve-fuel-as-war-strains-energy-supplies/">Times of Israel (Iran)</a></div></article>
+<article><h3>Libanon: rellen van Hezbollah-aanhangers, Israël en Libanon praten donderdag militair</h3><p>Aanhangers van Hezbollah blokkeerden woensdag met brandende banden wegen, waaronder de weg naar de luchthaven van Beiroet, uit protest tegen het doorverwijzen van een zaak over een in beslag genomen vrachtwagen met explosieven naar het Gerechtelijk Hof. Er waren botsingen met het leger en gewonden onder de veiligheidstroepen; het leger heropende de wegen na uren. Volgens de Times of Israel voeren Israël en Libanon donderdag per video militaire gesprekken.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/">Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog_entry/israel-lebanon-to-hold-military-to-military-talks-by-video-tomorrow/">Times of Israel (militaire gesprekken)</a></div></article>
+<article><h3>Gaza: twee Hamas-commandanten gedood; VN-organisatie zegt dat Hamas schuilplaats bezette</h3><p>Het Israëlische leger zegt dat twee Hamas-commandanten bij afzonderlijke aanvallen in Gaza-Stad zijn gedood, terwijl een winterstorm het gebied treft. Een UNRWA-functionaris vertelde de New York Times dat Hamas een door de VN gerund onderkomen ruim een maand had overgenomen. Palestijnse berichten over een 8-jarig meisje dat door een Israëlische drone zou zijn gedood, kende het leger naar eigen zeggen niet.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-says-two-hamas-commanders-killed-in-gaza-strikes-winter-storm-batters-enclave/">Times of Israel</a> · <a href="https://www.timesofisrael.com/unrwa-chief-says-agency-briefly-closed-four-gaza-shelters-due-to-hamas-interference/">Times of Israel (UNRWA)</a></div></article>
+<article><h3>Westelijke Jordaanoever: ontsnapte Palestijnse gedetineerde doodgeschoten door lid Civiele Administratie</h3><p>Een Palestijnse gedetineerde ontsnapte uit militaire hechtenis en werd doodgeschoten door een gewapende man, die volgens het leger lid is van de Civiele Administratie. Aparte berichten melden dat Israëlische troepen de PFLP-functionaris Khalida Jarrar opnieuw arresteerden, die eerder in de gijzelaarsdeal vrijkwam. Een mensenrechtengroep telde ruim 1.200 incidenten van kolonistengeweld tijdens het olijvenoogstseizoen.</p><div class="bron">Bronnen: <a href="https://www.timesofisrael.com/palestinian-detainee-escapes-idf-custody-is-shot-dead-by-civil-administration-member/">Times of Israel</a> · <a href="https://www.timesofisrael.com/israel-rearrests-senior-pflp-member-khalida-jarrar-who-was-released-in-hostage-deal/">Times of Israel (Jarrar)</a></div></article>
+<article><h3>Nieuw: Houthi-raket raakt Kingdom Tower in Riyadh, 13 gewonden</h3><p>Saudi-Arabië meldt dat een Houthi-raket de bekende toren in Riyadh trof, waarbij 13 gewonden vielen; twee andere raketten werden onderschept. De Saoedische prins gaf opdracht tot onmiddellijk herstel. Eerder deze week trof een Houthi-drone al een wolkenkrabber in de stad.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/saudi-arabia-reports-13-wounded-in-houthi-missile-strike-on-iconic-riyadh-tower/">Times of Israel</a></div></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Israël derde ter wereld in salarissen voor techwerknemers</h3><p>Volgens een nieuw rapport verdient een Israëlische techwerknemer mediaan 119.300 dollar per jaar, achter Zwitserland (145.400) en de VS (120.800). De sterke sjekel drijft de kosten voor het inhuren van lokale ingenieurs op. De sector is goed voor 9,5% van de economie.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israel-has-third-highest-tech-salaries-in-the-world-nearly-on-par-with-us-study/">Times of Israel</a></div></article>
+<article><h3>Financiën wil grootste belastinghervorming in 15 jaar: 30 miljard sjekel aan voordelen weg</h3><p>Het ministerie van Financiën overweegt btw-vrijstellingen op groente en fruit te schrappen en voordelen voor ouders en reservisten te beperken, terwijl de inkomstenbelasting vooral voor hoge inkomens daalt. Aanleiding zijn de gestegen defensie-uitgaven en de begroting voor 2027. Critici, onder wie de vakbond National Labor Federation, zeggen dat werknemers de rekening krijgen; de plannen zijn nog voorstellen en moeten nog door de nieuwe regering.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/finance-ministry-eyes-sweeping-tax-overhaul-that-would-cut-nis-30b-worth-of-benefits/">Times of Israel</a></div></article>
+<article><h3>El Al stelt hervatting vluchten naar Dubai uit tot eind januari</h3><p>De luchtvaartmaatschappij schuift de terugkeer naar Dubai door tot het einde van januari.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/liveblog_entry/el-al-pushes-back-resumption-of-dubai-flights-until-end-of-january/">Times of Israel</a></div></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>ACE en Beitili sluiten op sjabbat na overname door charedische investeerder</h3><p>Na de verkoop aan investeerder Ronen Ganon (circa 53 miljoen dollar) sluiten de winkelketens ACE, Beitili, Auto Depot en Urban op sjabbat; ongeveer de helft van de 66 winkels was nog open. De nieuwe eigenaar wil de omzet compenseren met meer uren door de week en op zaterdagavond.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/retail-chains-ace-beitili-to-close-for-shabbat-after-sale-to-haredi-investor/">Times of Israel</a></div></article>
+<article><h3>Eerste openbare chanoeka-aansteking van de Joodse gemeenschap in Qatar</h3><p>In een hotel in Doha staken zo’n 65 mensen, onder wie Qatarese functionarissen en diplomaten, de lichten aan. De Qatarese premier zei dat Joden in de Arabische wereld als burgers behandeld moeten worden. Dit betekent geen diplomatieke banden met Israël.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/qatars-jewish-community-holds-its-first-public-hanukkah-lighting/">Times of Israel</a></div></article>
+<article><h3>Auschwitz-overlevende Ginette Kolinka (101) overleden</h3><p>De Franse Ginette Kolinka, overlevende van Auschwitz, is op 101-jarige leeftijd overleden.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/liveblog_entry/ginette-kolinka-101-year-old-french-survivor-of-auschwitz-passes-away/">Times of Israel</a></div></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Israël hoort bij de landen waar mensen het best “opbloeien”, ondanks jaren oorlog</h3><p>Een studie onder ruim 200.000 mensen in 22 landen (onder meer Baylor, Harvard en Gallup) plaatst Israël bij de landen met de hoogste scores voor welzijn, ondanks de oorlog sinds oktober 2023. Betekenis, sociale steun en vrijwilligerswerk blijken sterke voorspellers.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/global-study-finds-israel-among-highest-flourishing-countries-despite-years-of-war/">Times of Israel</a></div></article>
+<article><h3>Ex-gijzelaar Eli Sharabi eert vermoorde vrouw en dochters met nieuw Shalva-centrum</h3><p>Sharabi kondigde op een gala aan dat een nieuw Shalva-centrum in Ashkelon, voor mensen met een beperking en trauma, de herinnering aan zijn familie levend houdt.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/eli-sharabi-to-honor-slain-wife-and-daughters-with-new-shalva-center/">Times of Israel</a></div></article>
+<article><h3>Skigebied op de Hermon gaat open na sneeuwval</h3><p>Het skigebied op de Hermon gaat open nu er sneeuw valt.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/liveblog_entry/mount-hermon-ski-resort-set-to-open-amid-snowfall/">Times of Israel</a></div></article>
+</section>
+<footer>Samengesteld uit openbare bronnen. Bij tegenstrijdige berichtgeving staan beide lezingen vermeld.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
