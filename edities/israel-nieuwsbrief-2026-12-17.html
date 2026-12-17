@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – donderdag 17 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-17">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Donderdag 17 december 2026 · Editie 127</div>
+  <div class="verssig">Bijgewerkt: 17-12-2026 05:38 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>De Knesset heeft de omroepwet van Karhi ingetrokken, en de voorbereidingen voor het staatsonderzoek naar 7 oktober gaan door. Een verdwaalde IDF-granaat doodde vier Nepalese VN-vredeshandhavers bij de Hermon. De Board of Peace blijft ontwapening van Hamas eisen, en Iran probeert de Amerikaanse blokkade te doorbreken. Eisenkot ontmoet volgende week Trump, met Iran als hoofdthema.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2><article><h3>Knesset schrapt omroepwet van Karhi</h3><p>In de vroege ochtend van donderdag stemde de Knesset met 58-42 voor intrekking van de omroepwet van ex-minister Shlomo Karhi. Die wet gaf nieuwe tv-nieuwszenders weinig toezicht en haalde de scheiding tussen eigenaar en nieuwsredactie weg. Communicatieminister Efrat Rayten spreekt van een mislukte poging om de vrije media te beteugelen en kondigt een nieuwe hervorming aan; Karhi zegt dat dit 'niet het laatste woord' is.</p><div class="bron">Bron: <a href="https://www.ynetnews.com/article/byahxhe11qe">Ynet</a> · <a href="http://www.jpost.com/israel-news/article-918470">JPost</a></div></article><article><h3>Onderzoek naar 7 oktober: kandidaten voor voorzitterschap gesproken</h3><p>Hooggerechtshof-president Isaac Amit sprak woensdag met oud-president Esther Hayut en Uzi Fogelman over het voorzitterschap van de staatscommissie naar 7 oktober. De regering keurde de commissie maandag unaniem goed; Amit benoemt de vijf leden zelf en maakt de samenstelling bekend zodra die compleet is.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/article-918392">JPost</a></div></article><article><h3>Veiligheidskabinet van Eisenkot: wie zit erin?</h3><p>Het veiligheidskabinet telt acht leden onder voorzitterschap van premier Gadi Eisenkot, onder wie Avigdor Liberman (waarnemend premier en defensie), Yair Lapid (buitenlandse zaken), Liran Avisar Ben-Horin (financiën) en Yair Golan (openbare veiligheid). Het kabinet kwam dinsdag voor het eerst bijeen.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-918371">JPost</a></div></article><article><h3>Haredi-deal was nog niet getekend toen Eisenkot 'regering gevormd' meldde</h3><p>Volgens een door de Jerusalem Post aangehaald bericht van de New York Times was het akkoord met UTJ nog niet ondertekend toen Eisenkot op 6 december aan president Herzog meldde dat hij een coalitie had. Netanyahu zou geprobeerd hebben de deal te dwarsbomen; de handtekening volgde op 9 december en de Knesset bevestigde Eisenkot een dag later met 58-50.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-918423">JPost</a></div></article><article><h3>Eisenkots eerste ontmoeting met Trump: Iran bovenaan</h3><p>Volgende week ontmoet Eisenkot voor het eerst president Trump. Naast Iran staan Gaza, Syrië en Libanon op de agenda. Analisten verwachten dat Washington vooral escalatie wil vermijden; Trump zou publiekelijk kunnen aandringen op concessies in Syrië of Libanon.</p><div class="bron">Bron: <a href="http://www.jpost.com/israel-news/politics-and-diplomacy/article-918377">JPost</a></div></article><article><h3>Spanning rond protesten in Jeruzalem</h3><p>Na gewelddadige aanvallen op burgers tijdens een demonstratie in Jeruzalem opende de politie een speciaal onderzoek. Minister Yair Golan overlegt met de politiechef over geweld en ophitsing; Likud beschuldigt hem van dictatoriale neigingen en roept op tot protest, terwijl Lapid zich 'beschaamd' noemt over racistische aanvallen op Arabische Israëliërs.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-election-2026/2026-12-16/live-updates-918355">JPost live</a></div></article></section><section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2><article><h3>Verdwaalde IDF-granaat doodt vier VN-vredeshandhavers in Syrië</h3><p>Een Israëlische artilleriegranaat raakte bij de Hermon een VN-post van UNDOF; vier Nepalese vredeshandhavers kwamen om. Het leger spreekt van een afgedwaalde granaat van een reservebatterij en stelde een onderzoekscommissie in. Nepal noemt de aanval 'verwerpelijk', Syrië eist terugtrekking uit de bufferzone en Lapid betuigde zijn diepe medeleven.</p><div class="bron">Bron: <a href="https://www.jta.org/2026/12/16/israel/idf-says-it-inadvertently-shelled-un-post-in-syria-4-peacekeepers-killed">JTA</a> · <a href="https://www.jpost.com/middle-east/article-918425">JPost</a></div></article><article><h3>Board of Peace houdt vast aan ontwapening Hamas; Israël ontkent politiedeal</h3><p>De Board of Peace herhaalt dat Hamas volledig moet ontwapenen en dat Israël het Gazaplan al onder Netanyahu aanvaardde. Het kantoor van Eisenkot ontkent een bericht dat 4.000 politieagenten van de Palestijnse Autoriteit in Egypte zouden trainen; Likud verwijt de regering te zwichten voor druk, de regering zegt dat de besluiten van de vorige regering stammen.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/article-918346">JPost</a> · <a href="https://worldisraelnews.com/eisenkot-denies-gaza-police-deal-as-likud-accuses-him-of-surrendering-to-pressure/">World Israel News</a></div></article><article><h3>Iran probeert Amerikaanse blokkade te doorbreken</h3><p>Iraanse functionarissen zeggen 'concrete stappen' te zetten tegen de Amerikaanse blokkade, terwijl de Houthi's melden zes aanvallen op Saoedi-Arabië te hebben uitgevoerd. Iraanse staatsmedia melden branden op tankers in de Straat van Hormuz; onafhankelijke bevestiging is beperkt.</p><div class="bron">Bron: <a href="https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-16-2026">Khaleej Times</a></div></article></section><section><h2 class="blok">💻 Techniek &amp; Economie</h2><article><h3>Minister van Financiën wil regionale economische projecten nieuw leven inblazen</h3><p>Minister Liran Avisar Ben-Horin sprak met de VAE-ambassadeur over herstart van het IMEC-corridorproject en 'Project Prosperity', de water-en-energiedeal tussen Israël, Jordanië en de VAE. Ook premier Eisenkot ontving de ambassadeur eerder die dag.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/article-918452">JPost</a></div></article></section><section><h2 class="blok">✡️ Religieus Nieuws</h2><article><h3>Omgegooide menora in Brooklyn op laatste chanoekaavond</h3><p>In Prospect Heights (Brooklyn) werd op de laatste avond van chanoeka een openbare menora omvergeduwd en verbrijzeld. De politie heeft de verdachte op de beveiligingsbeelden nog niet geïdentificeerd.</p><div class="bron">Bron: <a href="https://www.jta.org/2026/12/14/ny/a-brooklyn-menorah-is-toppled-and-smashed-to-pieces">JTA</a></div></article></section><footer>Samengesteld uit openbare bronnen. Een aantal sites was vandaag niet rechtstreeks bereikbaar, dus deze editie is korter dan normaal.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
