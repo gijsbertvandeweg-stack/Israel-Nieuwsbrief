@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – vrijdag 18 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-18">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Vrijdag 18 december 2026 · Editie 128</div>
+  <div class="verssig">Bijgewerkt: 18-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Eisenkot ontmoet Trump volgende week dinsdag in Mar-a-Lago, met Iran en Gaza bovenaan de agenda. Thuis blijft de spanning hoog: Netanyahu veroordeelt voor het eerst het geweld bij rechtse protesten, en de regering keurt de eerste nieuwe nederzettingsplannen goed terwijl Liberman buitenposten wil slopen. Iran viel in één dag minstens acht olietankers aan, en na de dodelijke granaat in Syrië eisen VN-gezanten Israëlisch vertrek. Positief: een deal van $5 miljard met Duitsland en een Israëlisch landbouwexperiment in de ruimte.</p></div><section><h2 class="blok">🏛️ Politiek</h2><article><h3>Eisenkot ontmoet Trump op dinsdag 22 december in Mar-a-Lago</h3><p>Premier Eisenkot vliegt voor een "bliksembezoek" naar Florida voor zijn eerste ontmoeting met Trump sinds zijn aantreden en keert meteen terug. Op de agenda staan Iran, het vastgelopen Gaza-plan en de Israëlische aanwezigheid in Libanon en Syrië; Trump zegt dat het gesprek meeweegt in zijn besluit over het vervolg tegenover Iran. Volgens een andere bron is Eisenkot ook van plan naar Davos te gaan.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/">Times of Israel</a> · <a href="https://www.timesofisrael.com/lapid-meets-emirati-counterpart-on-unannounced-visit-to-uae-his-first-overseas-trip-as-fm/">Times of Israel (Davos)</a></div></article><article><h3>Netanyahu veroordeelt voor het eerst geweld bij demonstraties</h3><p>De oud-premier noemt de rellen "onaanvaardbaar", maar noemt de Arabische slachtoffers niet en roept op tot méér demonstraties tegen de regering. Arabische Knesset-leden en ministers beschuldigen hem van aanzetten tot haat; ook Likud-leden veroordelen de aanvallen op Arabieren. Eerder waren bij rechtse protesten tientallen mensen opgepakt, onder wie relschoppers die Arabische automobilisten aanvielen; Eisenkot sprak van "racistische gebeurtenissen".</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/netanyahu-condemns-protest-violence-for-first-time-does-not-mention-arab-victims/">Times of Israel</a> · <a href="https://www.timesofisrael.com/eisenkot-slams-racist-events-in-jerusalem-after-anti-government-rioters-target-arabs/">Times of Israel (Eisenkot)</a></div></article><article><h3>Eerste nieuwe nederzettingsplannen onder Eisenkot: ruim 3.000 woningen</h3><p>Het ministerie van Defensie bevordert plannen voor ruim 3.000 woningen op de Westelijke Jordaanoever, onder meer definitieve goedkeuring voor 938. Minister Liberman steunt uitbreiding, terwijl Lapid zegt dat de regering geen Palestijnse staat nastreeft maar wel de levensomstandigheden wil verbeteren. Peace Now waarschuwt dat de bouw doorgaat; critici vrezen schade aan het streven naar herstel van Israëls internationale positie.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/">Times of Israel</a></div></article><article><h3>Shas-leiding: geen deelname aan "linkse" regering</h3><p>De spirituele leiders van Shas deelname aan de regering-Eisenkot uit en spreken van "linkse leugens". Tegelijk zegt de UTJ-leider trouw te blijven aan Eisenkot, maar geeft toe dat de vrijstelling van dienstplicht voor haredim niet gegarandeerd is.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/shas-spiritual-chief-insists-party-wont-join-eisenkot-government-blasts-leftist-lies/">Times of Israel</a> · <a href="https://www.timesofisrael.com/haredi-party-head-vows-to-stick-with-eisenkot-admits-draft-exemption-is-not-guaranteed/">Times of Israel (UTJ)</a></div></article></section><section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2><article><h3>Iran valt in 24 uur minstens acht olietankers aan</h3><p>Maritieme veiligheidsbronnen melden het hoogste aantal aanvallen op tankers sinds het begin van de oorlog met de VS en Israël. Een analist verklaart de piek uit de zwaar getroffen Iraanse economie, die onder de Amerikaanse olieblokkade lijdt; Iran zou tussen maart en september 10,8% krimp hebben gekend. Onderhandelingen over zeggenschap over de Straat van Hormuz na de oorlog liggen stil.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/">Times of Israel</a></div></article><article><h3>VN-gezanten eisen Israëlisch vertrek uit Syrië na dodelijke granaat</h3><p>Na de dood van vier Nepalese vredeshandhavers eisen Rusland en Frankrijk in de VN-Veiligheidsraad dat Israël zich terugtrekt uit Zuid-Syrië. Een eerste IDF-onderzoek wijst op een granaat die te snel de loop verliet en zijn doel overschoot. De Syrische minister van Buitenlandse Zaken suggereert zonder bewijs dat de aanval opzet was; Nepal wil "geen straffeloosheid".</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/led-by-russia-and-france-un-envoys-demand-israel-leave-syria-after-deadly-strike-on-peacekeepers/">Times of Israel</a></div></article><article><h3>Board of Peace tekent deal met Egypte over opleiding Gazaanse politie</h3><p>De opleiding van een nieuwe Palestijnse politiemacht begint medio januari; 400 rekruten zijn al in Egypte. Volgens een functionaris van de Board of Peace wilde Caïro garanties dat de rekruten Gaza weer in mogen, die Netanyahu pas in zijn laatste dagen gaf. Zo'n 5.000 sollicitanten zijn gescreend. De macht moet Hamas helpen ontwapenen en vervangen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/">Times of Israel</a></div></article><article><h3>IDF doodt Hamas-marinecommandant en zoon van topfunctionaris in Gaza</h3><p>Het leger bevestigt twee aanvallen op Hamas-strijders die volgens de IDF aanslagen voorbereidden in "systematische schending" van het staakt-het-vuren. Ook meldt Israël een groot Hamas-netwerk op de Westelijke Jordaanoever te hebben opgerold. Liberia overweegt troepen te leveren aan de internationale stabilisatiemacht voor Gaza.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/idf-confirms-killing-hamas-naval-commander-son-of-senior-official-in-gaza-strikes/">Times of Israel</a> · <a href="https://www.timesofisrael.com/israel-says-it-uncovered-large-hamas-network-in-west-bank-planning-attacks/">Times of Israel (Westelijke Jordaanoever)</a></div></article><article><h3>Liberman gelast ontmanteling van 30 buitenposten en eist lijst van gewelddadige kolonisten</h3><p>De defensieminister wil de 30 illegale buitenposten in de Gebieden A en B slopen en bestuurlijke detentie voor Joodse terreurverdachten herstellen. In 2026 zijn meer dan 1.200 incidenten van kolonistengeweld geregistreerd. De richtlijn geldt niet voor Gebied C, waar meer dan honderd buitenposten staan.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/liberman-orders-demolition-of-some-west-bank-outposts-seeks-list-of-violent-settlers/">Times of Israel</a></div></article></section><section><h2 class="blok">💻 Techniek &amp; Economie</h2><article><h3>Israël tekent deal van $5 miljard met Duitsland voor precisieraketten</h3><p>Een van de grootste Israëlische defensie-exportdeals ooit: $955 miljoen via de overheid en $4 miljard tussen Elbit en het Duitse Diehl Defence. De raketten (bereik tot 150 km) worden gelanceerd vanaf het EuroPULS-artilleriesysteem en deels in Duitsland geproduceerd. Een Israëlische functionaris spreekt van een "historisch moment".</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/">Times of Israel</a></div></article><article><h3>Caesarstone vraagt faillissement aan</h3><p>De kwartsfabrikant van Kibbutz Sdot Yam zoekt bescherming tegen schuldeisers en wil het bedrijf verkopen, na meer dan 870 rechtszaken over silicose bij werknemers (waaronder een uitspraak van $47,7 miljoen). Het bedrijf heeft $35 miljoen financiering geregeld om te blijven draaien.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israels-caesarstone-files-for-bankruptcy-seeks-sale-as-silicosis-health-suits-mount/">Times of Israel</a></div></article><article><h3>Ruim een kwart van oprichters van nieuwe startups vertrokken</h3><p>De Israel Innovation Authority meldt dat 28% van de oprichters van startups uit 2024 naar het buitenland is verhuisd, 58% meer dan voor 2022. Dat bedreigt banen en belastinginkomsten. De autoriteit verwacht wel een afvlakking vanaf 2025.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/in-worsening-trend-more-than-1-in-4-israeli-founders-of-recent-startups-has-moved-abroad/">Times of Israel</a></div></article></section><section><h2 class="blok">✡️ Religieus Nieuws</h2><article><h3>Herzog nodigt paus Leo uit voor bezoek aan Israël</h3><p>In een gesprek voor Kerst nodigt president Herzog de paus uit; de Vaticaanse verklaring noemt zorg over de humanitaire situatie van Palestijnen en de behoefte aan een "rechtvaardige en duurzame vrede". Herzog zegt dat ze ook over wereldwijd antisemitisme spraken en veroordeelde recent geweld tegen christelijke plaatsen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/herzog-invites-pope-leo-to-israel-in-pre-christmas-conversation-pontiff-urges-peace/">Times of Israel</a></div></article><article><h3>Latijns patriarch bezoekt Gaza voor Kerst</h3><p>Kardinaal Pizzaballa bezoekt de christelijke gemeenschap in Gaza en gaat voor in een kerstmis in de enige katholieke kerk van het gebied. Van de ongeveer 1.000 christenen van vóór de oorlog is volgens het bericht ongeveer de helft gebleven.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/latin-patriarch-of-jerusalem-visits-gaza-ahead-of-christmas/">Times of Israel</a></div></article><article><h3>Eerste "demonenvallen" ontdekt in Ramle</h3><p>Archeologen vonden twee 1.000 jaar oude kleischalen met beschermende Arabische spreuken, de eerste uit een wetenschappelijke opgraving in de regio. Ze kunnen een ontbrekende schakel zijn tussen de magische praktijk van Babylonische Joden en latere metalen varianten in Egypte en de Levant.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/first-ever-demon-traps-unearthed-in-israel-could-be-missing-link-in-spread-of-ancient-magic/">Times of Israel</a></div></article></section><section><h2 class="blok">🌟 Positief Nieuws</h2><article><h3>Experiment vernoemd naar Galilese wieg van de landbouw bereikt ruimtestation</h3><p>Ohalo III is naar het ISS gelanceerd om te testen hoe gewassen groeien bij lage zwaartekracht, relevant voor toekomstige missies naar Maan en Mars. De naam verwijst naar Ohalo II aan de Kinneret, waar rond 23.000 jaar geleden mogelijk plantenteelt begon.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/space-farming-experiment-named-for-galilee-cradle-of-crops-reaches-orbit/">Times of Israel</a></div></article><article><h3>Israëlisch NBA-speler Deni Avdija schittert bij zege van Trail Blazers</h3><p>Avdija speelde een hoofdrol bij de 108-100 overwinning van Portland op Indiana.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/israeli-nba-player-deni-avdija-stars-in-trail-blazers-108-100-win-over-pacers/">Times of Israel</a></div></article></section><footer>Samengesteld uit openbare bronnen. Vandaag vooral via Times of Israel; andere bronnen waren niet allemaal bereikbaar, dus deze editie is korter dan normaal.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
