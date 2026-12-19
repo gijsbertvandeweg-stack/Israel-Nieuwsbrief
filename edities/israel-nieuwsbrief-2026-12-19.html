@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – zaterdag 19 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-19">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Zaterdag 19 december 2026 · Editie 129</div>
+  <div class="verssig">Bijgewerkt: 19-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Eisenkot wil Hamas vier maanden geven om te ontwapenen en gaat dinsdag naar Trump, die intussen een wapenpakket van bijna $7 miljard doorzet. Thuis blijft de sfeer gespannen: rechtse demonstranten blokkeren wegen, vallen Arabieren en journalisten aan, en Arabische leiders eisen internationale bescherming. De VS overweegt sancties om UNRWA op te doeken en de VN besluit tot het vertrek van UNIFIL uit Libanon. In de techwereld volgt Palo Alto met Clutch Security een nieuwe grote overname, en in Jeruzalem is een 2.800 jaar oude waterleiding opgegraven.</p></div><section><h2 class="blok">🏛️ Politiek</h2><article><h3>Eisenkot wil Hamas vier maanden geven om te ontwapenen</h3><p>Volgens Kanaal 12 geeft de nieuwe regering Hamas vier maanden om het ontwapeningsplan van de Board of Peace uit te voeren. Lukt dat niet, dan kan het leger een nieuwe grote campagne starten, mogelijk met herbezetting van Gaza-Stad; Liberman zou de plannen al hebben laten voorbereiden. In een gelekte opname zegt Eisenkot dat hij niet verwacht dat Hamas vrijwillig zijn wapens inlevert en dat de gerichte liquidaties doorgaan. Een defensiebron in de Jerusalem Post bevestigt het beeld dat Israël Gaza zo nodig opnieuw zal bezetten.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza/">Times of Israel</a> · <a href="https://www.jpost.com/israel-news/defense-news/article-918681">Jerusalem Post</a></div></article><article><h3>VS zet bijna $7 miljard aan wapenleveranties door vóór ontmoeting Eisenkot-Trump</h3><p>De Amerikaanse regering heeft het Congres geïnformeerd dat zij een wapenpakket van bijna $7 miljard voor Israël doorzet, ondanks bezwaren van vooraanstaande Democraten. Senator Shaheen veroordeelt het besluit. Trump ontvangt Eisenkot dinsdag in Florida; volgens een veiligheidsbron wordt het gesprek gespannen, omdat Iran, Libanon, Syrië, de Westelijke Jordaanoever en een vastgelopen Gaza-plan op tafel liggen.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/2026-12-19/live-updates-918680">Jerusalem Post</a> · <a href="https://www.jpost.com/israel-news/article-918677">Jerusalem Post (Gaza-plan)</a></div></article><article><h3>Rechtse demonstranten blokkeren wegen; meer dan 25 arrestaties, Arabische leiders eisen bescherming</h3><p>Honderden tegenstanders van de nieuwe regering blokkeerden donderdagavond wegen in het hele land. Er werden journalisten en agenten aangevallen en in Beersheba werd een moslimbestuurster lastiggevallen met anti-Arabische leuzen. Eisenkot sprak eerder van een 'gewelddadige heksenjacht' op Arabieren. Het Arabische Hoge Opvolgingscomité eist internationale bescherming. Zaterdagavond staat een nieuw rechts protest op het Kaplanplein gepland; de Shin Bet beslist nog of Netanyahu er fysiek mag verschijnen of via een livestream spreekt.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/at-least-25-arrested-as-right-wing-rioters-block-roads-some-attack-reporters-chant-anti-arab-slogans/">Times of Israel</a> · <a href="https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed/">Times of Israel (Eisenkot)</a> · <a href="https://www.jpost.com/israel-news/article-918670">Jerusalem Post (Shin Bet)</a> · <a href="https://www.jpost.com/israel-news/article-918669">Jerusalem Post (Arabische leiders)</a></div></article><article><h3>Likud-leden willen Barkat royeren na kritiek op Netanyahu</h3><p>Likud-Knessetleden eisen dat de interne partijrechtbank het lidmaatschap van Nir Barkat intrekt. Barkat had gezegd dat Likud-leden woedend zouden zijn als ze wisten wat de oud-premier 'bereid was te verkopen voor de macht'.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/likud-mks-demand-internal-party-court-revoke-membership-of-netanyahu-critic-barkat/">Times of Israel</a> · <a href="https://www.timesofisrael.com/barkat-likud-members-would-fume-if-they-knew-what-ex-pm-was-willing-to-sell-for-power/">Times of Israel (Barkat)</a></div></article><article><h3>Oud-gijzelaar Rom Braslavski verlaat Israël 'voorgoed'</h3><p>De vrijgelaten gijzelaar zegt Israël te verlaten vanwege wat hij een 'burgeroorlog' noemt. De oud-gijzelaar verwijst naar de groeiende verdeeldheid en haat in het land.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/freed-hostage-rom-braslavski-says-hes-leaving-israel-forever-due-to-civil-war/">Times of Israel</a> · <a href="https://www.israelnieuws.nl/post/voormalig-gijzelaar-rom-braslavski-uit-gaza-verlaat-isra%C3%ABl-ik-kan-niet-leven-met-al-deze-haat">Israëlnieuws</a></div></article></section><section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2><article><h3>VS overweegt sancties om UNRWA te ontmantelen</h3><p>Volgens een Hebreeuws mediabericht onderzoekt Washington een presidentieel besluit dat sancties oplegt aan UNRWA en haar medewerkers, wat het agentschap kan dwingen op te houden. Er zou een lange overgangsperiode komen voor het overnemen van scholen en hulpdiensten in Gaza. UNRWA stelt onafhankelijk te werken en zegt als enige de infrastructuur voor diensten op grote schaal te hebben. De plannen zouden besproken worden rond de ontmoeting met Eisenkot.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/us-reportedly-weighing-sanctions-aimed-at-dismantling-unrwa-in-nod-to-new-israeli-govt/">Times of Israel</a></div></article><article><h3>IDF treft verdachten die Gele Lijn in Gaza overschrijden</h3><p>Het leger zegt in Sjejaia verdachten te hebben geraakt die zich 'verdacht gedroegen' na het oversteken van de Gele Lijn, het wapenstilstandsbuffer. Palestijnse media melden dat twee jongens van 15 en 13 omkwamen. Palestijnen bekritiseren het gebruik van dodelijk geweld bij een lijn die op het terrein niet altijd duidelijk is aangegeven.</p><div class="bron">Bron: <a href="https://www.jpost.com/israel-news/defense-news/article-918674">Jerusalem Post</a> · <a href="https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza/">Times of Israel</a></div></article><article><h3>VN-Veiligheidsraad besluit tot terugtrekking van UNIFIL uit Libanon</h3><p>De Veiligheidsraad nam vrijdag een Frans voorstel aan: het mandaat van UNIFIL eindigt op 31 december, met beperkte activiteiten tijdens de terugtrekking tot eind 2027. Op 31 maart wordt besloten welke steun Libanon daarna krijgt. Sterkere bepalingen om spanningen te 'de-escaleren' in het oorspronkelijke ontwerp zijn geschrapt.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/">Times of Israel</a></div></article><article><h3>Na dodelijke granaat in Syrië beperkt Zamir artillerievuur</h3><p>Stafchef Zamir bepaalt dat artillerie op alle fronten alleen nog op bevestigde vijandelijke doelen mag schieten, nadat een verdwaalde Israëlische granaat vier Nepalese VN-vredeshandhavers doodde. De Nepalese minister van Buitenlandse Zaken komt naar Israël en Syrië. Het Witte Huis wil de vastgelopen gesprekken over de bufferzone nieuw leven inblazen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts/">Times of Israel</a> · <a href="https://www.timesofisrael.com/nepals-foreign-minister-to-visit-israel-syria-after-deadly-strike-on-un-peacekeepers/">Times of Israel (Nepal)</a> · <a href="https://www.timesofisrael.com/white-house-hoping-to-revive-stalled-israel-syria-talks-on-buffer-zone-us-envoy-says/">Times of Israel (bufferzone)</a></div></article></section><section><h2 class="blok">💻 Techniek &amp; Economie</h2><article><h3>Palo Alto Networks koopt Israëlische cyberstartup Clutch Security voor $500 miljoen</h3><p>Het is de zesde Israëlische overname van Palo Alto in 2026. Volgens een achtergrondstuk van Calcalist draait de strategie van topman Nikesh Arora om snelheid, en dwingt AI het bedrijf te heroverwegen wat het zelf bouwt of koopt.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/46krmv61s">Calcalist</a> · <a href="https://www.calcalistech.com/ctechnews/article/sbr3m9o7j">Calcalist (analyse)</a></div></article><article><h3>Enlight doet Duitse overname van €370 miljoen; TAT koopt Amerikaanse onderhoudstak voor $264 miljoen</h3><p>Enlight meldt een Duitse overname van €370 miljoen, die Calcalist een grote Europese uitbreiding noemt. Het Israëlische TAT Technologies neemt een Amerikaans vliegtuigonderhoudsbedrijf over.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/twvgsgy8k">Calcalist (Enlight)</a> · <a href="https://www.calcalistech.com/ctechnews/article/mko7g1mlo">Calcalist (TAT)</a></div></article><article><h3>Hapag-Lloyd: 'beste en laatste bod' voor rederij Zim</h3><p>De topman van Hapag-Lloyd zegt dat het bod op de Israëlische containerrederij Zim definitief is.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/wthrzws8o">Calcalist</a></div></article><article><h3>Cellebrite koopt startup van drie oud-militair-politieagenten voor $60 miljoen; Lux Capital opent kantoor in Israël</h3><p>Drie 26-jarige oud-agenten van de militaire politie verkopen hun bedrijf aan Cellebrite. Het Amerikaanse durfkapitaalfonds Lux Capital, financier van Anduril, opent een Israëlisch kantoor en praat volgens Calcalist met oud-Mossad-chef Cohen. Elbit overweegt na de Duitse deal van $5 miljard een stap naar raketten met groter bereik.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/s111frbxwxg">Calcalist (Cellebrite)</a> · <a href="https://www.calcalistech.com/ctechnews/article/rj00nkzzz7l">Calcalist (Lux)</a> · <a href="https://www.calcalistech.com/ctechnews/article/9g09ual0w">Calcalist (Elbit)</a></div></article></section><section><h2 class="blok">✡️ Religieus Nieuws</h2><article><h3>Haredische relschoppers beschadigen lightrail-stations in Jeruzalem</h3><p>Tientallen haredim kwamen in de nacht van donderdag op vrijdag in botsing met de politie bij de uitbreiding van de lightrail op Bar Ilan-straat. Ze keerden een auto om en staken afval, auto's en nieuwe stations in brand; twee beveiligers raakten licht gewond. De politie zette een waterkanon in en drong het gebouw van de Gur-chassidische yeshiva binnen. Haredische kringen vrezen dat de lijn het ultraorthodoxe karakter van de wijk aantast.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/haredi-rioters-damage-light-rail-infrastructure-set-fire-to-stations-in-jerusalem/">Times of Israel</a></div></article><article><h3>Bondi, één jaar later: overlevenden delen hun verhaal</h3><p>Een jaar na de Chanoeka-aanslag in Sydney vertellen overlevenden over wat ze meemaakten; de man die de schutter ontwapende zegt dat hij 'niet nadacht'. Een onderzoek naar antisemitisme in Australië constateert intussen een aanzienlijke dreiging voor Joodse Australiërs, waarna Joodse organisaties om 'bredere culturele verandering' vragen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/one-year-on-survivors-share-harrowing-accounts-of-bondi-hanukkah-massacre/">Times of Israel</a> · <a href="https://www.timesofisrael.com/antisemitism-probe-following-bondi-beach-attack-finds-significant-threat-to-australian-jews/">Times of Israel (onderzoek)</a></div></article><article><h3>Reformjodendom worstelt met bredere standpunten over Israël</h3><p>Binnen de Amerikaanse Reformbeweging klinkt een breder scala aan meningen over Israël; sommige leden vinden dat het nog niet ver genoeg gaat.</p><div class="bron">Bron: <a href="https://www.jta.org/2026/12/18/united-states/reform-judaism-is-grappling-with-wider-viewpoints-on-israel-some-members-say-its-not-enough">JTA</a></div></article></section><section><h2 class="blok">🌟 Positief Nieuws</h2><article><h3>2.800 jaar oude koninklijke waterleiding ontdekt in de Davidsstad</h3><p>Archeologen van de Israëlische Oudheidsdienst en de Universiteit van Tel Aviv legden een onderaards kanaal bloot dat regenwater van daken naar een reservoir aan de zuidkant van de stad leidde. Het is het eerste bewijs dat huizen in de rijke wijk van Jeruzalem uit de Eerste Tempelperiode op zo'n stedelijk systeem waren aangesloten. De Brit Charles Warren verkende de gang al in 1867, maar kon de functie toen niet bepalen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/ancient-water-channel-shows-advanced-urban-planning-in-jerusalem-2800-years-ago/">Times of Israel</a></div></article><article><h3>KKL-JNF start bosplan van $86 miljoen na verlies van een miljoen bomen</h3><p>In anderhalf jaar tijd zijn een miljoen bomen in Israëlische bossen afgestorven. De bosbeheerder KKL-JNF reageert met een herstelplan van $86 miljoen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/with-1-million-trees-dead-in-18-months-kkl-jnf-launches-86-million-forest-plan/">Times of Israel</a></div></article><article><h3>Bar-Ilan krijgt $20 miljoen voor instituut voor AI-robotica; QuamCore haalt $34 miljoen op</h3><p>De Alexander Grass Foundation schenkt de universiteit $20 miljoen. De startup QuamCore haalt $34 miljoen op voor een nieuwe kwantumarchitectuur waarmee ze IBM en Google wil uitdagen.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/hk4jvckzqg">Calcalist (Bar-Ilan)</a> · <a href="https://www.calcalistech.com/ctechnews/article/arxl9ginq">Calcalist (QuamCore)</a></div></article></section><footer>Samengesteld uit openbare bronnen (Times of Israel, Jerusalem Post, JTA, Calcalist, Israëlnieuws). Niet alle bronnen waren bereikbaar; bij enkele berichten is alleen de kop gelezen.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
