@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – zondag 20 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-20">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Zondag 20 december 2026 · Editie 130</div>
+  <div class="verssig">Bijgewerkt: 20-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>De spanning in Israël loopt op: een grote rechtse rally tegen de regering-Eisenkot eindigde zaterdagnacht in rellen met 45 arrestaties en 43 gewonde agenten, en Knesset-voorzitter Kahana moest worden weggehaald uit een omsingelde woning. Eisenkot veroordeelt het geweld tegen Arabische burgers en zegt dat het leger &ldquo;zeer lang&rdquo; in Gaza blijft, wat Hamas als schending van het bestand bestempelt. In de Westelijke Jordaanoever trok het leger troepen samen na een inlichtingenalarm voor een aanslag. Daarnaast: kritiek van Financiën op het haredi-vrijstellingsplan, een Amerikaans Senaatsonderzoek naar de Iran-oorlog en AI-reus Cognition die Israël binnenkomt.</p></div><section><h2 class="blok">🏛️ Politiek</h2><article><h3>Zaterdagavond-rally tegen Eisenkot loopt uit op rellen: 45 arrestaties</h3><p>Duizenden rechtse demonstranten gaven in Tel Aviv gehoor aan de oproep van oppositieleider Netanyahu om te protesteren tegen Eisenkots regering, die volgens hen verraad pleegt omdat zij steunt op Arabische partijen. Het was de grootste en gewelddadigste manifestatie tot nu toe: honderden mensen botsten met de politie, blokkeerden zes uur lang de Ayalon-snelweg en het spoor, staken vreugdevuren aan en scandeerden onder meer &ldquo;dood aan de Arabieren&rdquo;. Er zijn 45 arrestaties verricht en 43 agenten raakten gewond; ook in Jeruzalem, Eilat en Herzliya waren incidenten. Netanyahu beloofde in een toespraak op afstand te blijven strijden tot de regering valt.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/">Times of Israel</a></div></article><article><h3>Knesset-voorzitter Kahana door politie weggehaald na urenlang omsingeld te zijn</h3><p>Matan Kahana (Yashar), die de Knesset voorzit dankzij steun van Arabische parlementariërs, werd tijdens sjabbat in het zuidelijke Bnei Dekalim urenlang omsingeld door demonstranten en moest door de veiligheidsdiensten worden geëvacueerd. Volgens Hebreeuwse media verliet de gemeente al eerder de synagoge uit protest toen hij binnenkwam. Premier Eisenkot noemde het &ldquo;een zeer ernstige gebeurtenis die we niet mogen accepteren&rdquo;; ook het huis van Mansour Abbas zou het doelwit zijn geweest.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/police-extract-knesset-speaker-from-wifes-family-home-after-protesters-surround-him/">Times of Israel</a></div></article><article><h3>Eisenkot veroordeelt &ldquo;gewelddadige heksenjacht&rdquo; op Arabische burgers</h3><p>In zijn wekelijkse bericht voor sjabbat zei de premier dat de regering niet werkeloos toekijkt bij geweld tegen Arabische Israëli&rsquo;s: &ldquo;het recht om te protesteren geeft niet het recht om burgers aan te vallen of te terroriseren.&rdquo; Hij wees erop dat de Onafhankelijkheidsverklaring gelijke rechten voor alle burgers belooft, en keurde tegelijk af dat een politieagent donderdag Knesset-lid Limor Son Har-Melech (Otzma Yehudit) wegduwde; zij meldt een gebroken pols en de interne recherche opent een onderzoek.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/eisenkot-condemns-violent-witch-hunt-against-arabs-warns-efforts-to-set-streets-ablaze-could-lead-to-bloodshed/">Times of Israel</a></div></article><article><h3>Kantoor van de premier: computers gewist en documenten verdwenen</h3><p>Volgens Kanaal 12 trof het team van Eisenkot bij aankomst op het Bureau van de Premier geen dossiers of briefingstukken aan en waren de computers geformatteerd. Een anonieme bron sprak van &ldquo;een plek van een criminele organisatie&rdquo;; ook was het grootste deel van het personeel dat recht had op een overdrachtsperiode van 21 dagen afwezig. Netanyahu reageerde niet. Soortgelijke beschuldigingen rond het versnipperen van documenten dook in 2021 op bij de overdracht aan Bennett; die werden toen ontkend en leidden niet tot een strafonderzoek.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/pmo-documents-said-missing-computers-wiped-before-netanyahu-left-office/">Times of Israel</a></div></article><article><h3>Ministerie van Financiën: vrijstellingsplan voor haredim kost miljarden en helpt reservisten niet</h3><p>In een kritisch stuk van 21 pagina&rsquo;s waarschuwt de begrotingsafdeling dat het plan om yeshivastudenten vrij te stellen van dienst, onderdeel van het akkoord met Verenigd Torah-Jodendom, grote economische schade veroorzaakt zonder de last voor reservisten te verlichten. Het afschaffen van sancties tegen dienstweigeraars zou het aantal haredim dat zich meldt zelfs verlagen. Het leger zegt al langer duizenden extra soldaten nodig te hebben.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/treasury-ultra-orthodox-draft-exemption-plan-wont-ease-reservist-burden-disincentivizes-service/">Times of Israel</a></div></article><article><h3>Amerikaanse senator Coons wil onderzoek naar hoe Trump de VS in oorlog met Iran bracht</h3><p>De Democraat Chris Coons, die in januari voorzitter wordt van de Senaatscommissie Buitenlandse Zaken, verwacht hoorzittingen over het ontstaan van de oorlog, die begon met Amerikaans-Israëlische aanvallen op 28 februari. Hij stelt dat NAVO-bondgenoten en Golfstaten niet zijn geraadpleegd. Israël blijft sinds april grotendeels buiten de gevechten. Democraten wonnen in november grote meerderheden in Senaat en Huis, mede door inflatie die kiezers aan de oorlog koppelen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/senate-to-investigate-how-trump-took-us-to-war-in-iran-senior-democrat-says/">Times of Israel (Reuters)</a></div></article></section><section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2><article><h3>Troepenmacht in Westoever na inlichtingenalarm: leger denkt &ldquo;complexe&rdquo; aanslag te hebben verijdeld</h3><p>Na een waarschuwing van Shin Bet en Unit 8200 voor een naderende Hamas-gerelateerde aanslag zette het leger in de nacht van vrijdag op zaterdag grote aantallen troepen in op de Westelijke Jordaanoever, ook binnen nederzettingen. Later werd de inzet beperkt tot één gebied rond Nablus; er waren volgens het leger geen pogingen meer sinds het alarm. Een hoge officier ontkent geruchten over een aanval naar het voorbeeld van 7 oktober. Het leger hield de afgelopen week 230 verdachten van Hamas en Islamitische Jihad aan.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/">Times of Israel</a></div></article><article><h3>Eisenkot: IDF blijft &ldquo;zeer lang&rdquo; in Gaza; Hamas beschuldigt hem van schending van het staakt-het-vuren</h3><p>Eisenkot zei vrijdag tegen burgemeesters van de Gazagrens dat de aanwezigheid van het leger niet snel eindigt, omdat het oorlogsdoel om Hamas en Islamitische Jihad militair en bestuurlijk te ontmantelen nog niet is bereikt; ontwapent Hamas niet vrijwillig, dan gebeurt dat met geweld. Hamas-politbureaulid Bassem Naim sprak zaterdag van &ldquo;flagrante minachting&rdquo; voor wat met de Board of Peace was afgesproken. Bij Israëlische aanvallen in Gaza kwamen zaterdag volgens gezondheidsautoriteiten ten minste zes Palestijnen om, onder wie drie leden van één gezin; het leger zegt een Hamas-functionaris te hebben getroffen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/hamas-official-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/">Times of Israel</a></div></article><article><h3>Reuters: door Israël bewapende Palestijnse milities rukken op in Gaza</h3><p>Een Reuters-onderzoek, gebaseerd op zo&rsquo;n 70 interviews, beschrijft vijf door Israël gefinancierde en bewapende milities die ondanks het bestand van oktober 2025 routinematig opereren in het door Israël gecontroleerde deel van Gaza (ongeveer tweederde van het gebied). Ze jagen op Hamas-strijders en helpen de Israëlische zone uit te breiden; critici en inwoners beschuldigen ze van geweld tegen burgers. Het Israëlische leger en het kantoor van de premier reageerden niet op de vragen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/gazas-new-gunmen-inside-the-palestinian-militias-working-for-israel-against-hamas/">Times of Israel (Reuters)</a></div></article></section><section><h2 class="blok">💻 Techniek &amp; Economie</h2><article><h3>AI-reus Cognition bereidt Israëlische tak voor</h3><p>De maker van de AI-programmeerassistent Devin, recent gewaardeerd op $78 miljard na een ronde van meer dan $3 miljard, zoekt een verkoopdirecteur in Tel Aviv die een team van zes tot acht account directors moet opbouwen. Ook OpenAI breidt zijn Israëlische team uit en nam in december zijn eerste lokale engineer aan.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/hyyj7r4117g">Calcalist/CTech</a></div></article><article><h3>Investeerder: Israël heeft &ldquo;oneerlijk voordeel&rdquo; in defensietech</h3><p>Yoav Knoll van durfkapitaalfonds Kinetica ($100 miljoen beheerd vermogen) zegt in de CTech VC-enquête dat Israëlische bedrijven hun defensietechnologie onder echte operationele omstandigheden kunnen testen en zo snel kunnen verbeteren. De uitdaging is volgens hem die validatie om te zetten in wereldwijde schaal. Hij noemt LiteVision, Limitless Labs en Line5 als start-ups om in de gaten te houden.</p><div class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/goeq4ejnr">Calcalist/CTech</a></div></article></section><section><h2 class="blok">✡️ Religieus Nieuws</h2><article><h3>Laatste orthodoxe synagoge van Schenectady (New York) sluit na ledenverlies</h3><p>De laatste orthodoxe synagoge in de Amerikaanse stad Schenectady gaat dicht door het afnemen van de gemeenschap. Alleen de kop en de samenvatting zijn gelezen.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/last-orthodox-synagogue-in-new-yorks-schenectady-to-close-after-communitys-decline/">Times of Israel</a> · <a href="https://www.jta.org/2026/12/17/religion/schenectadys-last-orthodox-synagogue-prepares-to-shutter">JTA</a></div></article></section><section><h2 class="blok">🌟 Positief Nieuws</h2><article><h3>Overlevende van het Nova-festival wint loterij van $4,7 miljoen</h3><p>Een man van rond de dertig die op 7 oktober 2023 aan het bloedbad op het Nova-festival ontkwam, won de jackpot van 16 miljoen shekel. Hij wil zijn leven niet veranderen, een tiende aan het goede doel schenken en eerst een volledig gemeubileerd huis voor zijn ouders kopen, zonder hun meteen te vertellen waar het geld vandaan komt.</p><div class="bron">Bron: <a href="https://www.timesofisrael.com/nova-massacre-survivor-wins-4-7-million-lottery-promises-to-do-good/">Times of Israel (AFP)</a></div></article></section><footer>Samengesteld uit openbare bronnen (Times of Israel, Calcalist/CTech, JTA). Niet alle bronnen waren bereikbaar (o.a. Haaretz, Jerusalem Post en Israëlnieuws); bij enkele berichten is alleen de kop gelezen.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
