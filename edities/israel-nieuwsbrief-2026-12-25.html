@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – vrijdag 25 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-25">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Vrijdag 25 december 2026 · Editie 135</div>
+  <div class="verssig">Bijgewerkt: 25-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Op eerste kerstdag zakt de spanning in Libanon even: Hezbollah pauzeert zijn protesten twee dagen, maar waarschuwt dat ze daarna terugkomen. In Israël zelf gaan de rechtse anti-regeringsrellen door (13 arrestaties in Jeruzalem); Netanyahu raadt voor het eerst expliciet racistische leuzen af en de Shin Bet waarschuwt voor Iraanse beïnvloeding. Trump dreigt Iran opnieuw rond de Straat van Hormuz, waar weer een tanker is geraakt. Eisenkot herstelt banden met de Democraten en Damascus is hoopvol over een akkoord. Ex-Mossadchef Barnea vertelt voor het eerst over de pager-operatie.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Rellen in Jeruzalem: 13 arrestaties; Netanyahu raadt voor het eerst ‘Dood aan Arabieren’-leuzen af</h3><p>Donderdagavond hield de politie 13 mensen aan bij een rechts anti-regeringsprotest bij de ingang van Jeruzalem, waar demonstranten agenten en journalisten aanvielen en wegen in brand staken. Het was een van tientallen acties tegen de coalitie van premier Eisenkot, die steunt op Arabische partijen; in Acre werd een man gearresteerd voor bedreigingen aan het adres van coalitieparlementariër Yonatan Shalev. Oppositieleider Netanyahu zei op een persconferentie dat ‘geweld niet onze weg is’ en riep zijn volgers voor het eerst expliciet op niet ‘Dood aan Arabieren’ te scanderen. Volgens de bron stopte hij daar wel net voor een duidelijke afkeuring van de protesten zelf. <em>Nieuw: Netanyahu’s eerste expliciete oproep tegen racistische leuzen.</em></p><p class="bron">Bron: <a href="https://www.timesofisrael.com/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists/">Times of Israel</a></p></article>
+<article><h3>Kan-opname: radicale rabbijnen bespreken ‘het land in brand zetten’ om regering te laten vallen</h3><p>Het programma Zman Emet van omroep Kan zond opnames uit van een videogesprek van rabbijnen rond de hardline-organisatie Chotam, gehouden na de beëdiging van de regering op 10 december. Rabbijn Uri Cohen zei dat een extreme daad nodig is om haat tegen buitenlanders aan te wakkeren; hij werd aangehouden op verdenking van opruiing en donderdagmiddag vrijgelaten. Hij stelt dat zijn woorden uit hun verband zijn gehaald.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/extremist-rabbis-recorded-planning-to-inflame-country-in-order-to-topple-government/">Times of Israel</a></p></article>
+<article><h3>Ahmad Tibi eerste Arabische Knesset-lid dat de Gezondheidscommissie voorzit</h3><p>De Knesset-commissie koos Tibi, arts en lid van de Joint List, woensdag tot voorzitter; dat is een primeur sinds de commissie in 2021 zelfstandig werd. Rechtse oppositieleden, onder wie Ben Gvir, reageerden furieus; voor donderdagavond was een demonstratie bij Tibi’s huis in Tayibe aangekondigd. Tibi zei: ‘Ziektes kennen geen nationaliteit’. Daarnaast meldde Times of Israel dat de regering een half miljard shekel herstelt dat was geschrapt uit ontwikkelingsgelden voor de Arabische gemeenschap.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/tibi-a-physician-becomes-1st-arab-mk-to-chair-health-committee-drawing-right-wing-ire/">Times of Israel</a>, <a href="https://www.timesofisrael.com/government-restores-half-a-billion-shekels-cut-from-arab-community-development/">Times of Israel (ontwikkelingsgelden)</a></p></article>
+<article><h3>Eisenkot en Lapid bellen met Democratische kopstukken Jeffries en Schumer</h3><p>Premier Eisenkot sprak donderdag met Hakeem Jeffries, de aankomende voorzitter van het Huis van Afgevaardigden, en minister Lapid met de aankomende Senaatsleider Chuck Schumer. De regering wil de relatie met de Democraten herstellen, die onder Netanyahu sterk verslechterde. Volgens Jeffries’ kantoor ging het over de humanitaire situatie in Gaza, het ontmantelen van Hamas en het beëindigen van kolonistengeweld; Lapid kondigde een bezoek aan de VS aan binnen een maand.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/eisenkot-lapid-speak-to-jeffries-and-schumer-in-effort-to-restore-ties-with-democrats/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog & Veiligheid</h2>
+<article><h3>Shin Bet: Iran probeert via de protesten geweld in Israël aan te wakkeren</h3><p>De Shin Bet waarschuwde donderdag dat Iraanse actoren ‘groeiende pogingen’ doen om Israëliërs te beïnvloeden, onder meer met opruiende online content en mogelijk directe benaderingen om geweld uit te lokken ‘onder het mom van legitiem protest’. Het publiek wordt opgeroepen verdachte contacten te melden. Minister Liberman (die dit als bewijs ziet dat Netanyahu en Iran dezelfde belangen dienen) en legerchef Zamir veroordeelden de golf van geweld tegen Arabieren; de Shin Bet zag ook extremistische kolonisten meedoen aan aanvallen.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/shin-bet-iran-acting-covertly-to-instigate-violent-acts-in-israel-amid-protests/">Times of Israel</a></p></article>
+<article><h3>Hormuz: Trump dreigt Iran in kerstboodschap, tanker getroffen bij Oman</h3><p>In een kersttoespraak zei Trump dat de VS ‘de olie en de Straat van Hormuz controleren’ en dat Iran zich ‘beter kan gedragen’, anders ‘is het niet lang meer van de partij’. Intussen zijn twee Indiase zeelieden vermist nadat de tanker MT Al Tarf voor de kust van Oman door een onbekend projectiel werd geraakt; ook in Irak werd een aanval gemeld op voertuigen van de door Iran gesteunde Kataeb Hezbollah, en Irak schat de schade door tankeraanvallen op meer dan $700 miljoen. Teheran beweert dat schepen op mijnen lopen, wat de VS en onafhankelijke analyses tegenspreken.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/liveblog_entry/trump-on-iran-if-they-dont-behave-they-wont-be-around-very-long/">Times of Israel (Trump)</a>, <a href="https://www.timesofisrael.com/liveblog_entry/two-indian-sailors-missing-after-tanker-struck-off-oman/">Times of Israel (tanker)</a>, <a href="https://www.timesofisrael.com/liveblog_entry/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage/">Times of Israel (Irak)</a></p></article>
+<article><h3>Hezbollah legt protesten in Libanon twee dagen stil voor Kerstmis</h3><p>Na ruim drie weken protest tegen het regeringsplan om de groep te ontwapenen kondigde Hezbollah aan de acties op 24 en 25 december op te schorten, met de waarschuwing dat ze daarna hervat worden. Een dag eerder blokkeerden aanhangers urenlang wegen rond Beiroet en werd de grote kerstboom in het centrum in brand gestoken (de organisatoren ontkennen betrokkenheid). Premier Nawaf Salam sprak van het zaaien van ‘zaden van tweedracht’.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/hezbollah-declares-2-day-pause-of-fiery-protests-for-christmas/">Times of Israel</a></p></article>
+<article><h3>Divisiecommandant Westelijke Jordaanoever ‘schaamt zich’ voor falen tegen kolonistengeweld</h3><p>Bij een zitting van het Hooggerechtshof over de familie Tubasi uit Jalud, die in juli uit haar huis werd verdreven, zei brigadegeneraal Kobi Heller: ‘Ik schaam me voor het ernstige fenomeen van nationalistische misdaad; we falen allemaal.’ Een poging in september om de familie terug te plaatsen werd gestaakt toen ruim honderd extremisten rellen schopten; eerder deze maand sloopten kolonisten een deel van de woning. Intussen ontruimde het leger weer een illegale buitenpost.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/">Times of Israel</a>, <a href="https://www.israelnieuws.nl/post/kan-news-de-commandant-van-de-afdeling-judea-en-samaria-bij-het-hooggerechtshof-zegt-we-schieten">Israelnieuws.nl</a></p></article>
+<article><h3>Echtpaar uit Lod veroordeeld voor spionage voor Iran</h3><p>Rafael Guliyev en zijn vrouw Lala bekenden in een schikking dat zij beveiligde locaties in Israël in kaart brachten, waaronder het hoofdkantoor van de Mossad, en de informatie tegen betaling aan Iraanse handlers doorgaven. Het Openbaar Ministerie eist 17 jaar cel tegen hem, een recordstraf voor dit soort zaken; zijn vrouw, die geen Israëlisch staatsburger is, wordt uitgezet.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/lod-couple-convicted-of-spying-for-iran-prosecutors-seek-record-jail-term/">Times of Israel</a></p></article>
+<article><h3>Oud-Mossadchef Barnea vertelt voor het eerst: de pager-operatie en de Qatar-aanval</h3><p>In een interview van 90 minuten bij Channel 12 vertelt David Barnea dat hij in oktober 2023 Netanyahu’s kantoor binnenviel om een aanval op de Hezbollah-top te stoppen, omdat de pager-operatie toen nog niet klaar was. Ook noemt hij de mislukte Israëlische aanval op Hamas-leiders in Qatar een ‘catastrofe’ en bekritiseert hij zijn opvolger Gofman scherp.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/ex-mossad-chief-recounts-inside-stories-of-hezbollah-pager-op-haniyeh-killing-and-more/">Times of Israel</a></p></article>
+<article><h3>Damascus hoopvol na top Eisenkot–Trump over mogelijk akkoord met Israël</h3><p>Een adviseur van de Syrische president Al-Shara noemt Trumps uitspraken over Israëlische terugtrekking uit Syrisch grondgebied een ‘grote kans’ om met de regering-Eisenkot tot overeenstemming te komen. Volgens een bron bij Damascus is Syrië bereid veiligheidsgaranties te geven, mits Israël zich officieel (met Amerikaanse garantie) terugtrekt uit de zones in Zuid-Syrië die het sinds december 2024 bezet houdt.</p><p class="bron">Bron: <a href="https://www.israelnieuws.nl/post/n12news-optimisme-in-damascus-na-de-top-eisenkot-en-trump-en-een-geweldige-kans-om-tot-overeenste">Israelnieuws.nl (N12)</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek & Economie</h2>
+<article><h3>Zim-overname: Hapag-Lloyd en FIMI vallen oordeel van havenautoriteit aan</h3><p>De kopers van scheepvaartbedrijf Zim (deal van $4,2 miljard) sturen een scherpe brief aan de Israëlische Administration of Shipping and Ports. Zij vinden dat de dienst hun herziene voorstel binnen drie dagen afwees zonder hen te horen en noemen het oordeel foutief. Volgens Calcalist vertrekt de dienstchef Zadok Radker binnen enkele dagen.</p><p class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/cb4687tpa">CTech</a></p></article>
+<article><h3>FIMI neemt 50% van Maytronics over voor 200 miljoen shekel</h3><p>Investeerder FIMI krijgt via een kapitaalinjectie van NIS 200 miljoen een controlerend belang van 50% in zwembadrobotmaker Maytronics, waarmee de controle van kibboets Yizre’el eindigt. FIMI kan later nog NIS 150 miljoen bijstorten en benoemt vier bestuurders, inclusief de voorzitter. De deal is nog niet afgerond; oprichter Ishay Davidi spreekt van ‘een kroonjuweel van de Israëlische industrie’.</p><p class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/rqdthp7q8">CTech</a></p></article>
+<article><h3>Regering verdeeld over verlaging koopbelasting voor beleggers en buitenlanders</h3><p>De aankoopbelasting van 8% voor buitenlandse kopers en beleggers met meer dan één woning zakt op 11 februari naar 5%, tenzij het parlement ingrijpt. Het ministerie van Bouwen vreest hogere prijzen; anderen hopen op een impuls voor de stagnerende markt. De huizenprijzen daalden de afgelopen twaalf maanden met zo’n 1,5%.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/government-divided-over-whether-to-cut-8-home-purchase-tax-for-investors-foreign-buyers/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Kerst in Bethlehem: ‘hopelijk komt er vrede’; Latijns patriarch Pizzaballa prijst ‘andere toon’</h3><p>Bethlehem vierde kerst met minder toeristen dan vroeger. Kardinaal Pizzaballa, die vlak daarvoor Gaza bezocht, zei dat de Gazanen ‘geen eten en geen gezondheidszorg maar wel hun waardigheid’ hebben. Eerder deze week noemde hij de ‘verandering van taal’ van de regering-Eisenkot positief, met name de erkenning van het lijden in Gaza en de noodzaak kolonistengeweld te stoppen, maar hij hoopt dat daden volgen.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/bethlehem-celebrates-christmas-hoping-peace-will-prevail-after-years-of-war/">Times of Israel (Bethlehem)</a>, <a href="https://www.timesofisrael.com/jerusalems-latin-patriarch-welcomes-governments-change-of-language-on-gaza-west-bank/">Times of Israel (patriarch)</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Indiase premier Modi ontmoet ‘held’-piloot die aanslag op vlucht naar Tel Aviv verijdelde</h3><p>Modi ontving woensdag kapitein Smit Machchhar van flydubai, die op 30 september werd aangevallen door zijn copiloot maar de cockpitdeur wist te openen, waardoor Israëlische passagiers de aanslag konden stoppen. ‘Zijn moed kent letterlijk geen hoogte’, schreef Modi. Machchhar is vier maanden later bijna hersteld.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/indian-pm-modi-meets-hero-flydubai-pilot-his-courage-knows-no-altitude/">Times of Israel</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, CTech en Israelnieuws.nl. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
