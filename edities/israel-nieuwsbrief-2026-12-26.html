@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – zaterdag 26 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-26">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Zaterdag 26 december 2026 · Editie 136</div>
+  <div class="verssig">Bijgewerkt: 26-12-2026 05:45 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Premier Eisenkot belegt zondag een speciale bijeenkomst over het toenemende geweld rond de anti-regeringsprotesten, terwijl de Shin Bet een verdachte van een moordplan op een hoge ambtsdrager aanhoudt en de politie zaterdag met 2.000 agenten in Tel Aviv paraat staat. Defensieminister Liberman wil een strafrechtelijk onderzoek naar Netanyahu’s Iran-aanvalsbevel. Israël stelt 15 april als uiterste datum voor Hamas om te ontwapenen en bereidt volgens Kanaal 12 steun voor de Amerikaanse Iran-blokkade voor. Het leger vernietigde vijf Hezbollah-tunnels, en een weduwe van een gesneuvelde reservist beviel van een tweede dochter.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Eisenkot belegt speciale bijeenkomst over geweld; Shin Bet arresteert verdachte van moordplan</h3><p>Premier Eisenkot kondigde vrijdag aan dat hij zondag, onder leiding van de Nationale Veiligheidsraad, een speciale bijeenkomst houdt over het geweld en de opruiing in de samenleving, en riep demonstranten van zaterdagavond op zich te beheersen. Een hoge regeringsfunctionaris waarschuwde dat Israël “een stap verwijderd” is van een nieuwe politieke moord als oppositieleiders zich niet ondubbelzinnig distantiëren. Kort daarvoor meldde Kanaal 12 dat de Shin Bet een 20-jarige bewoner van een nederzetting heeft aangehouden die een hoge ambtsdrager zou willen vermoorden; hij zit tot 3 januari vast, de details staan onder gerechtelijk bevel. Rechtse juridische hulporganisatie Honenu zegt dat hij geen toegang tot een advocaat kreeg.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/eisenkot-calls-special-meeting-to-tackle-racist-violence-amid-wave-of-anti-arab-attacks/">Times of Israel</a>, <a href="https://www.timesofisrael.com/shin-bet-reportedly-arrests-suspect-planning-to-assassinate-senior-public-official/">Times of Israel</a></p></article>
+<article><h3>Politie verdubbelt aanwezigheid bij zaterdagse demonstratie in Tel Aviv</h3><p>Na twee rellen op de Ayalon-snelweg met anti-Arabische leuzen en aanvallen op agenten en journalisten zet de politie volgens Haaretz en Ynet zo’n 2.000 agenten in, onder wie 300 undercoveragenten, met schilden en helmen tegen stenengooiers. De politiechef wil ook optreden tegen gezichtsbedekking. Donderdagavond kwamen in Tayibe zo’n 2.000 mensen bijeen om een rechtse demonstratie bij het huis van Knessetlid Tibi te weren, waardoor Route 444 dichtging; Tibi riep op tot kalmte.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/police-said-set-to-double-presence-at-tel-aviv-anti-government-rally-expecting-another-night-of-violence/">Times of Israel</a>, <a href="https://www.i24news.tv/en/news/international/artc-they-won-t-be-around-very-long-trump-warns-iran-on-christmas-eve-to-behave-live-blog">i24NEWS</a></p></article>
+<article><h3>136 oud-parlementariërs, onder wie Barak en Olmert, veroordelen ‘pogroms’ tegen Arabieren</h3><p>In een advertentie in Haaretz, geplaatst door mensenrechtenorganisatie Zulat, waarschuwen 136 voormalige Knessetleden en ministers dat de geweldsgolf het gevolg is van een racistische opruiingscampagne die kan leiden tot burgeroorlog. Ook oud-premiers Ehud Barak en Ehud Olmert tekenden. Tegenstanders van de protestbeweging zien daarentegen een legitieme reactie op een coalitie die steunt op Arabische partijen; die lezing wordt in de tekst zelf niet genoemd.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/over-130-former-lawmakers-including-2-ex-pms-condemn-anti-arab-violence-and-pogroms/">Times of Israel</a></p></article>
+<article><h3>Liberman vraagt strafrechtelijk onderzoek naar Netanyahu’s Iran-aanvalsbevel</h3><p>Defensieminister Liberman vroeg procureur-generaal Baharav-Miara te onderzoeken of Netanyahu op 9 december, zijn laatste volledige dag als premier, zijn boekje te buiten ging door het leger op te dragen binnen drie dagen Iran aan te vallen, zonder de vereiste goedkeuring en desnoods zonder Amerikaanse steun. Netanyahu beweerde eerder dat Eisenkot en Liberman een grote aanval hadden afgeblazen; Eisenkots partij ontkent dat. Nieuw is de juridische escalatie, bovenop het verzoek aan de Knessetcommissie van dinsdag. Eisenkot informeerde Netanyahu intussen als oppositieleider over zijn gesprek met Trump.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liberman-seeks-criminal-probe-of-netanyahu-over-last-minute-iran-strike-directive/">Times of Israel</a>, <a href="https://www.i24news.tv/en/news/international/artc-they-won-t-be-around-very-long-trump-warns-iran-on-christmas-eve-to-behave-live-blog">i24NEWS</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Eisenkot zou Israëlische steun aan Amerikaanse Iran-blokkade voorbereiden</h3><p>Na zijn eerste ontmoeting met Trump informeerde Eisenkot donderdag het veiligheidskabinet. Volgens Kanaal 12 werkt Israël aan een militaire campagne ter ondersteuning van de Amerikaanse blokkade tegen Iran, met voorrang voor doelwitselectie en coördinatie tussen leger en politiek; beide leiders zouden “rode lijnen” hebben afgesproken. Trump zei eerder dat er “geen direct plan” is voor een aanval. Een analyse van Times of Israel noemt de uitkomst: vrij spel voor Eisenkot tegen Hamas, een rem op Syrië en Iran in de wachtstand.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/eisenkot-briefs-security-cabinet-on-trump-talks-said-to-advance-iran-strike-plans/">Times of Israel</a>, <a href="https://www.timesofisrael.com/trump-gives-eisenkot-the-reins-on-hamas-checks-him-on-syria-and-leaves-iran-in-a-holding-pattern/">Times of Israel (analyse)</a></p></article>
+<article><h3>Nieuwe einddatum voor Hamas: 15 april; drie Hamas-strijders gedood</h3><p>Volgens Kanaal 13 hebben Eisenkot en Liberman de leiders van de Board of Peace laten weten dat Hamas uiterlijk 15 april moet ontwapenen; daarna kan het leger de gevechten in Gaza hervatten. Eerder gingen berichten over een termijn van vier of drie maanden; nu is er een concrete datum. Het leger en de Shin Bet meldden bovendien dat luchtaanvallen in Midden-Gaza drie Hamas-leden doodden, onder wie twee die op 7 oktober Israël binnendrongen (een van hen Be’eri), omdat zij het bestand zouden schenden.</p><p class="bron">Bronnen: <a href="https://en.ilsole24ore.com/art/war-latest-news-trump-war-costs-iran-peanuts-compared-to-money-facts-venezuela-AJnvNqwC">Il Sole 24 Ore (naar Kanaal 13)</a>, <a href="https://www.i24news.tv/en/news/international/artc-they-won-t-be-around-very-long-trump-warns-iran-on-christmas-eve-to-behave-live-blog">i24NEWS</a></p></article>
+<article><h3>Leger vernietigt vijf Hezbollah-tunnels in Zuid-Libanon</h3><p>In de Zibqin-vallei vonden troepen tunnels van samen honderden meters met slaapruimtes, wachtposten, medische voorraden, motoren en tientallen wapens, waaronder explosieven, mijnen en RPG’s. Volgens het leger probeerde Hezbollah daar jarenlang voet aan de grond te krijgen om overvallen uit te voeren. De tunnels zijn vernietigd.</p><p class="bron">Bron: <a href="https://www.i24news.tv/en/news/international/artc-they-won-t-be-around-very-long-trump-warns-iran-on-christmas-eve-to-behave-live-blog">i24NEWS</a></p></article>
+<article><h3>Leger bevestigt: ontvoerde soldaat Tamir Nimrodi kwam om door Israëlische luchtaanval</h3><p>Uit een onderzoek van de luchtmacht en het hoofdkwartier voor gijzelaars blijkt dat de 18-jarige Nimrodi, op 7 oktober 2023 levend ontvoerd, “met grote waarschijnlijkheid” op 9 oktober omkwam bij een Israëlische luchtaanval op een gebouw in Noord-Gaza, waar het leger niet wist dat hij zich bevond. Zuidcommandant Yaniv Asor legde de uitkomsten donderdag aan de familie voor; Hamas beweerde dit eerder al.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/tamir-nimrodi-abducted-alive-on-oct-7-killed-2-days-later-in-israeli-strike-idf-confirms/">Times of Israel</a></p></article>
+<article><h3>Iran dreigt met aanvallen op Amerikaanse AI-faciliteiten; Saoedische aanval op Jemenitische haven</h3><p>De Revolutionaire Garde dreigt Amerikaanse AI-faciliteiten in de regio aan te vallen als Washington opnieuw aanvalt en noemt de oorlog een patstelling. Teheran bestempelde bovendien de Australische marine als terroristische organisatie. In Jemen meldden Houthi-media twee doden en tien gewonden bij een aanval op de haven van Ras Isa, volgens hen Saoedisch. Een door Iran gesteunde Iraakse militie claimt een Amerikaanse basis in Koeweit te hebben getroffen (volgens AP-berichtgeving).</p><p class="bron">Bronnen: <a href="https://en.ilsole24ore.com/art/war-latest-news-trump-war-costs-iran-peanuts-compared-to-money-facts-venezuela-AJnvNqwC">Il Sole 24 Ore</a>, <a href="https://wtop.com/world/2026/12/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news/">AP via WTOP</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Palo Alto Networks boven $500; topman Arora ziet gok verdrievoudigen</h3><p>Het aandeel van Palo Alto Networks sloot op 24 december op $500,95 (beurswaarde ca. $408 miljard) en staat dit jaar zo’n 172% hoger. CEO Nikesh Arora kocht in maart voor ruim $10 miljoen aandelen, nu $34 miljoen waard. Het bedrijf is een van de grootste kopers van Israëlische technologie; de koers wordt gedreven door een stevige overnamestrategie en 39% omzetgroei in het laatste kwartaal.</p><p class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/m7yjb8rs4">CTech</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Paus Leo XIV bidt om vrede; Bethlehem en Beiroet vieren kerst met gemengde gevoelens</h3><p>Tijdens de nachtmis riep Paus Leo XIV op de “vrede van Kerstmis” te verspreiden. In Bethlehem was de Catharinakerk bij de mis van kardinaal Pizzaballa tot de gangpaden gevuld; hij zei dat “angst en uitputting niet het enige” mogen zijn dat de toekomst bepaalt. In Libanon werd de door betogers in brand gestoken kerstboom in Beiroet vervangen. Twee Israëlische vrouwen die voor de kerstvieringen Bethlehem binnengingen, wat Israëliërs verboden is, werden door het leger en de Palestijnse veiligheidsdiensten opgespoord en overgedragen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/popes-christmas-prayer-for-peace-comes-amid-fragile-festivities-in-bethlehem-beirut/">Times of Israel (AFP)</a>, <a href="https://www.i24news.tv/en/news/international/artc-they-won-t-be-around-very-long-trump-warns-iran-on-christmas-eve-to-behave-live-blog">i24NEWS</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Weduwe van gesneuvelde reservist bevalt van tweede dochter na postuum verkregen zaad</h3><p>Hagar Daniels Ozeri, zwanger toen haar partner Yaakov Ozeri (28) in november 2023 in Gaza sneuvelde, beviel van hun tweede dochter dankzij zaad dat na zijn dood werd afgenomen. Volgens Kanaal 12 is zij de eerste vrouw in Israël, mogelijk wereldwijd, met twee kinderen van dezelfde man na diens dood. De oudste dochter, Ella, werd vier maanden na zijn dood geboren.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/3-years-after-her-partner-falls-fighting-in-gaza-woman-welcomes-their-second-daughter/">Times of Israel</a></p></article>
+<article><h3>JTA: de tien grootste Joodse sportmomenten van 2026</h3><p>Volgens JTA was 2026 een van de belangrijkste jaren voor Joodse en Israëlische atleten deze eeuw, van de Olympische Spelen en de NBA tot honkbal en een tv-danswedstrijd. Honkballer Alex Bregman tekende een contract van $175 miljoen bij de Cubs en won een Silver Slugger en Gold Glove; Deni Avdija voerde de Blazers terug naar de play-offs.</p><p class="bron">Bron: <a href="https://www.jta.org/2026/12/25/sports/from-the-olympics-to-dwts-the-top-10-jewish-sports-moments-of-2026">JTA</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, i24NEWS, CTech en JTA. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
