@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – zondag 27 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-27">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Zondag 27 december 2026 · Editie 137</div>
+  <div class="verssig">Bijgewerkt: 27-12-2026 05:39 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Israël heeft zaterdag Hezbollah’s militaire chef Bilal Abu Issa uitgeschakeld in een luchtaanval bij Beiroet; Hezbollah bevestigt zijn dood. In Tel Aviv liep de derde zaterdagavond op rij een rechtse demonstratie uit de hand: ongeveer 100 arrestaties en meer dan 70 gewonden, onder wie 31 agenten. Minister Golan herziet het wapenvergunningenbeleid van Ben Gvir, terwijl de Shin Bet en de politie nieuwe bedreigingen tegen regeringsleden onderzoeken. Hamas gaat deze week opnieuw met bemiddelaars praten in Caïro.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Derde week van rellen in Tel Aviv: ~100 arrestaties, 31 agenten gewond</h3><p>Een rechtse demonstratie tegen de regering-Eisenkot liep zaterdagavond opnieuw uit op geweld. Betogers doorbraken afzettingen, blokkeerden zeven uur lang de Ayalon-snelweg, staken een grenspolitiebusje in brand, ontstaken tientallen vreugdevuren, ontwortelden bomen en scandeerden anti-Arabische leuzen. Volgens de politie raakten meer dan 70 mensen gewond; een politiepaard werd in het been gestoken. Oppositieleider Netanyahu sprak de menigte via video toe en noemde de nieuwe regering de “grootste vijand van de democratie” die een dictatuur wil vestigen. Eisenkot had vooraf opgeroepen vreedzaam te demonstreren en sprak na afloop over “leugens om de straten in vlam te zetten”.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/2026-12-27/live-updates-919429">Jerusalem Post</a></p></article>
+<article><h3>Eisenkot briefde Netanyahu na zijn Trump-ontmoeting</h3><p>Volgens de Jerusalem Post informeerde premier Eisenkot zijn voorganger Netanyahu over de gesprekken met president Trump in Florida; Netanyahu zou daarbij antwoorden hebben gezocht over de Amerikaanse militaire steun. Ook Israëlnieuws meldt de briefing.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919422">Jerusalem Post</a>, <a href="https://www.israelnieuws.nl/post/premier-eisengot-bracht-zijn-voorganger-netanyahu-op-de-hoogte-na-zijn-ontmoeting-met-donald-trump-i">Israëlnieuws</a></p></article>
+<article><h3>Golan herziet de wapenvergunningen van Ben Gvir</h3><p>Minister van Openbare Veiligheid Yair Golan bekijkt opnieuw de versoepelde regels waaronder onder Ben Gvir ruim 240.000 nieuwe wapenvergunningen werden verleend. Zijn adjunct Nimrod Sheffer zei dat er mogelijk een terugroepactie komt als het aantal wapens een gevaar vormt, maar dat men burgers liever met inruilpremies wil overtuigen dan met dwang. Golans kantoor benadrukt dat er nog geen besluit is genomen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/public-security-ministry-reassessing-ben-gvirs-loose-gun-permit-policy/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/article-919426">Jerusalem Post</a></p></article>
+<article><h3>Nieuwe arrestaties na bedreigingen tegen Eisenkot, Golan en Knessetlid Shalev</h3><p>Drie mensen zijn gearresteerd voor vermeende bedreigingen: een Palestijn van de Westelijke Jordaanoever wordt door de Shin Bet vastgehouden vanwege een vermoedelijk plan tegen de premier, en een andere verdachte schreef dat Golan een “kogel door het hoofd” nodig heeft. Knessetlid Yonatan Shalev werd vrijdag in Azor door een rechtse activist bespuugd en geschopt tegen zijn auto. Dit komt bovenop de eerder gemelde arrestatie van een verdachte van een moordplan.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/three-said-arrested-for-alleged-threats-against-eisenkot-golan-mk-yonatan-shalev/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/crime-in-israel/article-919409">Jerusalem Post</a></p></article>
+<article><h3>Racistische aanvallen op Arabische chauffeurs houden aan</h3><p>In Modi’in Illit werd een Arabische buschauffeur aangevallen door een groep yeshivastudenten; één arrestatie. De busdiensten naar de stad zijn opgeschort en de chauffeursbond zegt geen steden meer te bedienen waar chauffeurs worden aangevallen. Een dag eerder werd een collega in Haifa met pepperspray bespoten.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/you-disgusting-arab-2-drivers-targeted-as-racist-attacks-persist-amid-anti-govt-riots/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/crime-in-israel/article-919405">Jerusalem Post</a></p></article>
+</section><section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Israël doodt Hezbollah-stafchef Abu Issa bij Beiroet</h3><p>Het Israëlische leger zegt dat een luchtaanval op een schuilappartement in Dohat al-Hoss, net ten zuiden van Beiroet, Hezbollah’s militaire chef Bilal Abu Issa heeft gedood; Hezbollah bevestigde zijn dood. Het is de eerste aanval op Beiroet sinds juni en de zwaarste militaire actie sinds de regering-Eisenkot aantrad. Volgens het leger werkte Abu Issa aan het herbouwen van de organisatie en plande hij aanslagen. Een Israëlische functionaris zegt dat de VS vooraf werden geïnformeerd, maar dat er geen toestemming werd gevraagd. Minister Katz prees de aanval; het leger staat paraat voor een Hezbollah-reactie.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/defense-news/article-919420">Jerusalem Post</a>, <a href="https://www.timesofisrael.com/liveblog_entry/hezbollah-confirms-death-of-military-chief-in-israeli-strike/">Times of Israel (liveblog)</a></p></article>
+<article><h3>Hezbollah-aanhangers blokkeren luchthaven Beiroet; blokkade tijdelijk opgeschort</h3><p>Aanhangers van Hezbollah blokkeerden de toegangswegen naar de luchthaven van Beiroet, waardoor vluchten werden opgeschort. De beweging zegt de blokkade zondag te onderbreken. Hezbollah had eerder een tweedaagse pauze in de protesten tegen de Libanese regering ingelast voor Kerst.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-access-roads/">Times of Israel</a>, <a href="https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-will-suspend-beirut-airport-road-blockade-today/">Times of Israel (liveblog)</a></p></article>
+<article><h3>Gaza: senior Hamas-commandant gedood, nieuwe gesprekken in Caïro</h3><p>Het leger zegt Shakib al-Awiwi te hebben gedood, hoofd van Hamas’ militaire tak op de Westelijke Jordaanoever en in 2011 vrijgelaten in de Shalit-deal. Volgens hulpdiensten kwamen zaterdag 11 mensen om in Gaza; sinds het aantreden van de regering zijn volgens AFP-cijfers (gebaseerd op het Hamas-ministerie) minstens 78 Palestijnen gedood. Tegelijk verwacht Hamas binnen enkele dagen gesprekken met bemiddelaars in Caïro. Volgens de BBC bevestigde Hamas aan bemiddelaars zich te houden aan het 20-puntenplan, inclusief wapeninlevering, maar eist het dat Israël de aanvallen stopt en troepen terugtrekt. Israëlische media melden dat Eisenkot en Liberman Hamas tot 15 april geven om te ontwapenen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/report-turkey-upped-hamas-chiefs-security-amid-fears-of-hit-at-end-of-netanyahu-tenure/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/defense-news/article-919418">Jerusalem Post</a></p></article>
+<article><h3>Houthi-aanvallen: twee doden in Riyad</h3><p>Brokstukken van een onderschepte raket doodden zaterdag twee vrouwen in de Saoedische hoofdstad; 24 mensen raakten gewond. De Houthi’s zeggen twee elektriciteitscentrales te hebben geraakt en dreigen met escalatie. Bij een aparte aanval op de Jemenitische stad Taiz vielen zeven doden. Het zijn de eerste doden in Riyad sinds oktober.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/alleged-houthi-attacks-kill-2-in-riyadh-7-in-yemeni-city-held-by-iran-backed-groups-rivals/">Times of Israel</a></p></article>
+<article><h3>Zuid-Syrië en Libanon: schutter gedood, vijf tunnels vernietigd</h3><p>Een Israëlisch vliegtuig doodde een schutter die op troepen in Zuid-Syrië had geschoten. In de bufferzone in Zuid-Libanon zegt het leger vijf Hezbollah-tunnels te hebben vernietigd.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-says-it-killed-gunman-who-opened-fire-on-troops-in-southern-syria/">Times of Israel</a>, <a href="https://www.timesofisrael.com/idf-says-it-demolished-5-hezbollah-tunnels-deep-in-its-south-lebanon-buffer-zone/">Times of Israel (Libanon)</a></p></article>
+</section><section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Tenable koploper in strijd om Israëlische cyberstartup Novee (~$400 miljoen)</h3><p>Na CrowdStrike is nu ook Tenable in vergevorderde onderhandelingen over de overname van Novee, een in 2025 opgerichte Israëlische startup voor AI-gestuurde beveiligingstests die $51,5 miljoen ophaalde. Tenable geldt volgens de branche als favoriet en een deal kan binnen enkele weken volgen. Het volgt op de overname van concurrent Terra Security door Palo Alto Networks (circa $550 miljoen).</p><p class="bron">Bron: <a href="https://www.calcalistech.com/ctechnews/article/fqbx41ubu">CTech</a></p></article>
+</section><section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Rabbijn van de Westmuur met pepperspray aangevallen</h3><p>Rabbijn Shmuel Rabinowitz, de beheerder van de Westmuur, werd vrijdagavond op weg naar huis met zijn gezin met pepperspray aangevallen. Volgens Kanaal 12 gaat het om extremistische charedim die zich verzetten tegen door hem goedgekeurde hervormingen rond de bedevaartsplaats Meron. De politie voert een “intensief onderzoek”, Eisenkot veroordeelde de aanval en de rabbijn krijgt beveiliging. Ook leiders van Shas, Verenigd Torah-Jodendom en beide opperrabbijnen veroordeelden het incident.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/western-wall-rabbi-assaulted-by-haredi-extremists-while-returning-from-holy-site-with-family/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/crime-in-israel/article-919415">Jerusalem Post</a></p></article>
+</section><section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>“Sharq Tank” in Dubai brengt Israëlische en Palestijnse ondernemers samen</h3><p>De Israëlische vredesorganisatie ROPES organiseerde in Dubai een pitchwedstrijd waarin twaalf ondernemers, Arabische Israëliërs en Palestijnen uit de Westelijke Jordaanoever en Gaza, hun startups presenteerden aan juryleden en investeerders uit Israël en de Golfstaten. Drie ventures wonnen prijzen van $10.000 tot $25.000. Het is een zeldzaam voorbeeld van Israëlisch-Palestijnse samenwerking sinds 7 oktober.</p><p class="bron">Bron: <a href="https://www.timesofisrael.com/in-dubai-a-shark-tank-style-contest-feeds-return-of-israeli-palestinian-synergy/">Times of Israel</a></p></article>
+<article><h3>Harry Potter-première in Tel Aviv</h3><p>Israëlische fans verzamelden zich voor de première van de nieuwe HBO-serie over Harry Potter, vijfentwintig jaar na de eerste film.</p><p class="bron">Bron: <a href="https://www.jpost.com/israel-news/culture/article-919417">Jerusalem Post</a></p></article>
+</section><footer>Samengesteld uit o.a. Times of Israel, Jerusalem Post, CTech en Israëlnieuws. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
