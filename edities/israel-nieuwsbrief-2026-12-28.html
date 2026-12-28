@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – maandag 28 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-28">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Maandag 28 december 2026 · Editie 138</div>
+  <div class="verssig">Bijgewerkt: 28-12-2026 05:35 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Na de liquidatie van Hezbollah’s militaire chef volgden zondag nieuwe Israëlische luchtaanvallen in de Bekaa-vallei; maandagochtend ontkent Israël betrokkenheid bij explosies in Beiroet, die Hezbollah aan een fabrieksbrand toeschrijft. In Israël zelf zet de regering een werkgroep op tegen geweld en ophitsing na drie weken van rellen, terwijl in Modi’in Illit opnieuw onrust uitbrak. Trump zegt Eisenkot te hebben gevraagd Syrië te erkennen. Bankgouverneur Amir Yaron kondigt zijn vertrek aan.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Regering zet team op tegen geweld en ophitsing; ministers wijzen naar Joodse extremisten</h3><p>Premier Eisenkot heeft zondag een interministeriële werkgroep ingesteld om geweld en ophitsing aan te pakken. Volgens Kan en Channel 12 zien ministers aanwijzingen dat Joodse extremisten van de Westelijke Jordaanoever de rellen op de zaterdagse demonstraties mede aansturen, en willen ze de Shin Bet inschakelen en wetten aanpassen om online ophitsing te volgen. Vicepremier Yoram Cohen zei dat leiders van de oppositie “als vijanden” handelen; Netanyahu, die de demonstraties bijeenroept, roept formeel op tot geweldloos protest maar noemt de regering misleidend. Van de zo’n 100 aangehouden relschoppers van zaterdag stonden er zondag slechts 12 voor de rechter, en politiebronnen zeggen dat zelfs 3.000 agenten de onrust niet zouden stoppen. In drie weken tijd raakten 125 agenten gewond.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/ministers-said-to-believe-jewish-terrorists-from-west-bank-driving-rioting-in-israel/">Times of Israel</a>, <a href="https://www.ynetnews.com/article/sjrs2xjg7e">Ynetnews (125 gewonde agenten)</a>, <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533">Jerusalem Post (minderjarigen aangehouden)</a></p></article>
+<article><h3>Trump: “Ik vroeg Eisenkot Syrië te erkennen” en steunde de aanval op Hezbollah</h3><p>In een interview met Fox News zei Trump dat hij Eisenkot tijdens hun ontmoeting in Mar-a-Lago heeft gevraagd de betrekkingen met Syrië te normaliseren, als onderdeel van een breder vredesplan voor de regio. Volgens Ynet gaf hij Israël ook groen licht voor de liquidatie van Hezbollah’s militaire chef, en waarschuwde hij Iran terwijl hij voorlopig kiest voor economische druk. Het leger vindt het behouden van posities voorbij de Syrische grens nog altijd belangrijk voor de veiligheid; Ynet schrijft dat Amerikaanse druk dat standpunt toch kan veranderen.</p><p class="bron">Bronnen: <a href="https://www.ynetnews.com/article/hkfoezygmg">Ynetnews</a>, <a href="https://www.timesofisrael.com/trump-says-he-asked-eisenkot-to-normalize-ties-with-syria-during-meeting-last-week/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/2026-12-28/live-updates-919546">Jerusalem Post (liveblog)</a></p></article>
+<article><h3>Peiling: Eisenkot wordt gezien als verbindender dan Netanyahu</h3><p>Uit de jaarlijkse Sociale Spanningsindex blijkt dat Eisenkot door de ondervraagden als meer verenigend wordt gezien dan Netanyahu. Verder legt 95% van de respondenten de verantwoordelijkheid voor de maatschappelijke crisis bij politici.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539">Jerusalem Post</a></p></article>
+<article><h3>Ministers lanceren wetgevingsoffensief tegen georganiseerde misdaad</h3><p>Minister van Justitie Forer en minister van Openbare Veiligheid Golan presenteren een wetspakket dat de financiële infrastructuur van criminele organisaties moet raken, straffen voor wapendelicten verhoogt en de politie meer bevoegdheden voor surveillance geeft.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529">Jerusalem Post</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Explosies in Beiroetse Hezbollah-wijk: Israël ontkent betrokkenheid</h3><p>Nadat Libanese veiligheidsbronnen tegenover Reuters meldden dat Israël de zuidelijke voorsteden van Beiroet (Dahiyeh) had aangevallen, ontkende het Israëlische leger maandagochtend elke aanval in de Libanese hoofdstad. Een Hezbollah-parlementslid zegt dat drie explosies in de wijk Madi werden veroorzaakt door een brand na een “chemische reactie” in een schoenenfabriek. Beide lezingen staan tegenover elkaar; onafhankelijke bevestiging van de oorzaak ontbreekt in de berichtgeving.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-december-28-2026/">Times of Israel (liveblog)</a>, <a href="https://www.jpost.com/israel-news/defense-news/article-919538">Jerusalem Post</a>, <a href="https://www.ynetnews.com/article/ryq2oqyzmg">Ynetnews</a></p></article>
+<article><h3>Na de dood van Hezbollah-chef: nieuwe luchtaanvallen in de Bekaa-vallei</h3><p>Een dag nadat Israël Hezbollah’s militaire chef Bilal Abu Issa doodde, bombardeerde de luchtmacht een ondergrondse raketfabriek bij Janta (voor de negende keer geraakt) en een wapendepot bij Nabi Chit. Het leger zegt de wederopbouw van de wapenproductie te willen voorkomen. De Libanese president Aoun noemde de aanvallen een “gevaarlijke escalatie” en een schending van het door de VS gesteunde raamwerk. Ook Hezbollah bevestigde de dood van Abu Issa.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/">Times of Israel</a>, <a href="https://www.ynetnews.com/article/rj11gneyfmg">Ynetnews (achtergrond van de liquidatie)</a></p></article>
+<article><h3>Zeventien dagen Eisenkot: gerichte acties in Gaza, Libanon en daarbuiten</h3><p>De Jerusalem Post telt sinds de beëdiging van de regering op 10 december een reeks gerichte liquidaties. Zaterdag werd naast Abu Issa ook Luay al-Awiwi gedood, die vanuit Gaza Hamas-aanslagen op de Westelijke Jordaanoever aanstuurde. Volgens cijfers van het leger zijn de afgelopen week ongeveer 30 strijders in Gaza gedood en drie wapendepots getroffen. “Beoordeel ons op daden, niet op woorden”, zei Eisenkot bij de kabinetsvergadering.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/defense-news/article-919537">Jerusalem Post</a></p></article>
+<article><h3>Rapport: Amerikaanse luchtmacht verbruikte in Iran-oorlog dubbel zoveel munitie als verwacht</h3><p>Volgens de New York Times, die zich baseert op een geheim RAND-rapport, gebruikte de Amerikaanse luchtmacht in de eerste 40 dagen van de Iran-oorlog twee keer zoveel munitie als CENTCOM had geraamd. Dat laat een tekort achter dat 5 tot 10 jaar kost om aan te vullen voor een eventuele oorlog met China. Iran zou bovendien in het begin veilige communicatielijnen van het Amerikaanse leger tot 24 uur hebben platgelegd, wat bijdroeg aan het per ongeluk neerhalen van drie Amerikaanse jachtvliegtuigen door Koeweit.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Gouverneur Amir Yaron stapt eerder op bij de Bank van Israël</h3><p>Yaron heeft Eisenkot laten weten dat hij na acht jaar vertrekt, ongeveer twee jaar voor het einde van zijn tweede termijn. Hij blijft zo nodig tot eind maart 2027 aan, zodat de regering een opvolger kan benoemen. Een reden noemt hij niet; in zijn brief schrijft hij dat hij de onafhankelijkheid van de centrale bank wilde bewaken en “de verantwoordelijke volwassene” wilde zijn. Israëlnieuws meldt dat hij waarschuwt voor politieke druk op de centrale bank.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/5hn3tu9j8">CTech</a>, <a href="https://www.israelnieuws.nl/post/amir-yaron-treedt-af-als-gouverneur-van-de-bank-van-isra%C3%ABl-en-waarschuwt-voor-politieke-druk-op-de-c">Israëlnieuws</a></p></article>
+<article><h3>Israël investeert $67 miljoen in nationale fabriek voor fotonische chips</h3><p>De Israëlische Innovatieautoriteit en het ministerie van Defensie hebben SCD, een gezamenlijke dochter van Rafael en Elbit, gekozen om in de Leshem-industriezone in het noorden een nationale infrastructuur voor fotonische chips op te zetten. De totale investering is circa 220 miljoen shekel (waarvan tot 150 miljoen als subsidie). Startups, bedrijven en onderzoeksinstellingen kunnen er chips ontwerpen, laten maken en testen, zodat ze minder van buitenlandse fabrieken afhankelijk zijn.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/sylnasc117e">CTech</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Politie onderzoekt rabbijn die doden van politici met steun van Arabische partijen “toestond”</h3><p>De politie heeft, met toestemming van de procureur-generaal van de staat, de 85-jarige rabbijn Gedalia Axelrod, oud-hoofd van het rabbinaal gerechtshof van Haifa, verhoord. In een open brief van 10 november paste hij het begrip <em>din rodef</em> toe op partijleiders die een regering met Arabische steun of onthouding steunen. Dit begrip werd door Rabins moordenaar gebruikt. Voormalige veiligheidsfunctionarissen eisten een onderzoek wegens ophitsing; Chabad laat weten dat hij niet tot de leiding behoort en niet namens de beweging spreekt.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/police-said-to-probe-rabbi-who-permitted-killing-politicians-who-rely-on-arab-parties/">Times of Israel</a></p></article>
+<article><h3>Modi’in Illit: aanval op Arabische buschauffeur, daarna onrust</h3><p>Twee jonge mannen uit het ultraorthodoxe Modi’in Illit zijn bij Eilat aangehouden op verdenking van een aanval op een Arabische buschauffeur op het busstation. Bij hun arrestatie ontstond rellen met stenengooien; zeven mensen werden aangehouden en een agent en een soldaat raakten licht gewond. Ook zondagavond botste een groep inwoners opnieuw met de politie.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog_entry/seven-arrested-for-rioting-in-modiin-illit-overnight-police-officer-and-soldier-lightly-hurt/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/crime-in-israel/article-919534">Jerusalem Post</a>, <a href="https://www.jpost.com/israel-news/crime-in-israel/article-919545">Jerusalem Post (tweede avond)</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>AstraZeneca sluit licentiedeal tot $440 miljoen met Israëlisch biotechbedrijf SpliSense</h3><p>SpliSense verleent AstraZeneca de exclusieve wereldwijde rechten op een preklinisch programma voor luchtwegaandoeningen, gebaseerd op inhaleerbare RNA-therapie. Het bedrijf kan tot $440 miljoen ontvangen, afhankelijk van mijlpalen; de hoogte van de vooruitbetaling is niet bekendgemaakt.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/r1jgqedzml">CTech</a></p></article>
+<article><h3>Israël krijgt zetel in bestuur van UNICEF</h3><p>Israël heeft een plek in het uitvoerend bestuur van UNICEF veroverd, ondanks diplomatieke spanningen over Gaza. Het land wil zijn ervaring met trauma en noodhulp inzetten voor initiatieven rond geestelijke gezondheid van kinderen.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/article-919530">Jerusalem Post</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, Jerusalem Post, Ynetnews, CTech en Israëlnieuws. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
