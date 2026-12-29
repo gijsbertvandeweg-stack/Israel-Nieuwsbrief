@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – dinsdag 29 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-29">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Dinsdag 29 december 2026 · Editie 139</div>
+  <div class="verssig">Bijgewerkt: 29-12-2026 05:40 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Premier Eisenkot belooft een “harde aanpak” van de gewelddadige rellen, terwijl Netanyahu suggereert dat sommige relschoppers door de Shin Bet geplante infiltranten zijn. Syrië zou via Washington direct overleg over een veiligheidsakkoord zoeken, en Iran wijst directe gesprekken met de VS af. Het leger verkleint in 2027 de troepenmacht in Gaza en richt een nieuwe tak voor robots en AI op. Het vertrek van bankgouverneur Yaron drukt de beurs en de sjekel, en er wordt gesproken over een btw-verhoging.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Eisenkot belooft “harde lijn” tegen relschoppers; Netanyahu wijst op “geplante” provocateurs</h3><p>Na een nacht van chaos in Tel Aviv, waar een 19-jarige zwaargewond raakte door een flitsgranaat van de politie, zegt Eisenkot dat er een “brede aanpak” komt met zowel handhaving als onderwijs, naast ruimte voor legitiem protest. Netanyahu veroordeelt het geweld en de leus “dood aan de Arabieren”, maar suggereert dat sommige relschoppers door de Shin Bet geplante infiltranten zijn. Tot nu toe zijn 255 mensen aangehouden, grotendeels minderjarigen, met slechts één aanklacht. Eisenkot waarschuwt daarnaast dat Israëls interne verdeeldheid door vijanden kan worden uitgebuit.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/eisenkot-vows-tough-stance-and-comprehensive-response-against-violent-rioters/">Times of Israel</a>, <a href="https://www.timesofisrael.com/netanyahu-suggests-some-rioters-are-plants-or-hitchhikers-hijacking-right-wing-rallies/">Times of Israel (Netanyahu)</a>, <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919620">Jerusalem Post</a></p></article>
+<article><h3>Mansour Abbas stelt Eisenkot een ultimatum van een maand</h3><p>De leider van Ra’am wil binnen een maand in de coalitie worden opgenomen. Hij is ontevreden over de aanpak van misdaad in de Arabische gemeenschap en over sloop van illegale bouwwerken. Volgens het bericht wil Eisenkot Ra’am juist uitstellen om de spanning tijdens de protesten niet te vergroten; een Ra’am-parlementariër noemt dat een vergissing.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/mansour-abbas-said-to-set-one-month-deadline-for-eisenkot-to-include-raam-in-coalition/">Times of Israel</a></p></article>
+<article><h3>Syrië zoekt volgens bericht direct overleg met Israël; Syrische minister houdt de boot af</h3><p>Damascus zou via Amerikaanse bemiddeling een veiligheidsakkoord willen, met een “steriele” grenszone onder toezicht van vredeshandhavers. Op de Golan blijft Syrië echter onverzoenlijk. Een Syrische minister zei eerder dat Damascus “nergens in de buurt” is van toetreding tot de Abraham-akkoorden, terwijl Trump zegt Eisenkot te hebben gevraagd de betrekkingen te normaliseren.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/syria-said-to-message-israel-seeking-direct-talks-on-security-deal/">Times of Israel</a>, <a href="https://www.timesofisrael.com/syrian-fm-says-damascus-nowhere-near-discussing-joining-abraham-accords/">Times of Israel (Syrische minister)</a></p></article>
+<article><h3>Nieuwe aanklacht tegen parlementslid Tally Gotliv</h3><p>De procureur-generaal dient opnieuw een aanklacht in tegen Likud-parlementslid Gotliv wegens het openbaar maken van de identiteit van een hoge Shin Bet-medewerker. Ook keurde de Knesset de benoeming van nieuwe vicevoorzitters goed.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/ag-refiles-indictment-against-mk-tally-gotliv-for-exposing-shin-bet-agents-identity/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629">Jerusalem Post</a></p></article>
+<article><h3>Amerikaanse aanval op Cuba: Israël zwijgt, Joodse senatoren kritisch</h3><p>Na de Amerikaanse luchtaanvallen op Cuba breekt Havana de diplomatieke banden met de VS af en verwijt het land “genocide”; de VN-Veiligheidsraad komt bijeen. Volgens Times of Israel reageert Israël niet, terwijl meerdere Joodse Amerikaanse senatoren de actie scherp bekritiseren.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/world-pans-us-strikes-on-cuba-as-trump-threatens-more-attacks-israel-silent/">Times of Israel</a>, <a href="https://www.timesofisrael.com/four-jewish-us-senators-slam-trumps-military-strike-on-cuba/">Times of Israel (senatoren)</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Leger vermindert in 2027 het aantal brigades in Gaza van vijf naar vier</h3><p>Om reservisten te ontlasten en meer te kunnen trainen, vermindert de IDF volgend jaar de aanwezigheid in Gaza. Reservisten worden maximaal 58 dagen opgeroepen en de Gaza-divisie krijgt weer volledig commando. De troepenmacht blijft aanzienlijk groter dan vóór 7 oktober 2023; het leger wil ook 12.000 nieuwe militairen werven om tekorten aan te vullen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-to-reduce-forces-in-gaza-in-2027-easing-burden-on-reservists-boosting-training/">Times of Israel</a></p></article>
+<article><h3>IDF richt vierde tak op voor robotica en AI</h3><p>De nieuwe tak “Robotica, Autonomie en Diepte” onder generaal-majoor Dan Goldfus moet tegen 2028 een miljoen drones, 10.000 grondrobots en 1.000 onbemande marineschepen aanschaffen. Het doel is robots in te zetten om soldaten minder bloot te stellen, met kortere aanschafcycli.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-inaugurates-its-4th-branch-focused-on-robotics-and-ai-eyes-autonomous-combat-units/">Times of Israel</a>, <a href="https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e">CTech</a></p></article>
+<article><h3>Iran wijst directe gesprekken met de VS af</h3><p>Het Iraanse ministerie van Buitenlandse Zaken bevestigt dat Washington een ontmoeting voorstelde, maar zegt niet te willen praten zolang Iran’s eisen niet zijn ingewilligd. Volgens eerdere berichten stuurden vicepresident Vance en minister Bessent op 10 december een brief; Iran noemt het uitlekken ervan “psychologische oorlogvoering”. Ondertussen meldt het Amerikaanse leger dat het een Iraanse onderzeese drone heeft vernietigd die vermoedelijk mijnen wilde leggen in de Straat van Hormuz.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/">Times of Israel</a>, <a href="https://www.timesofisrael.com/vance-bessent-said-to-pitch-direct-talks-to-iran-in-recent-letter-but-got-no-response/">Times of Israel (de brief)</a>, <a href="https://www.timesofisrael.com/liveblog-december-29-2026/">Times of Israel (liveblog)</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Beurs en sjekel dalen na vertrek Yaron; btw-verhoging wordt overwogen</h3><p>Nieuw ten opzichte van gisteren: nadat de markten dicht waren kondigde gouverneur Yaron zijn vertrek aan, waarna de TA-125 maandag 1,1% daalde en de sjekel 1,7% verzwakte tegenover de dollar. De regering overweegt volgens berichten de btw van 18% naar minstens 19% te verhogen om de gaten in de begroting te dichten.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/exit-of-top-central-banker-sends-tel-aviv-shares-sliding-government-said-mulling-vat-hike/">Times of Israel</a></p></article>
+<article><h3>Kabinet zet ministeriële commissie op tegen hoge kosten van levensonderhoud</h3><p>De commissie onder leiding van minister van Economie Shaul Meridor, met onder meer de ministers van Financiën, Landbouw en Bouwen, moet een concreet actieplan maken tegen stijgende voedselprijzen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/cabinet-agrees-to-set-up-ministerial-committee-to-lower-cost-of-living/">Times of Israel</a></p></article>
+<article><h3>Haven van Eilat herstelt zich en bedreigt Ashdod bij auto-import</h3><p>Na ruim twee jaar verstoring door Houthi-dreiging verwerkte Eilat in november 8.321 voertuigen (23,4% van de Israëlische auto-import), tegen slechts 400 in oktober. Dat lukte via een omweg waarbij auto’s uit het Jordaanse Aqaba worden aangevoerd.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/ycchfbhkx">CTech</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Opperrabbinaat blokkeert Argentijnse vleeszending na mysterieuze dood van kosjer-toezichthouder</h3><p>Een lading ter waarde van circa $6,75 miljoen mag voorlopig niet als kosjer worden verkocht, nadat toezichthouder rabbijn Shilo Cohen dood werd gevonden en een briefje achterliet dat het vlees niet kosjer was. De politie onderzoekt de zaak; zelfmoord werd eerst vermoed, maar misdrijf is niet uitgesloten. Argentinië is een belangrijke leverancier van kosjer rundvlees.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/chief-rabbi-blocks-argentine-meat-shipment-after-mysterious-death-triggers-kosher-doubts/">Times of Israel</a></p></article>
+<article><h3>Minister Karhi stelt landelijk verbod op varkensvlees voor</h3><p>Volgens de Jerusalem Post wil Karhi een nationaal verbod om de Joodse identiteit van Israël te versterken. Het voorstel is nog niet uitgewerkt of behandeld.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/article-919631">Jerusalem Post</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Israël eerste land met goedkeuring van Alpha DaRT-behandeling bij alvleesklierkanker</h3><p>Het Israëlische ministerie van Gezondheid heeft de bestraling van Alpha Tau Medical toegelaten voor lokaal gevorderde of uitgezaaide alvleesklierkanker bij patiënten die niet geopereerd kunnen worden. Voorlopige data uit trials in Noord-Amerika en Europa worden begin 2027 verwacht.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/syniynxgxl">CTech</a></p></article>
+<article><h3>Oud-gijzelaar Yarden Bibas helpt familie met een naam die hem raakt</h3><p>Bibas hielp de familie Namdar, wier auto vastzat in een modderig veld. Hun zoontje is vernoemd naar zijn vermoorde zoon Ariel; de familie noemt het “goddelijke voorzienigheid”.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/ex-hostage-yarden-bibas-rescues-family-whose-son-is-named-after-his-slain-child-ariel/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/article-919609">Jerusalem Post</a></p></article>
+<article><h3>Startup PhenOlives maakt glutenvrije bloem van afval van olijfolie</h3><p>Het bedrijf uit Beit She’an scheidt zonder chemicaliën pulp, pitten en afvalwater: pulp wordt bloem, pitten worden energiekorrels. Bakkerijen in Israël en Nederland gebruiken de bloem al; uitbreiding naar onder meer Spanje is gepland.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/israeli-startup-turns-olive-oil-waste-into-gluten-free-flour-and-a-new-source-of-revenue/">Times of Israel</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, Jerusalem Post en CTech. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
