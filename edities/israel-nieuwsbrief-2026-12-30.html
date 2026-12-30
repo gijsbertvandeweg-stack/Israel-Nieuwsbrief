@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – woensdag 30 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-30">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Woensdag 30 december 2026 · Editie 140</div>
+  <div class="verssig">Bijgewerkt: 30-12-2026 05:50 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>De rellen rond de anti-regeringsprotesten blijven het binnenlandse nieuws bepalen: de Shin Bet zou willen ingrijpen, de politie krijgt opdracht de racistische leus “Dood aan de Arabieren” aan te pakken, en bij drie zaterdagavondprotesten raakten 342 mensen gewond. Netanyahu zou intussen weigeren de staatswoning te verlaten. In Beiroet bleek een grote explosie een ongeluk in een Hezbollah-dronefabriek, en volgens de NYT profiteerde Hezbollah van de val van Assad. Techbedrijven en investeerders zetten in op AI en defensie, en de immigratie naar Israël groeit vanuit Frankrijk en het VK.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Shin Bet-top zou willen ingrijpen bij de rellen; Eisenkot zegt Zini te vertrouwen</h3><p>Volgens Kanaal 12 vinden hoge Shin Bet-functionarissen dat de gewelddadige anti-regeringsprotesten de drempel van “gewelddadige ongehoorzaamheid” hebben overschreden, het punt waarop de dienst volgens interne richtlijnen uit 2023 zou moeten ingrijpen. Shin Bet-chef David Zini zou dat echter tegenhouden, en volgens de kop trekt ook de procureur-generaal aan de rem uit vrees voor een “hellend vlak”. Premier Eisenkot zei dat hij Zini “vertrouwt”.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/shin-bet-officials-said-concerned-that-protests-riots-could-turn-into-full-revolt/">Times of Israel</a></p></article>
+<article><h3>Politie: arrestatie en snelle vervolging bij “Dood aan de Arabieren”; 342 gewonden bij drie zaterdagavonden</h3><p>De politie zou zijn opgedragen iedereen die de leus scandeert of online plaatst snel aan te houden, nadat procureur-generaal Baharav-Miara de leus als verboden opruiing bestempelde. Het is nog onduidelijk hoe dat in de praktijk werkt, want voor een onderzoek naar opruiing is toestemming van het parket nodig. Nieuw is ook dat bij de drie grote zaterdagavondprotesten van de afgelopen weken 149 agenten en 193 burgers gewond raakten. Eisenkot zou Netanyahu persoonlijk hebben gevraagd de gemoederen te bedaren en wil zijn minderheidscoalitie uitbreiden. Minister Golan noemde het geweld “terrorisme”.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/police-said-to-order-arrest-swift-prosecution-of-those-calling-death-to-arabs/">Times of Israel (politie)</a>, <a href="https://www.timesofisrael.com/eisenkot-warns-enemies-could-exploit-israels-rifts-said-to-appeal-to-netanyahu-for-calm/">Times of Israel (Eisenkot)</a></p></article>
+<article><h3>Netanyahu weigert staatswoning te verlaten</h3><p>Volgens i24News had oppositieleider Netanyahu toegezegd uiterlijk 10 januari uit de ambtswoning in Jeruzalem te vertrekken, zodat Eisenkot erin kan. Nu zou hij pas willen gaan als de beveiligingswerkzaamheden aan zijn eigen huis klaar zijn, en die zijn nog niet begonnen. Zijn kantoor noemt het bericht onjuist: het gaat om beveiliging, niet om renovatie, en de vertraging ligt bij het kantoor van de premier. Eisenkot reageerde niet.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/netanyahu-reportedly-refusing-to-leave-state-owned-apartment-used-as-pms-residence/">Times of Israel</a></p></article>
+<article><h3>Eerste beleidswijziging van Lapid: diplomaten moeten eerst lokale joodse gemeenschap raadplegen</h3><p>Minister van Buitenlandse Zaken Yair Lapid heeft nieuwe richtlijnen uitgevaardigd: Israëlische diplomaten mogen geen openbare banden onderhouden met de meeste oppositiepartijen in hun gastland en moeten lokale joodse leiders raadplegen voordat ze contact leggen met extreemrechtse of extreemlinkse groepen. De stap lijkt een reactie op de kritiek van joodse organisaties op de banden die de vorige regering met Europees extreemrechts onderhield.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/in-lapids-1st-policy-change-diplomats-told-to-consult-local-jews-before-contacting-far-right/">Times of Israel</a>, <a href="https://www.jta.org/2026/12/28/israel/lapid-tells-diplomats-not-to-show-preferences-left-or-right-in-their-host-countries">JTA</a></p></article>
+<article><h3>Justitieminister Forer kondigt werkgroep aan om “Israëls grondwet te voltooien”</h3><p>Israël heeft geen grondwet maar een reeks Basiswetten. Oded Forer (Yisrael Beytenu) zei dat er volgende week een werkgroep komt die voorstellen doet om de proto-grondwet af te maken of, als dat niet lukt, de verhouding tussen de machten vast te leggen. Het is een afspraak uit het coalitieakkoord van Eisenkot. Volgens Forer moet de macht van de regering “nooit groter zijn dan de macht van de wet”.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/justice-minister-announces-working-group-to-complete-israels-constitution/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Explosie in Beiroet bleek drone-fabriek van Hezbollah, geen sjoefabriek</h3><p>De drie knallen in de Beiroetse wijk Dahiyeh van maandag werden door Hezbollah eerst toegeschreven aan een brand in een schoenenfabriek en later aan Israëlische sabotage. Het Israëlische leger zegt dat het geen aanvallen uitvoerde. Volgens Fox News en de Israëlische zender Kan ging het om een ongeluk in een Hezbollah-dronefabriek waar grote hoeveelheden explosieven en lithiumbatterijen lagen opgeslagen. Het Libanese leger onderzoekt de toedracht nog.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/beirut-explosion-that-hezbollah-blamed-on-shoe-factory-was-actually-drone-factory-blast-reports/">Times of Israel</a></p></article>
+<article><h3>NYT: Hezbollah profiteerde van val-Assad en rekruteerde chemische-wapendeskundigen</h3><p>Uit een onderzoek van The New York Times blijkt dat Hezbollah na de val van Assad eind 2024 zware wapens uit Syrische bases wist te bemachtigen, ondanks honderden Israëlische aanvallen. Er zouden functionarissen aan beide kanten van de grens zijn omgekocht. Ook zou de groep Syrische veiligheidsmensen en voormalige medewerkers van het Syrische chemische-wapenprogramma hebben geworven.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/hezbollah-exploited-assads-fall-to-loot-arms-recruit-chemical-weapons-experts-nyt/">Times of Israel</a></p></article>
+<article><h3>Leger: vijf Hamas-leden gedood in Gaza; Hamas eist stop op aanvallen</h3><p>Het leger meldt dat bij recente aanvallen vijf Hamas-leden zijn gedood, onder wie een deelnemer aan de aanval op kibboets Nir Yitzhak op 7 oktober. Hamas zou volgens berichten eisen dat Israël de gerichte liquidaties stopt als voorwaarde om zijn ontwapeningstoezeggingen onder het Amerikaanse vredesplan na te komen. Gazaanse artsen melden verder dat een 10-jarig meisje in Beit Lahia door Israëlisch vuur is gedood; het leger zegt daar niets van te weten.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-says-5-hamas-operatives-killed-in-gaza-terror-org-said-to-demand-end-to-strikes/">Times of Israel</a></p></article>
+<article><h3>NYT: VS stortte zich overhaast in de Iran-oorlog en hield bondgenoten buiten beeld</h3><p>Een uitgebreid onderzoek van The New York Times beschrijft “overhaaste planning en misverstanden” voor de oorlog die op 28 februari begon met gezamenlijke Amerikaans-Israëlische aanvallen. De start werd naar voren gehaald vanwege de kans om Khamenei uit te schakelen en de massale protesten in Iran. Om de openingsaanvallen geheim te houden werden Golfstaten niet goed ingelicht en kregen troepen en medische teams te weinig voorbereiding. Over de Israëlische voorbereiding gaat het artikel niet.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/us-rushed-into-iran-war-and-kept-allies-out-of-loop-leading-to-tragic-missteps-nyt-reports/">Times of Israel</a></p></article>
+<article><h3>Cuba-aanval: waarom wordt Israël erbij gehaald?</h3><p>Na de Amerikaanse “precisieaanval” op een Cubaanse militaire locatie wijzen sommige commentatoren op een “verisraëlisering” van het Amerikaanse buitenlandbeleid. Een analyse van Times of Israel wijst erop dat Amerikaanse interventies in Cuba en Latijns-Amerika al ruim twee eeuwen bestaan. Volgens een ander bericht werd Trump in 2025 gebriefd over Israëlische inlichtingen dat Cuba drones uit Iran kreeg, maar hebben Amerikaanse inlichtingendiensten dat naar verluidt niet bevestigd.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/us-intervention-in-cuba-isnt-new-so-why-are-some-linking-the-latest-strike-to-israel/">Times of Israel (analyse)</a>, <a href="https://www.timesofisrael.com/trump-was-briefed-in-2025-on-israeli-intel-asserting-cuba-got-drones-from-iran-sources-say/">Times of Israel (inlichtingen)</a></p></article>
+<article><h3>Kibboets Nir Oz heropent discussie over sloop van “getuigenishuizen”</h3><p>Bij een nieuwe stemming koos 66 procent van de leden ervoor de eerdere beslissing te heroverwegen om woningen van 7 oktober, onder meer het huis van de familie Bibas, te slopen en deels in een buitenmonument te verwerken. Eerder had 51 procent voor gestemd. Ex-gijzelaar Yarden Bibas had publiek gevraagd de huizen te behouden. De kibboets bespreekt nu opnieuw hoe het verhaal en het bewijsmateriaal van 7 oktober getoond worden.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/kibbutz-nir-oz-members-vote-to-revisit-decision-to-demolish-testimony-homes/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Amerikaans risicokapitaal stroomt naar Israëlische defensietech</h3><p>Amerikaanse investeerders financieren in 2026 steeds vaker Israëlische en Israëlisch gestichte defensiebedrijven, van gevechtssoftware en anti-drone-systemen tot autonome robots en kruisraketten. De gok: technologie van teams met banden met het Israëlische leger vindt een veel grotere markt bij de Amerikaanse strijdkrachten en hun bondgenoten.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/thfs5h6o1">CTech</a></p></article>
+<article><h3>ZutaCore bouwt AI-infrastructuurlab in de westelijke Negev</h3><p>Het bedrijf, dat koeltechniek voor AI-chips en datacenters ontwikkelt, richt bij Sderot een testfaciliteit van twee megawatt op. De investering bedraagt ruim 40 miljoen shekel (circa 12 miljoen dollar), waarvan 26 miljoen van de Tkuma-autoriteit. Startups kunnen er koeling en stroomoplossingen testen zonder eigen datacenter.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/v6hkextu8">CTech</a></p></article>
+<article><h3>Twee van de oprichters van Koi vertrekken bij Palo Alto, acht maanden na overname van 300 miljoen dollar</h3><p>Amit Assaraf en Itay Kruk hebben deze maand het cyberbeveiligingsbedrijf verlaten; alleen technisch directeur Idan Dardikman blijft over. CTech vraagt zich af wat er met Israëlische ondernemers gebeurt nadat ze hun startup aan een van de meest overnamegrage bedrijven in de sector hebben verkocht.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/s8pir2qhs">CTech</a></p></article>
+<article><h3>Pas 22 procent van het zonne-energiepotentieel op bestaande gebouwen benut</h3><p>Volgens het Ministerie van Energie is van een potentieel van 21,3 gigawatt (ruwweg de helft van de jaarlijkse stroomvraag) ongeveer 4,6 gigawatt gerealiseerd op daken, schuren en overkappingen. Landelijke regio’s zitten op 39 procent, steden en gemeenten op 12 procent, en particuliere woningen op slechts 10 procent. Voor het eerst is dit met een AI-gestuurd landelijk kaartsysteem tot op gebouwniveau in kaart gebracht, terwijl de Elektriciteitsautoriteit de subsidies terugschroeft.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/just-22-of-israels-potential-for-solar-panels-on-existing-infrastructure-tapped/">Times of Israel</a></p></article>
+<article><h3>Columbia University opent centrum in Tel Aviv; activisten protesteren</h3><p>Het nieuwe Columbia Global Center hield zondag zijn eerste openbare evenement, over Israël en AI, met onder meer oud-gouverneur van de Bank van Israël Karnit Flug. Anti-zionistische activisten op de campus in New York verwijten de universiteit “genocide-washing” en eisen dat het centrum sluit.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/columbia-university-opens-new-center-in-tel-aviv-drawing-backlash/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Joodse tieners gebruiken AI bij Torah-studie, “maar het is geen rabbijn in je zak”</h3><p>Volgens JTA gebruiken jongeren AI als hulpmiddel bij het bestuderen van joodse wetten, maar leggen ze de uitkomst voor aan hun rabbijn of familie. Een 15-jarige uit Maryland noemt AI “duidelijk geen rabbijn in mijn zak”: het geeft geen eigen gedachtegang en geen spirituele ervaring. Joodse denkers vrezen dat AI het worstelen met teksten ondermijnt, dat zo kenmerkend is voor Torah-studie.</p><p class="bron">Bronnen: <a href="https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis">JTA</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Ruim 21.000 nieuwe immigranten in 2026; groei uit Frankrijk en het VK</h3><p>Tussen 1 januari en 27 december kwamen 21.127 mensen naar Israël (5,1 procent minder dan in heel 2025). Uit Frankrijk kwamen er ruim 40 procent meer (4.654) en uit het Verenigd Koninkrijk 32 procent meer (1.159), terwijl de aanwas uit Rusland met een derde daalde. Zonder Rusland steeg de immigratie met 12,1 procent. Tegelijk verlaten naar schatting nog altijd meer Israëliërs het land dan er aankomen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/more-than-21000-move-to-israel-in-2026-as-french-british-immigration-rises/">Times of Israel</a></p></article>
+<article><h3>Vrijwilligers in Polen en Portugal tellen record van 62 vale gieren in de Karmel</h3><p>Twee vrijwilligers die nooit in Israël zijn geweest, volgen via een livestream het voederstation Hai-Bar Carmel en telden op één dag 62 ernstig bedreigde vale gieren, het hoogste aantal sinds de monitoring in 2021 begon. Professor Moti Charter van de Universiteit van Haifa ziet het als hoopvol teken dat de bescherming vruchten afwerpt.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/volunteers-in-poland-portugal-spot-record-62-griffon-vultures-in-carmel-remotely/">Times of Israel</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, CTech en JTA. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
