@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – donderdag 31 december 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2026-12-31">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Donderdag 31 december 2026 · Editie 141</div>
+  <div class="verssig">Bijgewerkt: 31-12-2026 05:45 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Israël staat volgens Hebreeuwse media op hoogste alert nu Trump overweegt de aanvallen op Iran te hervatten; vandaag buigt het veiligheidskabinet zich over de Iran-kwestie. Iran beschuldigt Israël voor het eerst van de liquidatie van zijn chemische-wapenchef. Intern zet het Hooggerechtshof de toon in de strijd tegen gewelddadige kolonisten (“Joodse terroristen”), terwijl de Arabische Ra’am-partij Eisenkot een ultimatum stelt. Het leger blikt terug op 2026: voor het eerst sinds vóór 2001 geen raketten uit Gaza. Techbedrijven melden een overname van 250 miljoen dollar en een Israëlische AI-chip van Intel.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Hooggerechtshof: gewelddadige kolonisten zijn “Joodse terroristen”</h3><p>President van het Hooggerechtshof Isaac Amit oordeelde dat aanvallen op Palestijnen op de Westelijke Jordaanoever onder de antiterrorismewet kunnen vallen en dat het “hoog tijd” is om bestuurlijke detentie in te zetten. Minister van Defensie Liberman wil dat middel weer toepassen, maar Shin Bet-chef Zini zou dat volgens berichten tegenhouden. Onder de vorige regering werd bestuurlijke detentie tegen Joodse verdachten niet meer gebruikt, wat tot beschuldigingen van discriminatie leidde.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/supreme-court-chief-violent-settlers-are-jewish-terrorists-state-must-treat-them-as-such/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/article-919877">Jerusalem Post</a>, <a href="https://www.jpost.com/israel-news/article-919890">Jerusalem Post (uitleg)</a></p></article>
+<article><h3>Barkat meldt zich voor Rechterlijke Selectiecommissie, tegen de lijn van Likud in</h3><p>Likud-Knessetlid Nir Barkat heeft zich zonder overleg met zijn partij kandidaat gesteld als oppositielid in de commissie die rechters benoemt. Omdat de stemming op 13 januari geheim is, kan de coalitie van Eisenkot hem steunen, waardoor een felle Netanyahu-criticus de oppositie zou vertegenwoordigen. De nieuwe coalitie draaide eerder deze maand de wet terug die de samenstelling van de commissie had gepolitiseerd.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/setting-up-test-for-opposition-barkat-submits-candidacy-for-judicial-selection-committee/">Times of Israel</a></p></article>
+<article><h3>Lapid roept ambassadeur in de VAE terug voor “consultaties”</h3><p>Minister van Buitenlandse Zaken Lapid heeft ambassadeur Yossi Shelley, een benoeming van Netanyahu, teruggeroepen. Volgens meerdere berichten zorgde hij herhaaldelijk voor irritatie bij de Emiraten, onder meer door gedrag in een bar in 2025; een Gulf-functionaris noemt hem een “lame duck”. Ynet meldt dat het om een “serieus vertrouwensprobleem” gaat. Een officiële reden is niet genoemd.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/israels-uae-envoy-faces-potential-ouster-as-lapid-calls-him-back-for-consultations/">Times of Israel</a></p></article>
+<article><h3>Abbas (Ra’am) dreigt met acties; Likud beweert dat er verborgen afspraken zijn</h3><p>Nieuw sinds eerdere berichten over het ultimatum: Ra’am-leider Mansour Abbas zou in besloten kring hebben gezegd dat zijn partij stemmingen kan verstoren of boycotten als Eisenkot Ra’am binnen een maand niet serieuzer betrekt bij de coalitie. Likud stelt dat er verborgen coalitieafspraken met de Arabische partijen zijn; bewijs daarvoor is in het bericht niet gegeven.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-919870">Jerusalem Post</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Israël op hoogste alert terwijl Trump overweegt Iran opnieuw aan te vallen</h3><p>Israëlische veiligheidsdiensten verhogen volgens Hebreeuwse media hun alertheid, omdat de VS in de komende dagen een nieuwe aanvalsronde zouden kunnen starten. Een Amerikaanse functionaris zegt tegen Axios dat Trump nog geen besluit heeft genomen en wil bekijken of nieuwe aanvallen Iran terug naar de onderhandelingstafel brengen. Trump zei vorige week tegen premier Eisenkot nog dat hij geen “direct plan” had. Het veiligheidskabinet vergadert vandaag; NSC-chef Nitzan Alon brengt verslag uit over zijn gesprek met vicepresident Vance.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/">Times of Israel</a>, <a href="https://www.timesofisrael.com/liveblog-december-31-2026/">Times of Israel (liveblog)</a></p></article>
+<article><h3>Iran wijst Israël aan als dader van liquidatie chemische-wapenchef</h3><p>Het Iraanse persbureau Tasnim beschuldigt Israël voor het eerst van de autobom van 20 december bij Teheran, waarbij Reza Shahrabi Farahani en Ali-Asghar Abhari omkwamen. Axios meldde eerder dat Farahani het Iraanse chemische-wapenprogramma leidde. Er is geen claim van verantwoordelijkheid. Volgens JPost heeft het Israëlische leger een noodplan opgesteld voor een mogelijke Iraanse chemische dreiging, zonder dat er directe dreiging zou zijn.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/iran-accuses-israel-of-assassinating-its-reported-chemical-weapons-program-chief/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/article-919865">Jerusalem Post</a></p></article>
+<article><h3>Israëlische luchtmacht raakt bus met wapenzending voor Hezbollah in Tripoli</h3><p>Het leger zegt dat de bus vanuit Syrië Libanon was binnengereden met wapens voor Hezbollah. Het is een zeldzame aanval zo ver in het noorden; Libanese media melden geen gewonden. De actie volgt op een reeks aanvallen van de afgelopen dagen, waaronder de liquidatie van Hezbollah’s militaire chef. Het leger meldt ook de vernietiging van een tunnel naast een moskee in Zuid-Libanon.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/israel-strikes-bus-in-northern-lebanon-that-it-says-contained-hezbollah-arms-shipment/">Times of Israel</a></p></article>
+<article><h3>VN-vredesmacht UNIFIL begint terugtrekking uit Libanon</h3><p>Het mandaat van UNIFIL loopt vandaag af na bijna 48 jaar. VN-chef Guterres prees de missie en riep op tot een volledig einde van de vijandelijkheden, terugtrekking van Israëlische troepen ten noorden van de Blauwe Lijn en ontwapening van alle gewapende groepen. Het VN-ingezette personeel (circa 7.500 mensen) mag tot eind 2027 een deel van de taken voortzetten, zoals ontmijning. Israël beschuldigt UNIFIL ervan Hezbollah’s herbewapening niet te hebben voorkomen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-december-31-2026/">Times of Israel (liveblog)</a></p></article>
+<article><h3>Syrië: Israëlische troepen doden één persoon bij incursie in Daraa</h3><p>Volgens de Syrische staatstelevisie kwam een burger om het leven en werden twee mensen meegenomen bij een Israëlische actie in het dorp Abidin. Het Israëlische leger zegt dat er in de zuidelijke veiligheidszone op troepen werd geschoten, dat er geen gewonden vielen en dat het gebied wordt doorzocht.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-december-31-2026/">Times of Israel (liveblog)</a></p></article>
+<article><h3>Het leger over 2026: geen raket uit Gaza, duizenden aanvallen in Iran</h3><p>In het jaaroverzicht meldt het leger dat 2026 het eerste kalenderjaar sinds vóór 2001 is zonder raketvuur vanuit Gaza. Boven Iran zouden 250 luchtafweersystemen zijn vernietigd en circa 570 Iraanse raketlanceringen Israëlisch gebied hebben bereikt. Het leger zegt in Gaza in 2026 drie commandanten van Hamas’ militaire tak te hebben gedood en meer dan 1.200 doelen te hebben geraakt. Dit zijn cijfers van het leger zelf.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/defense-news/article-919881">Jerusalem Post</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Entrust koopt Israëlische beveiligingsstartup PlainID voor circa 250 miljoen dollar</h3><p>Volgens Calcalist neemt het identiteitsbeveiligingsbedrijf Entrust PlainID over, dat autorisatiesoftware en beveiliging voor AI-agents ontwikkelt. De waarde is niet officieel bekendgemaakt. Zo’n 100 medewerkers gaan naar Entrust en bouwen een nieuwe divisie voor het beveiligen van autonome AI-agents; Entrust wil in Israël uitbreiden.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/rk00igvbmxl">CTech</a></p></article>
+<article><h3>Intel ontwikkelt AI-versneller in Israël voor het draaien van AI-modellen</h3><p>Karin Eibschitz Segal van Intel Israel toonde op de Calcalist Forecasts-conferentie een in ontwikkeling zijnde GPU voor “inference”, dus het draaien van reeds getrainde modellen en AI-agents. Het Israëlische lab werkt ook aan de volgende serverprocessor Diamond Rapids. Volgens haar kunnen systemen met AI-agents tot twee CPU’s per GPU nodig hebben.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/rygq00czz7l">CTech</a></p></article>
+<article><h3>Google: hacker stal code van twee Gemini-modellen</h3><p>Google meldt dat een aanvaller op 24 en 25 december via een zwakke plek in een medewerkersaccount code van Gemini 4 Hydrogen en Gemini 4 Carbon kopieerde tijdens tests. Het is de eerste bekende diefstal van dit soort bij een toonaangevend AI-bedrijf; de FBI onderzoekt het volgens de Financial Times. Er zou geen toegang zijn geweest tot nog niet uitgebrachte modellen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/google-says-hacker-stole-two-gemini-ai-models-in-1st-known-theft-from-a-leading-firm/">Times of Israel (agentschappen)</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Bat mitzva bij egalitaire plek bij de Klaagmuur verstoord door tieners en rabbijnen</h3><p>Een Amerikaanse familie uit Newton (Massachusetts) moest op 26 december de bat mitzva van hun dochter verplaatsen naar een nabijgelegen dak, nadat ongeveer twintig tieners en twee rabbijnen de toegang naar Ezrat Yisrael blokkeerden en scholden. Rabbijn Avi Poupko, die de viering begeleidde, zegt dat de groep waarschijnlijk niet uit Jeruzalem kwam en leek te behoren tot extremistische jongeren van de nederzettingen. Dat is zijn inschatting; een reactie van de groep staat niet in het bericht.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/teens-rabbis-disrupt-bat-mitzvah-celebration-at-egalitarian-western-wall-prayer-site/">Times of Israel</a></p></article>
+<article><h3>Ronald Lauder treedt per direct af als president van het Wereldjoods Congres</h3><p>De 82-jarige Lauder stopt na bijna twintig jaar, zonder reden te noemen. De stuurgroep stelt Marc Rowan en Daniel Lubetzky voor als nieuwe co-presidenten, maar de Israëlisch-Canadese filantroop Sylvan Adams zegt zich kandidaat te stellen. Zo ontstaat een machtsstrijd tussen miljardairs om de leiding van de organisatie.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/ronald-lauder-retires-as-president-of-wjc-sparking-billionaire-succession-battle/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>Israëlische onderzoekers werken aan vroege opsporing van ziekten via stem, bloed en ogen</h3><p>Volgens CTech kwamen in november in twee weken tijd meerdere resultaten uit Israël: een stemstudie van Cordio Medical naar hartfalen, een bloedtest voor borstkanker van het Weizmann Instituut en de Hebreeuwse Universiteit (gepubliceerd in Nature), een prijs voor het oogscreeningsbedrijf AEYE Health en een AI van ALZAI Health die alzheimerrisico jaren vooraf zou kunnen signaleren. Het artikel benadrukt dat grotere trials en goedkeuring door toezichthouders nog nodig zijn.</p><p class="bron">Bronnen: <a href="https://www.calcalistech.com/ctechnews/article/hjmh3l11mmg">CTech</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, Jerusalem Post, CTech en Ynet. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
