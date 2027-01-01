@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0038b8">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-title" content="Israël Nieuwsbrief">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Crect y='8' width='64' height='7' fill='%230038b8'/%3E%3Crect y='49' width='64' height='7' fill='%230038b8'/%3E%3Cpath d='M32 20l10 17H22z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3Cpath d='M32 44L22 27h20z' fill='none' stroke='%230038b8' stroke-width='4'/%3E%3C/svg%3E">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Israël Nieuwsbrief – 1 januari 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'M PLUS 1p', 'Leelawadee UI', Leelawadee, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px; color: #1a1a2e; background: #fdfcf8; line-height: 1.6; }
+  header { border-bottom: 3px solid #0038b8; padding-bottom: 14px; margin-bottom: 24px; }
+  h1 { margin: 0; font-size: 1.9em; color: #0038b8; }
+  .datum { color: #666; font-size: 0.95em; margin-top: 4px; }
+  .intro { background: #eef3ff; border-left: 4px solid #0038b8; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 28px; }
+  .intro h2 { margin: 0 0 8px; font-size: 1.1em; color: #0038b8; }
+  section { margin-bottom: 32px; }
+  h2.blok { font-size: 1.35em; border-bottom: 2px solid #d9d4c5; padding-bottom: 6px; color: #22223b; }
+  article { margin-bottom: 18px; }
+  h3 { margin: 0 0 4px; font-size: 1.08em; }
+  p { margin: 0; }
+  .bron { font-size: 0.85em; color: #777; }
+  .bron a { color: #0038b8; text-decoration: none; }
+  .verssig { font-size: 0.8em; color: #999; margin-top: 6px; }
+  #stale { display: none; background: #fff4e5; border-left: 4px solid #d9822b; color: #7a4a12; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 0.92em; }
+  #stale strong { color: #b35c00; }
+  #stale button { margin-top: 8px; font: inherit; background: #0038b8; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; }
+  #staleMelding { display: none; margin-top: 8px; font-weight: 500; color: #7a4a12; }
+  #stale button:disabled { opacity: .6; cursor: default; }
+  .acties { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: -8px 0 26px; }
+  .acties button { font: inherit; font-size: 0.92em; background: #fff; color: #0038b8; border: 1.5px solid #0038b8; border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+  .acties button:hover { background: #0038b8; color: #fff; }
+  .acties .hint { font-size: 0.8em; color: #999; }
+  footer { border-top: 1px solid #d9d4c5; margin-top: 30px; padding-top: 12px; font-size: 0.85em; color: #888; }
+
+
+/* --- Mobiel (iPhone) --- */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+a { overflow-wrap: break-word; }
+button { min-height: 44px; touch-action: manipulation; }
+
+@media (max-width: 640px) {
+  body {
+    font-size: 17px;
+    padding: 16px max(16px, env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  h1 { font-size: 1.45em; line-height: 1.25; }
+  .datum { font-size: 0.9em; }
+  h2.blok { font-size: 1.18em; }
+  h3 { font-size: 1.03em; line-height: 1.35; }
+  .intro { padding: 12px 14px; }
+  section { margin-bottom: 26px; }
+  article { margin-bottom: 22px; }
+  .acties { flex-direction: column; align-items: stretch; margin: 0 0 24px; }
+  .acties button { width: 100%; padding: 13px 16px; font-size: 1em; }
+  .acties .hint { font-size: 0.78em; text-align: center; }
+  #stale button { width: 100%; padding: 13px 16px; }
+  .bron { font-size: 0.82em; }
+}
+
+@media print {
+  @page { margin: 16mm 14mm; }
+  body { background: #fff; max-width: none; margin: 0; padding: 0; font-size: 10.5pt; line-height: 1.45; }
+  #stale, .acties { display: none !important; }
+  header { border-bottom: 2px solid #0038b8; }
+  h1 { font-size: 1.5em; }
+  .intro { background: #fff; border-left: 3px solid #0038b8; }
+  a { color: #0038b8; text-decoration: none; }
+  article, .intro, footer { break-inside: avoid; page-break-inside: avoid; }
+  h2.blok { break-after: avoid; page-break-after: avoid; }
+}
+</style>
+</head>
+<body data-editie-datum="2027-01-01">
+<header>
+  <h1>🇮🇱 Israël Nieuwsbrief</h1>
+  <div class="datum">Vrijdag 1 januari 2027 · Editie 142</div>
+  <div class="verssig">Bijgewerkt: 01-01-2027 05:45 UTC</div>
+</header>
+
+<div id="stale">
+  <strong>Let op: dit is niet de editie van vandaag.</strong><br>
+  Je leest de editie van <span id="staleDatum"></span>. De nieuwe editie is nog niet gepubliceerd,
+  of je telefoon toont een opgeslagen versie.
+  <div id="staleMelding"></div>
+  <button id="refreshBtn" type="button">Opnieuw ophalen</button>
+</div>
+
+<div class="acties">
+  <button id="pdfBtn" type="button">📄 Opslaan als pdf</button>
+  <span class="hint">Kies in het printvenster &lsquo;Bewaar als pdf&rsquo; &mdash; daarna kun je hem doorsturen.</span>
+</div>
+
+<div class="intro"><h2>In het kort</h2><p>Trump zegt dat er “niets op handen” is tegen Iran, nadat speculatie over Amerikaanse tankvliegtuigen in Israël en explosies in Zuid-Iran voor spanning zorgde; het Witte Huis ontkent aanvallen. Politiek blijft het onrustig: rechtse demonstraties tegen Eisenkots regering lopen de derde week door en Netanyahu zegt Trump te hebben tegengesproken over Syrië. Het leger ruimde de buitenpost Tel Talpiot, wat leidde tot kolonistenrellen, en de Iron Dome kreeg een succesvolle test. Economisch was 2026 een sterk overnamejaar met zorgen over de toekomst, en Israël telt nu 10,37 miljoen inwoners.</p></div>
+<section><h2 class="blok">🏛️ Politiek</h2>
+<article><h3>Netanyahu: “Ik zei Trump dat zijn beeld van Sharaa volkomen fout is”</h3><p>Oppositieleider Netanyahu zegt tegen Kanaal 14 dat hij Trump minstens drie keer over zijn positieve indruk van de Syrische president al-Sharaa hoorde en dat hij weigerde aan de Amerikaanse oproep gehoor te geven om zich uit Syrisch gebied terug te trekken (“Dat gaat niet gebeuren”). Nieuw sinds eerdere berichten: premier Eisenkots kantoor noemde een Al-Arabiya-bericht over een gedeeltelijke terugtrekking ‘ongegrond’ en zegt dat er geen gesprekken zijn over troepeninzet of veiligheidsafspraken; Eisenkot staat wel open voor gesprekken met Damascus. Likud spreekt van een ‘regering van overgave’.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-january-1-2027/">Times of Israel live</a>, <a href="https://www.timesofisrael.com/eisenkot-denies-baseless-report-he-agreed-to-withdraw-from-syrian-territory/">Times of Israel (ontkenning Eisenkot)</a></p></article>
+<article><h3>Kinderen roepen “Dood aan Arabieren” bij protest tegen de regering</h3><p>Op een viraal gegaan filmpje van een demonstratie bij Karmiel roepen jonge kinderen leuzen als “Dood aan Arabieren”. Het is de derde week op rij dat rechtse demonstranten het land over de straat op gaan tegen Eisenkots regering, die op steun van Arabische partijen leunt; Netanyahu riep eerder op tot protest. Volgens de procureur-generaal is zulke leuzen roepen strafbaar. Bij een protest in Arad werd een vrachtwagenchauffeur gearresteerd die probeerde door demonstranten heen te rijden; er vielen geen gewonden.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-january-1-2027/">Times of Israel live</a>, <a href="https://www.jpost.com/israel-news/article-920002">Jerusalem Post</a>, <a href="https://www.jta.org/2026/12/30/israel/israels-attorney-general-says-chanting-death-to-arabs-violates-law">JTA</a></p></article>
+<article><h3>Nieuw anticriminaliteitsplan voor de Arabische gemeenschap; moordcijfer daalt naar 268</h3><p>Minister van Openbare Veiligheid Yair Golan kondigde een ministeriële commissie aan die geweld en criminaliteit in de Arabische gemeenschap moet aanpakken, met de nadruk op geld en wapens van criminelen; het kabinet keurt dit zondag goed. Ben-Gvir reageerde furieus. Volgens politiecijfers werden er in 2026 in Israël 268 mensen vermoord, ongeveer één per 33 uur, minder dan een jaar eerder.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/golan-announces-ministerial-panel-to-fight-crime-in-arab-community-well-go-after-their-money-weapons/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/crime-in-israel/article-920009">Jerusalem Post</a></p></article>
+<article><h3>Mansour Abbas: Hamas is “absoluut” een terreurorganisatie</h3><p>In een interview met La Stampa zegt Ra’am-leider Abbas dat Hamas terreurdaden beging die de Palestijnen op geen enkele manier helpen en dat Israël een joodse en democratische staat is. Hij verdedigde ook het besluit van Arabische Knessetleden om bij de beëdiging niet de Hatikva te zingen: die moet gerespecteerd worden, maar is een lied dat het joodse volk vertegenwoordigt.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019">Jerusalem Post</a></p></article>
+<article><h3>Amerikaanse senator wil Israël uit visumvrijstellingsprogramma halen</h3><p>Democratisch senator Chris Van Hollen vindt dat Israëls deelname aan het Amerikaanse Visa Waiver Program moet worden opgeschort, naar aanleiding van berichten over Amerikaanse burgers die zonder aanklacht vastzitten in Israël. Israël zegt dat een Palestijns-Amerikaanse man wordt vastgehouden in verband met veiligheidskwesties.</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/2027-01-01/live-updates-920026">Jerusalem Post</a>, <a href="https://www.jta.org/2026/12/29/israel/us-democrats-accuse-israel-of-unlawfully-detaining-a-palestinian-american">JTA</a></p></article>
+</section>
+<section><h2 class="blok">⚔️ Oorlog &amp; Veiligheid</h2>
+<article><h3>Trump: “Niets op handen” tegen Iran, “maar ze gedragen zich slecht”</h3><p>Na een nacht vol speculatie – Amerikaanse tankvliegtuigen zouden in Tel Aviv zijn geland en er waren berichten over explosies in het zuiden van Iran – zegt Trump dat er ‘niets op handen’ is, al wil hij niet zeggen wat hij zou doen. Het Witte Huis ontkent aanvallen op Iran (“nepnieuws”); Hebreeuwse media melden dat de getroffen locaties dezelfde zijn die de VS de afgelopen maanden vaker raakte. Iranees minister Araghchi zei eerder dat Teheran ‘locked and loaded’ is; minister van Defensie Liberman stelt dat Israël op elk scenario voorbereid is en de richtlijnen voor het thuisfront ongewijzigd blijven. Eerder meldden we al de hoge alertheid; nieuw is dat Trump nu publiekelijk afremt.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-january-1-2027/">Times of Israel live</a>, <a href="https://www.timesofisrael.com/liberman-says-no-change-to-home-front-alert-as-iranian-fm-vows-tehran-locked-and-loaded/">Times of Israel (Liberman)</a>, <a href="https://www.jpost.com/israel-news/2027-01-01/live-updates-920026">Jerusalem Post live</a></p></article>
+<article><h3>Tanker raakt explosie door onbekend projectiel bij Oman</h3><p>Volgens het Britse maritieme meldpunt UKMTO meldde een tanker een explosie aan bakboord, negen zeemijl ten noorden van Sohar (Oman), veroorzaakt door een onbekend projectiel. Schade en milieugevolgen zijn nog onduidelijk; er zijn geen slachtoffers gemeld. Wie erachter zit is niet bekend.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/liveblog-january-1-2027/">Times of Israel live (Reuters)</a></p></article>
+<article><h3>Hevige rellen van kolonisten bij ontruiming van buitenpost Tel Talpiot</h3><p>Honderden kolonisten blokkeerden donderdag een snelweg, gooiden stenen en vernielden auto’s van Palestijnen en veiligheidstroepen terwijl het leger de illegale buitenpost Tel Talpiot in de centrale Westelijke Jordaanoever ontruimde. Die post werd al vaker ontruimd en opnieuw opgebouwd; kolonisten van daar worden in verband gebracht met aanvallen op de dorpen Qusra en Jalud. Het leger hield een niet genoemd aantal verdachten aan.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/hundreds-of-settlers-riot-as-forces-clear-outpost-linked-to-palestinian-home-seizures/">Times of Israel</a></p></article>
+<article><h3>Aantal terreuraanvallen op Westelijke Jordaanoever laagste in 15 jaar</h3><p>Het leger telde in 2026 dertig Palestijnse terreuraanvallen in de Westelijke Jordaanoever, tegen 847 in 2023. Het leger schrijft de daling toe aan intensievere terrorismebestrijding. Tegelijk zijn er zorgen over geweld van kolonisten tegen Palestijnen (zie hierboven).</p><p class="bron">Bronnen: <a href="https://www.jpost.com/israel-news/defense-news/article-920008">Jerusalem Post</a></p></article>
+<article><h3>Defensie: “grote stap vooruit” voor Iron Dome na test</h3><p>Het ministerie van Defensie en Rafael voltooiden een test van het luchtafweersysteem Iron Dome met scenario’s voor raketten, kruisraketten en drones, waarin lessen uit de oorlog en nieuwe technologie zijn verwerkt. Volgens Rafael onderschepte het systeem sinds 2011 meer dan 10.000 projectielen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/defense-ministry-reports-major-leap-in-iron-dome-after-recent-trial/">Times of Israel</a></p></article>
+<article><h3>Drie hoge officieren verhoord om vermeend gebruik van Palestijnen als menselijk schild</h3><p>De Militaire Politie verhoort drie bataljonscommandanten op verdenking van het inzetten van Palestijnen als menselijk schild in Gaza; volgens Army Radio overweegt men ook brigadecommandanten op te roepen. Betrokken militairen zeggen dat zij als zondebok worden gebruikt en dat hoger geplaatste commandanten ervan wisten. De zaak kan de militair advocaat-generaal tegenover Liberman en stafchef Zamir zetten.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/3-senior-officers-questioned-on-suspicion-of-using-human-shields-in-gaza/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/defense-news/article-919996">Jerusalem Post</a></p></article>
+<article><h3>Leger telt 113 militaire doden in 2026; meer vermoedelijke zelfdoding</h3><p>In 2026 kwamen 113 militairen om, onder wie 50 in operationele acties, 13 bij verkeersongevallen en 19 door ziekte. Het aantal vermoedelijke zelfdodingen steeg tot 26, het hoogste in 16 jaar, terwijl het aantal pogingen daalde. (Bij gevoelens van wanhoop: in Nederland kun je 113 Zelfmoordpreventie bellen op 0800-0113.)</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/idf-data-shows-26-soldiers-died-by-suicide-in-past-year-hitting-16-year-high/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/article-919993">Jerusalem Post</a></p></article>
+</section>
+<section><h2 class="blok">💻 Techniek &amp; Economie</h2>
+<article><h3>Recordjaar voor overnames, maar zorgen over de toekomstige startuppijplijn</h3><p>Volgens de Israëlische Innovatie-autoriteit bedroegen de exits in 2026 zo’n $33 miljard, het tweede hoogste bedrag in tien jaar, maar minder dan de helft van de $77 miljard in 2025. Genoemd worden onder meer Amazon dat Decart overneemt voor $7,5 miljard, Proofpoint dat $6,3 miljard neerlegt voor Varonis en Intel dat $2,3 miljard betaalt voor Classiq. Tegelijk groeit het opgehaalde kapitaal trager, gaan investeringen deels naar andere landen, openen multinationals minder R&D-centra in Israël en maakt een sterke shekel het duurder om er te werken.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/buyout-boom-year-masks-worries-for-future-of-startup-pipeline-as-investments-flag/">Times of Israel</a></p></article>
+</section>
+<section><h2 class="blok">✡️ Religieus Nieuws</h2>
+<article><h3>Opgraving bij Hyrcania in de Westelijke Jordaanoever wekt debat</h3><p>Archeologen leggen bij Hyrcania, een oude Hasmonese vesting die later een Herodiaans paleis en Byzantijns klooster werd, trappen, bogen, gedeeltelijke mozaïekvloeren, een gouden ring en een steen met Griekse inscriptie bloot. Als de plannen doorgaan, kan de plek een tweede Masada worden. Critici zeggen dat de opgravingen vooral het joodse narratief versterken op gebied dat internationaal als deel van een toekomstige Palestijnse staat wordt gezien; de overheid zegt dat er de komende vijf jaar budget is.</p><p class="bron">Bronnen: <a href="https://www.jta.org/2026/12/31/israel/west-bank-excavation-unearths-ancient-history-and-reignites-debate-over-control">JTA</a></p></article>
+<article><h3>Duitse joden twijfelen over hun toekomst</h3><p>Op het driejaarlijkse Gemeindetag in Berlijn met ongeveer 1.200 deelnemers spraken joodse gemeenschapsleden hun zorgen uit over de opkomst van de AfD, anti-Israëlstemmen bij Die Linke en antisemitisme. Josef Schuster van de Centrale Raad waarschuwde eerder dat joden moeten overwegen te vertrekken als de AfD aan de federale macht komt; een studentenleider zei dat de vraag niet meer is óf, maar wanneer.</p><p class="bron">Bronnen: <a href="https://www.jta.org/2026/12/30/global/should-jews-in-germany-pack-their-bags">JTA</a></p></article>
+</section>
+<section><h2 class="blok">🌟 Positief Nieuws</h2>
+<article><h3>‘Shinui’ (verandering) is het Hebreeuwse woord van het jaar</h3><p>De Academie voor de Hebreeuwse Taal meldt dat Israëli’s ‘shinui’ kozen met 21,4% van de stemmen, gevolgd door ‘kunstmatige intelligentie’ (18,6%) en ‘ala beyadi’ (“het is gelukt”, 13,8%), de zin waarmee Eisenkot de president meldde dat hij een coalitie had gevormd. De uitslag komt op Hebreeuwse Taaldag. In 2024 was het woord ‘gijzelaars’, vorig jaar ‘thuis’.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/israelis-choose-change-as-the-hebrew-word-of-the-year/">Times of Israel</a></p></article>
+<article><h3>Israël telt 10,37 miljoen inwoners; groei versnelt naar 1,7%</h3><p>Volgens het Centraal Bureau voor de Statistiek groeide de bevolking in 2026 met 1,7%, tegen 1,4% in 2025. Ongeveer 2,19 miljoen inwoners zijn Arabier (21,1%). Het migratietekort kromp sterk, al blijven demografen bezorgd over emigratie. De namen Avigail en Mohammad waren dit jaar het populairst.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/israels-population-grows-to-10-37-million-in-2026-as-migration-deficit-narrows-sharply/">Times of Israel</a>, <a href="https://www.jpost.com/israel-news/article-920021">Jerusalem Post (JTA)</a>, <a href="https://www.timesofisrael.com/avigail-mohammad-most-popular-names-in-israel-for-2026/">Times of Israel (namen)</a></p></article>
+<article><h3>Tel Aviv University: waarom uilen veren op hun poten hebben</h3><p>Onderzoek van de Universiteit van Tel Aviv laat zien dat veren aan de poten tientallen keren verdwenen en terugkwamen in de evolutie, met wisselende functies: bij dinosaurussen om te vliegen, bij sommige uilen nu om beter te jagen.</p><p class="bron">Bronnen: <a href="https://www.timesofisrael.com/how-leg-feathers-that-let-dinosaurs-fly-evolved-to-help-owls-hunt/">Times of Israel</a></p></article>
+</section>
+<footer>Samengesteld uit o.a. Times of Israel, Jerusalem Post en JTA. Geschreven in eigen woorden; zie de bronlinks per bericht.</footer>
+
+<script>
+(function () {
+  var editie = document.body.getAttribute('data-editie-datum');
+  if (!editie) return;
+
+  var nu = new Date();
+  var vandaag = nu.getFullYear() + '-' +
+                String(nu.getMonth() + 1).padStart(2, '0') + '-' +
+                String(nu.getDate()).padStart(2, '0');
+
+  var balk = document.getElementById('stale');
+  var knop = document.getElementById('refreshBtn');
+  var melding = document.getElementById('staleMelding');
+
+  var netGeprobeerd = false;
+  try {
+    netGeprobeerd = sessionStorage.getItem('nbRefresh') === '1';
+    sessionStorage.removeItem('nbRefresh');
+  } catch (e) {}
+
+  if (editie < vandaag) {
+    var d = editie.split('-');
+    var leesbaar = d[2] + '-' + d[1] + '-' + d[0];
+    document.getElementById('staleDatum').textContent = leesbaar;
+    balk.style.display = 'block';
+    if (netGeprobeerd && melding) {
+      melding.textContent = 'Opnieuw opgehaald: er is nog geen nieuwere editie gepubliceerd. ' +
+                            'De laatste blijft die van ' + leesbaar + '.';
+      melding.style.display = 'block';
+    }
+  } else if (netGeprobeerd && balk) {
+    balk.style.display = 'none';
+  }
+
+  if (knop) {
+    knop.addEventListener('click', function () {
+      knop.disabled = true;
+      knop.textContent = 'Bezig met ophalen\u2026';
+      if (melding) { melding.textContent = ''; melding.style.display = 'none'; }
+      try { sessionStorage.setItem('nbRefresh', '1'); } catch (e) {}
+      var url = location.pathname + '?v=' + Date.now();
+      setTimeout(function () { location.replace(url); }, 150);
+      setTimeout(function () { location.reload(); }, 2500);
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var knop = document.getElementById('pdfBtn');
+  if (!knop) return;
+  knop.addEventListener('click', function () {
+    var titel = document.title;
+    var datum = document.body.getAttribute('data-editie-datum') || '';
+    if (datum) { document.title = 'Israel-Nieuwsbrief-' + datum; }
+    window.print();
+    setTimeout(function () { document.title = titel; }, 1000);
+  });
+})();
+</script>
+</body>
+</html>
